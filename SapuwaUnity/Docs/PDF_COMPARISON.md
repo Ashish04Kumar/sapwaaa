@@ -1,6 +1,6 @@
 # The PDF against the game
 
-State on 30 December 2026. "Godot" = your old project, "Unity" = this one. Test results are in `TESTING.md`.
+State on 1 January 2027, after milestone 5. "Godot" = your old project, "Unity" = this one. Test results are in `TESTING.md`.
 
 | Sign | Meaning |
 |---|---|
@@ -16,8 +16,8 @@ State on 30 December 2026. "Godot" = your old project, "Unity" = this one. Test 
 | 1 | Prototype: touch walking, camera, one scene | ✔ | ✔ | |
 | 2 | Sapuwa with skeleton, face, animations | ✔ | ✔ | |
 | 3 | Dialogue slice: voice, subtitles, looks, mouth, voice replacement, preview window | ✔ | ✔ | the preview window is only in Unity |
-| 4 | Village slice: 3 missions (Unity: 8), rewards, saving | ✔ | ✔ | |
-| 5 | Supporting characters and story chapters | ✘ | ◐ | Chunni Dada (26 lines) and Sheru (67 lines, four missions of his own) are there; no chapters |
+| 4 | Village slice: 3 missions (Unity: 12), rewards, saving | ✔ | ✔ | |
+| 5 | Supporting characters and story chapters | ✘ | ✔ | twelve missions in four chapters, Chunni Dada, Sheru, Sarpanch Amma; some voices are still temporary |
 | 6 | Vehicles and side activities | ◐ | ◐ | rickshaw, Ludo, shop and a foot race against Sheru (only in Unity) are done; vehicle races, competitions and collecting are not |
 | 7 | Phone optimisation, tests, Android build | ◐ | ◐ | measuring on a real phone, release signing |
 
@@ -43,10 +43,10 @@ So milestones 0 to 4 are complete, and 5 to 7 are begun.
 | Voice by permanent id, own recordings | ✔ | ✔ | Unity fits mouth and looks to the new recording by itself |
 | Separate volumes for voice, effects, music | ◐ | ◐ | volumes are set per kind of sound, no sliders |
 | Music | ✘ | ✘ | |
-| Missions: objective, arrow, distance, failure and retry, reward | ✔ | ✔ | Bholu Ki Pyaas, Matka Express, Ludo Ka Raja; only in Unity: Sher Ki Race, Chashma Gayab, VIP Savaari, Matka Phod, Bazaar Mein Bholu |
-| Mission journal, chapters, achievements, collectibles | ✘ | ✘ | |
+| Missions: objective, arrow, distance, failure and retry, reward | ✔ | ✔ | Bholu Ki Pyaas, Matka Express, Ludo Ka Raja; only in Unity: Sher Ki Race, Chashma Gayab, VIP Savaari, Matka Phod, Bazaar Mein Bholu, Udhaar Ki Diary, Laddoo Express, Chanda Chor Kaun?, Gaon Ka Mela |
+| Mission journal, chapters, achievements, collectibles | ✘ | ✔ | four chapters, 16 achievements, 30 marbles, every finished mission again |
 | Money and a shop | ✔ | ✔ | tea, sweet paan, clay pot |
-| Outfits, unlocking | ✘ | ✘ | |
+| Outfits, unlocking | ✘ | ✔ | six things to wear in a tin trunk, three bought, three earned |
 | Vehicle: get in, steer, brake, reverse, crash, get out | ✔ | ✔ | auto rickshaw |
 | Traffic, other vehicles | ✘ | ✘ | |
 | Ludo | ✔ | ✔ | full rules, three-dimensional table |
@@ -54,6 +54,8 @@ So milestones 0 to 4 are complete, and 5 to 7 are begun.
 | Saving, broken file handled, settings kept | ✔ | ✔ | a copy of the last good file is kept |
 | Main menu, pause, settings page | ✘ | ✘ | the controls page pauses the game, that is all |
 | Graphics low, medium, high | ✘ | ◐ | **new:** three levels and an automatic governor; no page to choose by hand |
+| Real-looking materials, light and effects | ◐ | ✔ | glow, light in the skin, ground relief, soft leaf edges, puddles, dust and mud on vehicles, walls and wires, steam, falling leaves. Only the sky is mirrored in water, and there is no fog worked out in the air: both would cost too much on old phones |
+| Less work when the phone gets hot | ✘ | ◐ | **new:** written, not tried on a phone |
 | Village | ✔ | ✔ | |
 | Market | ✘ | ◐ | a small one in the village: six stalls, a gate and the mission "Bazaar Mein Bholu"; no sellers yet, nothing can be bought there, not a place of its own |
 | Town, city, jungle, Yamraj | ✘ | ✘ | |
@@ -61,7 +63,7 @@ So milestones 0 to 4 are complete, and 5 to 7 are begun.
 | Tests that run by themselves | ✔ | ✔ | |
 | Icon, splash, final name, signing | ✘ | ✘ | your decision |
 | Credits page | ✘ | ✘ | needed before a release |
-| Documents | ◐ | ◐ | here: README, this file, TESTING, ATTRIBUTION_AND_LICENSES |
+| Documents | ◐ | ◐ | here: README, ARCHITECTURE, GAME_DESIGN, this file, TESTING, ATTRIBUTION_AND_LICENSES |
 
 ## What is better in Unity than it was in Godot
 

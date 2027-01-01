@@ -160,7 +160,7 @@ namespace Sapuwa.PlayTests
             await Until(() => sheru.Seated, 25f, "Sheru to sit"); await Frames(45);
             await Until(() => !ride._moving, 5f);
             Vector3 at = auto.shell.InverseTransformPoint(sheru.transform.position);
-            Check("Sheru sits in the back", ride._in && Vector3.Distance(at, MissionRide.Seat) < 0.01f && sheru.transform.parent == auto.shell && !sheru.solid.enabled && Missions.IsOn("M06", "shop"), at);
+            Check("Sheru sits in the back", ride._in && Vector3.Distance(at, Sheru.BackSeat) < 0.01f && sheru.transform.parent == auto.shell && !sheru.solid.enabled && Missions.IsOn("M06", "shop"), at);
             Check("the bar is full", hud.objective.TaskText.StartsWith(Missions.Step.text) && Missions.Meter == 1f && !auto.hold, Missions.Meter);
             await Frames(40); await Snap(shot + "_in");
             await Until(() => !Game.I.dialogue.Running, 8f);
@@ -368,7 +368,7 @@ namespace Sapuwa.PlayTests
             Check("Sheru is on the ground", Mathf.Abs(Height) < 0.05f, $"{Height:0.000}");
             await Frames(30); await Snap("b_down");
             await Home();
-            Check("nobody wants anything any more", Missions.NextGiver() == null && pump.spot.instead == null && !b.shoo.usable && !b.cart.usable && !b.dada.usable, Missions.NextGiver());
+            Check("the bazaar is over, Dada has the next mission", Missions.NextGiver() == "dada_diary" && pump.spot.instead == null && !b.shoo.usable && !b.cart.usable && !b.dada.usable, Missions.NextGiver());
         }
 
         protected async Awaitable Home()

@@ -18,7 +18,7 @@ namespace Sapuwa.EditorTools
             (Keeper.Name, "dada", "smug", new(0.52f, 0.62f, 0.30f)), (PerformanceStage.Bull, "bholu", "neutral", new(0.72f, 0.42f, 0.30f)),
         };
 
-        [MenuItem("Sapuwa/6 Faces for the subtitles")]
+        [MenuItem("Sapuwa/10 Faces for the subtitles")]
         public static void Run()
         {
             Directory.CreateDirectory(Dir);
@@ -30,15 +30,26 @@ namespace Sapuwa.EditorTools
                 Object.DestroyImmediate(p);
                 AssetDatabase.ImportAsset($"{Dir}{file}.png");
             }
+            File.WriteAllBytes($"{Dir}{Horns}.png", Loudspeaker().EncodeToPNG());
+            AssetDatabase.ImportAsset($"{Dir}{Horns}.png");
             Debug.Log("DATA faces done");
         }
 
-        /// what the screen needs; missing ones are only reported, the words work without
-        public static Portrait[] All() => People.Select(a =>
+        // nobody ever sees Sarpanch Amma, so her face is the loudspeaker
+        const string Horns = "amma";
+
+        static Texture2D Loudspeaker()
         {
-            var t = AssetDatabase.LoadAssetAtPath<Texture2D>($"{Dir}{a.file}.png");
-            if (!t) Debug.LogError("CAST no face of " + a.who + ": run Sapuwa/6 Faces for the subtitles");
-            return new Portrait { who = a.who, face = t };
+            using var s = new Shelf("Props/Mela/Bhompu.fbx");
+            return s.Picture(new Vector3(0f, 3.36f, 0f), new Vector3(0.7f, -0.15f, -2.9f), 24f, Size, new Color(0.56f, 0.24f, 0.36f));
+        }
+
+        /// what the screen needs; missing ones are only reported, the words work without
+        public static Portrait[] All() => People.Select(a => (a.who, a.file)).Append((Amma.Name, Horns)).Select(a =>
+        {
+            var t = AssetDatabase.LoadAssetAtPath<Texture2D>($"{Dir}{a.Item2}.png");
+            if (!t) Debug.LogError("CAST no face of " + a.Item1 + ": run Sapuwa/10 Faces for the subtitles");
+            return new Portrait { who = a.Item1, face = t };
         }).ToArray();
     }
 }

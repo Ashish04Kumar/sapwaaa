@@ -50,9 +50,9 @@ Shader "Sapuwa/Ground"
             #pragma fragment Frag
             #pragma multi_compile _ _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE
             #pragma multi_compile_fragment _ _SHADOWS_SOFT _SHADOWS_SOFT_LOW _SHADOWS_SOFT_MEDIUM
-            #pragma multi_compile _ LIGHTMAP_SHADOW_MIXING
             #pragma multi_compile _ SHADOWS_SHADOWMASK
             #pragma multi_compile _ LIGHTMAP_ON
+            #pragma dynamic_branch_fragment _ SAPUWA_RICH
             #include_with_pragmas "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Fog.hlsl"
             #include "SapuwaLighting.hlsl"
             struct A { float4 positionOS : POSITION; float3 normalOS : NORMAL; float4 tangentOS : TANGENT; half4 colour : COLOR; float2 lightmap : TEXCOORD1; };
@@ -61,6 +61,7 @@ Shader "Sapuwa/Ground"
                 float4 positionCS : SV_POSITION; float3 positionWS : TEXCOORD0; half3 normalWS : TEXCOORD1;
                 half4 tangentWS : TEXCOORD2; half3 mixing : TEXCOORD3; float2 lightmap : TEXCOORD4; half3 sh : TEXCOORD5;
             };
+            float _SapuwaRelief;                                 // metres, 0 = flat (Looks.cs)
             V Vert(A i)
             {
                 V o;
@@ -77,7 +78,23 @@ Shader "Sapuwa/Ground"
             {
                 half lane;
                 float2 u = i.positionWS.xz;
+                if (SAPUWA_RICH)
+                {
+                float3 eye = GetCameraPositionWS() - i.positionWS;
+                float away = length(eye);
+                if (_SapuwaRelief > 0.0 && away < 9.0)               // stones and ruts stand out: the picture moves with its own height
+                {
+                    float2 lean = eye.xz / (eye.y + 0.35 * away);
+                    half high = lerp(Lum(SAMPLE_TEXTURE2D_LOD(_GrassTex, sampler_LaneTex, u * 0.29, 1).rgb) * 2.0, Lum(SAMPLE_TEXTURE2D_LOD(_LaneTex, sampler_LaneTex, u * 0.36, 1).rgb), i.mixing.r);
+                    u += lean * ((saturate(high) - 0.5) * _SapuwaRelief * saturate((9.0 - away) / 4.0));
+                }
+                }
                 half3 albedo = GroundColour(u, i.mixing, lane);
+                if (SAPUWA_RICH)
+                {
+                half patches = SapuwaNoise(i.positionWS.xz * 0.55) * 0.6 + SapuwaNoise(i.positionWS.xz * 1.7 + 7.0) * 0.4;
+                albedo *= 0.86 + 0.28 * patches;                     // drier and damper earth, without any picture that could repeat
+                }
                 half3 nl = UnpackNormalScale(SAMPLE_TEXTURE2D(_LaneNor, sampler_LaneNor, u * 0.36), _Depth);
                 half3 ng = UnpackNormalScale(SAMPLE_TEXTURE2D(_GrassNor, sampler_LaneNor, u * 0.29), _Depth);
                 half3 nt = lerp(ng, nl, lane);

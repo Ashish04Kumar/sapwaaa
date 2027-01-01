@@ -13,6 +13,7 @@ namespace Sapuwa
         {
             _all = all;
             Reached = null;
+            Save.Counted -= Look;                     // the scene may be loaded again
             Save.Counted += Look;
         }
 

@@ -21,6 +21,16 @@ namespace Sapuwa.EditorTools
             { "palm", (0.14f, 2f, 8f) }, { "banana_leaf", (0.07f, 0.6f, 3f) }, { "bamboo_leaves", (0.13f, 0.8f, 6f) }, { "hay", (0f, 0f, 1f) }, { "bicycle_spokes", (0f, 0f, 1f) },
         };
 
+        /// how much dust lies on it, how much mud sticks near the ground; everything else gets 0.5 of both
+        static readonly Dictionary<string, (float, float)> Dirt = new()
+        {
+            { "rickshaw", (0.55f, 0.85f) }, { "auto_rubber", (0.7f, 0.9f) }, { "auto_steel", (0.5f, 0.7f) }, { "bicycle", (0.55f, 0.7f) }, { "thela", (0.5f, 0.8f) },
+            { "wires", (0.8f, 0f) }, { "electric_pole", (0.5f, 0.8f) }, { "Bull", (0.2f, 0.25f) },
+            { "wear", (0f, 0f) }, { "bulb", (0f, 0f) }, { "chalk", (0f, 0f) }, { "dice", (0f, 0f) }, { "goti_blue", (0f, 0f) }, { "goti_green", (0f, 0f) },
+            { "ludo_board", (0.15f, 0f) }, { "ludo_card", (0.1f, 0f) }, { "bazaar_fresh", (0.1f, 0f) }, { "shop_goods", (0.15f, 0f) }, { "mela_shine", (0.1f, 0.2f) },
+            { "flag_cloth", (0.2f, 0f) }, { "sign_panchayat", (0.3f, 0f) }, { "paan_shop", (0.35f, 0.6f) }, { "dark", (0.1f, 0f) },
+        };
+
         public static Material Get(string name) => AssetDatabase.LoadAssetAtPath<Material>(Out + (Rename.TryGetValue(name, out var r) ? r : name) + ".mat");
 
         [MenuItem("Sapuwa/2 Materials")]
@@ -80,7 +90,20 @@ namespace Sapuwa.EditorTools
                 f.SetFloat("_Sway", s.Item1); f.SetFloat("_SwayFrom", s.Item2); f.SetFloat("_SwayFull", s.Item3);
                 return;
             }
-            var m = Asset(name, "Universal Render Pipeline/Lit");
+            bool skin = dir.Contains("/Characters/") && (name.EndsWith("_Head") || name.EndsWith("_Body"));
+            bool clear = surface == "transparent";
+            var m = Asset(name, skin ? "Sapuwa/Skin" : "Sapuwa/Worn");
+            if (skin)
+            {
+                m.SetColor("_SpecColor", name.StartsWith("Sapuwa") ? new Color(0.85f, 0.95f, 0.30f) : new Color(1f, 0.74f, 0.52f));   // a young leaf; warm, but never pink
+                m.SetFloat("_ClearCoatMask", (name.EndsWith("_Head") ? 0.6f : 0.25f) * (name.StartsWith("Sapuwa") ? 1f : 0.6f));             // the body is mostly cloth
+            }
+            else
+            {
+                var (dust, mud) = Dirt.TryGetValue(name, out var d) ? d : clear || dir.Contains("/Characters/") ? (0f, 0f) : (0.5f, 0.5f);
+                m.SetColor("_SpecColor", new Color(0.52f, 0.37f, 0.24f));
+                m.SetFloat("_ClearCoatMask", dust); m.SetFloat("_ClearCoatSmoothness", mud);
+            }
             float metal = (float?)j["metallic"] ?? 0f, smooth = (float?)j["smoothness"] ?? 0.2f;
             m.SetTexture("_BaseMap", baseMap);
             var c = Color.white;
@@ -114,7 +137,6 @@ namespace Sapuwa.EditorTools
                 m.SetColor("_EmissionColor", new Color((float)e[0], (float)e[1], (float)e[2]).linear * ((float?)j["emissionStrength"] ?? 1f));
                 m.globalIlluminationFlags = MaterialGlobalIlluminationFlags.None;
             }
-            bool clear = surface == "transparent";
             m.SetFloat("_Surface", clear ? 1 : 0);
             m.SetFloat("_ZWrite", clear ? 0 : 1);
             m.SetFloat("_SrcBlend", clear ? 5 : 1); m.SetFloat("_DstBlend", clear ? 10 : 0);

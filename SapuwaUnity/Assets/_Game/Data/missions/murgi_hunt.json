@@ -1,0 +1,17 @@
+{
+	"id": "murgi_hunt",
+	"title": "Murgi Hunt",
+	"after": "M14",
+	"from": "",
+	"money": 10,
+	"bonus": 0,
+	"game": true,
+	"tale": "",
+	"steps": [
+		{
+			"id": "hens",
+			"text": "Catch them all",
+			"target": "murgi"
+		}
+	]
+}

@@ -1,5 +1,39 @@
 # Sapuwa (Unity): handover, 1 January 2027
 
+## NOW (read this first; kept up to date after every piece of work)
+
+**Last change of this part: 1 January 2027, 23:00.** Where older parts below say something else, this part is right.
+
+| | State |
+|---|---|
+| Milestones 1 to 5 | Done: 12 missions, journal, achievements, clothes. 30 play tests and 39 editor tests passed on 1 January, 20:02 |
+| Voices | Sapuwa 216 and Sheru 94 final, in the game. Chunni Dada 46 and Sarpanch Amma 37 still temporary; the user must hear samples before a final voice is chosen |
+| `Builds/Sapuwa.apk` | 1 January 21:55, 193.8 MB, with all voices so far and the graphics pass |
+| Graphics pass | Done, see below |
+| Milestone 6 | Stage 6a built, NOT in the APK. Missions 13 and 14, race cup and hen hunt. Play tests `gp`, `gp_lost`, `murgi` passed (seed 3); `cup` had one failure, an outdated expectation in the test, corrected but not run again. **The full round of all tests with stage 6a was stopped before it gave a result: run it first.** Then 6b |
+| Milestone 7 | Not begun |
+| Git | Pushed to `main` on 1 January 2027 at the user's wish, with everything up to stage 6a. Not in it: `handover/before_m6/`, `handover/work/`. Commit again only when the user asks |
+
+**Graphics pass.** The user wants better pictures, above all on models and vehicles, but: APK must not grow, speed must not drop, nothing may be shiny all over; real dust and dirt, also on the wires; and whatever can be done in a cheap way shall be done that way.
+- Source before it: `handover/work/before_graphics/` (Shaders, Settings, Editor, Scripts, Materials, ProjectSettings). Pictures and speed before it: `handover/work/play/view_before_*`, `speed_before_*.log`. Measure again with `handover/work/measure.sh <name>`.
+- In: `Looks.cs`, `CastLooks.cs`, `SapuwaSkin.shader`, `Puddle.shader`, glow, soft leaf edges, relief and patches on the ground, heat control in `Quality.cs`.
+- Thrown out as too heavy: volumetric fog, second camera for mirrors. Do not bring them back.
+- In since 21:15: dust and mud (`SapuwaWorn.shader`, amounts for each material in `MaterialBuilder.Dirt`), muddy water, Sheru no longer pink. Speed is unchanged on all levels (`TESTING.md`).
+- APK with all of it: `Builds/Sapuwa.apk`, 1 January 21:55, 193.8 MB (194.4 before), zip whole, signature valid. A first one had 199.2 MB: `UsePass` from our shaders pulled all of URP/Lit in. Never use URP/Lit or `UsePass` of it again; `Sapuwa/Worn` does everything, glass too.
+- `glasses_early` only passes with pictures (`glasses_early:3:s`): without them the robot draws every fourth frame, and "nobody sees it" is not true then.
+- Results of all tests on this build: `handover/work/full6.txt`. All 30 play tests and 39 editor tests passed. Still to do: measure the speed of Medium and High again while no other Unity runs (see `TESTING.md`).
+
+**Stage 6a, what is new.** Words: `handover/words_m6.py` (run in `SapuwaUnity/`), all new lines have temporary voices. Source before it: `handover/before_m6/`.
+- `RaceTrack` (closed way, rings in order, room beside it), `BullCart` (Bholu draws Sheru's cart), `Mover` (knocks count relative speed), `MissionGrandPrix`, `RaceCup`, `Editor/CastRace.cs`. The ways were found with `Editor/RouteMap.cs` and `handover/work/route_tune.py`.
+- `Contest`: medals and best times for everything against the clock. A mission file with `"game": true` is no part of the story; it ends with `Missions.End`.
+- `Bird`, `MissionMurgi`, `Editor/CastMurgi.cs`, models from `Tools/blender/hens.py`, call from `Tools/voice/hen_sound.py`.
+- The stage of the fair is hidden while a race or a game runs, because it stands on the way.
+- Repaired: the joystick vanished during every spoken line while nobody could get out of the rickshaw (`Hud.cs`).
+
+**Documents:** structure and patterns `SapuwaUnity/Docs/ARCHITECTURE.md`, design `GAME_DESIGN.md`, what the PDF wants and what is there `PDF_COMPARISON.md`, results `TESTING.md`. The user wants each of them brought up to date together with the work it belongs to.
+
+---
+
 For the next Claude who continues this game. Read this first, then `SapuwaUnity/Docs/README.md`.
 
 The base folder (called BASE below) is the one this file is in. On 1 January 2027 the user had it put into
@@ -72,11 +106,13 @@ They write Hinglish and are answered in Hinglish. They asked that existing lines
 | 6 | Races and competitions, market with sellers, people who wander, then town, city, jungle with real activities | Not begun |
 | 7 | Main menu, pause, settings (volumes, sensitivity, left-handed, graphics, language, subtitles, vibration, text size), music, credits, missing documents, full tests, APK | Not begun |
 
-Missing documents: GAME_DESIGN, CHARACTER_BIBLE, DIALOGUE_BIBLE, AUDIO_PIPELINE, ASSET_IMPORT_GUIDE, ARCHITECTURE.
+Missing documents: CHARACTER_BIBLE, DIALOGUE_BIBLE, AUDIO_PIPELINE, ASSET_IMPORT_GUIDE.
 
 Checked with the final code of milestone 3: 39 of 39 editor tests and all play tests passed. Not checked: a real phone, how hard the missions are for a person, and the speed after milestone 3 (before it: 60 FPS on this computer).
 
 ## Milestone 5: exact state
+
+**Update, 1 January 2027, evening:** the list below is done. The user said yes to the clothes (trunk, six things to wear) on 1 January 2027. Results are in `SapuwaUnity/Docs/TESTING.md`, the design in `GAME_DESIGN.md`. Source before milestone 6: `handover/before_m6/`. Nothing is committed yet. Next: milestone 6. What follows is the state before this update.
 
 **Written**
 - `Data/dialogue/`: m09, m10, m11, m12, `amma.json` (Sarpanch Amma, only heard from a loudspeaker), `things.json` (marbles, clothes)
@@ -112,8 +148,8 @@ Checked with the final code of milestone 3: 39 of 39 editor tests and all play t
 
 | Who | Final voice | Lines |
 |---|---|---|
-| Sapuwa | Made | 66 in the game, 49 more ready |
-| Sheru | Made | 17 in the game, 42 more ready, 8 not made yet |
+| Sapuwa | Made | all 216, in the game (`VoiceLab/maya*/`; the last 97 in `maya_rest/`, 1 January) |
+| Sheru | Made | all 94, in the game (the last 38: `VoiceLab/sheru_rest.py`, Gemini, same voice and style; 1 January) |
 | Chunni Dada | Not made, only temporary | all |
 | Sarpanch Amma | Not made, temporary one not yet run | all |
 | Bholu | No voice: recorded cow sounds (Freesound, CC0, see the licence list) | 9 sounds |

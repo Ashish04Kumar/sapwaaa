@@ -58,6 +58,8 @@ namespace Sapuwa
             }
         }
         /// Esc on a computer, the back button on an Android phone
+        /// pixels in a second, for lists
+        public static float Scroll => (Mouse.current != null ? -Mouse.current.scroll.ReadValue().y * 4000f : 0f) + (Gamepad.current != null ? -Gamepad.current.rightStick.ReadValue().y * 1400f : 0f);
         public static bool BackPressed => Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame;
     }
 }

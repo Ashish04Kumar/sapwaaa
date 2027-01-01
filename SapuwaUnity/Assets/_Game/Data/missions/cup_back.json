@@ -1,0 +1,17 @@
+{
+	"id": "cup_back",
+	"title": "Ulta Chakkar",
+	"after": "M13",
+	"from": "",
+	"money": 10,
+	"bonus": 0,
+	"game": true,
+	"tale": "",
+	"steps": [
+		{
+			"id": "race",
+			"text": "Rings",
+			"target": "race_ring"
+		}
+	]
+}

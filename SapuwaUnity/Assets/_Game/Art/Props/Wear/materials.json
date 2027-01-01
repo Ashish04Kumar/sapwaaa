@@ -1,0 +1,5 @@
+{
+ "materials": {
+  "wear": { "baseMap": "textures/wear_BaseColor.jpg", "normalMap": "textures/wear_Normal.png", "smoothness": 0.12, "surface": "opaque", "twoSided": false }
+ }
+}

@@ -107,7 +107,7 @@ namespace Sapuwa.EditorTools
             m.importCameras = m.importLights = m.importVisibility = false;
             m.preserveHierarchy = true;
             m.sortHierarchyByName = false;
-            bool goods = assetPath.Contains("Bazaar_Goods");       // Bholu eats them one by one: the last triangles go first
+            bool goods = assetPath.Contains("Bazaar_Goods") || assetPath.Contains("Laddoo_Box");      // Bholu eats them one by one: the last triangles go first
             m.isReadable = assetPath.Contains("dadaji") || goods;  // CastBuilder cuts lighter versions out of Dadaji
             m.weldVertices = true;
             m.optimizeMeshPolygons = m.optimizeMeshVertices = !goods;

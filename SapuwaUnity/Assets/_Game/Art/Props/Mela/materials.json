@@ -1,0 +1,6 @@
+{
+ "materials": {
+  "mela": { "baseMap": "textures/mela_BaseColor.jpg", "normalMap": "textures/mela_Normal.png", "smoothness": 0.15, "surface": "opaque", "twoSided": true },
+  "mela_shine": { "baseMap": "textures/mela_BaseColor.jpg", "normalMap": "textures/mela_Normal.png", "smoothness": 0.72, "metallic": 0.15, "surface": "opaque", "twoSided": false }
+ }
+}

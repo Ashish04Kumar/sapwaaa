@@ -14,6 +14,8 @@ namespace Sapuwa
 
         public event Action<ShopItem> Buy;
         public event Action Leave;
+        /// what stands on the right instead of the price (null = the price), and whether the row is pale
+        public Func<ShopItem, (string word, bool pale)> Word;
         public readonly HashSet<string> soldOut = new();
         public readonly RoundButton leave;
 
@@ -57,7 +59,6 @@ namespace Sapuwa
                 _rows[i].box.Show(i < _items.Length);
                 if (i >= _items.Length) continue;
                 _rows[i].name.Set(_items[i].name);
-                _rows[i].price.Set("₹ " + _items[i].price);
             }
             Show(true);
         }
@@ -99,8 +100,10 @@ namespace Sapuwa
             for (int i = 0; i < _items.Length; i++)
             {
                 var r = _rows[i];
-                bool gone = soldOut.Contains(_items[i].id), poor = Save.Money < _items[i].price;
-                r.hint.Set(gone ? "Sold out" : _items[i].hint);
+                var (word, pale) = Word?.Invoke(_items[i]) ?? (null, false);
+                bool gone = pale || soldOut.Contains(_items[i].id), poor = word == null && Save.Money < _items[i].price;
+                r.price.Set(word ?? "₹ " + _items[i].price);
+                r.hint.Set(gone && !pale ? "Sold out" : _items[i].hint);
                 r.name.style.opacity = r.hint.style.opacity = gone || _busy ? 0.45f : 1f;
                 r.price.style.opacity = gone || _busy ? 0.4f : 1f;
                 r.price.style.color = poor ? Ui.Bad : Ui.Accent;
@@ -117,6 +120,8 @@ namespace Sapuwa
             for (int i = 0; i < _items.Length; i++)
             {
                 if (!RowAt(i).Contains(at)) continue;
+                if (_refused >= 0 && _refused < _rows.Count) _rows[_refused].price.style.translate = new Translate(0, 0);      // it may still be shaking
+                _shake = 0f;
                 _pressed = _refused = i;
                 Refresh();
                 if (!soldOut.Contains(_items[i].id)) Buy?.Invoke(_items[i]);

@@ -9,7 +9,7 @@ namespace Sapuwa
     /// </summary>
     public class Objective
     {
-        const float Gear = 92f;                   // room for the gear in the corner
+        const float Gear = 184f;                  // room for the gear and the journal in the corner
 
         public bool hidden;                       // the Ludo board has its own panel
         public string TaskText => _text.text;
@@ -18,12 +18,12 @@ namespace Sapuwa
 
         readonly Player _p;
         readonly VisualElement _all, _task, _bar, _full, _least, _marker, _banner;
-        readonly Label _title, _text, _metres, _head, _line;
+        readonly Label _clock, _title, _text, _metres, _head, _line;
         readonly VisualElement _purse;
         readonly Label _sum;
         readonly Power _chai, _paan;
         float _money, _seen, _t = 9f, _taskWide;
-        int _shownMoney = -1, _shownFar = -1;
+        int _tenths = -1, _shownMoney = -1, _shownFar = -1;
         bool _meter;
         Goal _goal;
         string _target;
@@ -41,6 +41,7 @@ namespace Sapuwa
             _task.usageHints = UsageHints.DynamicTransform;
             _title = Ui.Write(_task, Ui.Accent, true);
             _text = Ui.Write(_task, Ui.White);
+            _clock = Ui.Write(_task, Ui.White, true, TextAnchor.UpperRight);
             _bar = Ui.Panel(_task, Ui.Line, 0f);
             _full = Ui.Panel(_bar, Ui.White, 0f);
             _least = Ui.Panel(_bar, Ui.White, 0f);                    // less than this is not enough
@@ -60,6 +61,7 @@ namespace Sapuwa
             _money = Save.Money;
             Missions.StepChanged += Step;
             Missions.Completed += (m, n) => Finish("MISSION COMPLETE", $"{m.title}    +₹{n}", Ui.White);
+            Missions.Ended += (head, line, good) => Finish(head, line, good ? Ui.Accent : Ui.Bad);
             Missions.Failed += m => Finish("MISSION FAILED", m.title + "    Try again!", Ui.Bad);
         }
 
@@ -95,6 +97,8 @@ namespace Sapuwa
             _title.style.fontSize = small; _text.style.fontSize = n;
             Ui.Place(_title, 24, 14, _taskWide, small);
             Ui.Place(_text, 24, 20 + small, _taskWide, n);
+            _clock.style.fontSize = small; _tenths = -1;
+            Ui.Place(_clock, 24, 14, _taskWide - 48f, small);
             _bar.Show(_meter);
             Ui.Place(_bar, 24, h - 2, _taskWide - 48f, 8);
             Ui.Place(_least, (_taskWide - 48f) * (Missions.Meter >= 0f ? Missions.Least : WaterBucket.Enough) - 1f, -4, 2, 16);
@@ -145,6 +149,8 @@ namespace Sapuwa
             {
                 float slide = 1f - Mathf.Pow(1f - Mathf.Clamp01(_seen / 0.35f), 3f);
                 _task.style.translate = new Translate((1f - slide) * -(_taskWide + 100f), 0);
+                int t = Missions.Clock < 0f ? -2 : (int)(Missions.Clock * 10f);
+                if (t != _tenths) { _tenths = t; _clock.Set(t < 0 ? "" : Time_(t)); }
                 if (_meter)
                 {
                     bool own = Missions.Meter >= 0f;
@@ -162,6 +168,9 @@ namespace Sapuwa
                 if (_t >= 4.2f) _banner.Show(false);
             }
         }
+
+        /// 754 tenths of a second = 1:15.4
+        public static string Time_(int tenths) => $"{tenths / 600}:{tenths / 10 % 60:00}.{tenths % 10}";
 
         void Money()
         {

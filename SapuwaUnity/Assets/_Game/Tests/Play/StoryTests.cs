@@ -221,7 +221,7 @@ namespace Sapuwa.PlayTests
             await Frames(20); await Snap("s_1");
             await Buy(0);
             await Until(() => Talk.Running, 2f);
-            Check("no money, no chai", Save.Money == 0 && p.chai == 0f && _sold.Count == 0, said[^1]);
+            Check("no money, no chai", Save.Money == 5 && Feats.Has("poor") && p.chai == 0f && _sold.Count == 0, said[^1]);
             await Snap("s_poor");
             await Until(() => DadaSpoke, 6f, "his answer"); await Frames(30); await Snap("s_answer");
             Vector3 eye = cam.lens.transform.position;
@@ -245,7 +245,7 @@ namespace Sapuwa.PlayTests
                 }
                 else if (_sold.Count > 0) break;
             }
-            Check("one chai, paid once", _sold.SequenceEqual(new[] { "chai" }) && Save.Money == 90, $"{string.Join(",", _sold)}, {Save.Money} left");
+            Check("one chai, paid once", _sold.SequenceEqual(new[] { "chai" }) && Save.Money == 95, $"{string.Join(",", _sold)}, {Save.Money} left");
             Check("the glass reaches his mouth", nearest < 0.05f, $"{nearest:0.000} m");
             Check("his hand stays at the glass", inHand < 0.16f, $"{inHand:0.000} m at most");
             Check("chai works", p.chai > 50f, p.chai);
@@ -263,7 +263,7 @@ namespace Sapuwa.PlayTests
                 nearest = Mathf.Min(nearest, Vector3.Distance(shop.paan.position, Lips));
                 if (shown is 40 or 75) await Snap("s_paan_" + shown);
             }
-            Check("one paan", _sold.Count == 2 && _sold[1] == "paan" && Save.Money == 75 && p.paan > 50f, $"{Save.Money} left");
+            Check("one paan", _sold.Count == 2 && _sold[1] == "paan" && Save.Money == 80 && p.paan > 50f, $"{Save.Money} left");
             Check("the paan reaches his mouth", nearest < 0.05f, $"{nearest:0.000} m");
             await Until(() => !Talk.Running && !hud.shop.Busy, 8f);
             await Press(hud.shop.leave.Centre);
@@ -290,7 +290,7 @@ namespace Sapuwa.PlayTests
             await Until(() => hud.shop.Shown, 6f); await Until(() => !Talk.Running, 14f);
             await Buy(2);
             await Until(() => p.carrying is ClayPot, 6f); await Until(() => !p.busy, 10f);
-            Check("he carries a pot he paid for", p.carrying is ClayPot && Save.Money == 35 && _sold[^1] == "matka", Save.Money + " left");
+            Check("he carries a pot he paid for", p.carrying is ClayPot && Save.Money == 40 && _sold[^1] == "matka", Save.Money + " left");
             await Frames(10); await Snap("s_pot");
             Check("no PUT where the counter is", !p.interactor.Current || p.interactor.Current.verb != "PUT", hud.action.Text);
             Place(new(-1.2f, 0, 10f), -114.6f); await Frames(15);
@@ -316,7 +316,7 @@ namespace Sapuwa.PlayTests
             shop.Sold += _sold.Add;
             await Frames(30);
             Check("the pot is still there", shop.Pots.Count == 1 && Vector3.Distance(shop.Pots[0].transform.position, stood) < 0.01f, shop.Pots.Count);
-            Check("money too", Save.Money == 35, Save.Money);
+            Check("money too", Save.Money == 40, Save.Money);
             Place(stood + new Vector3(0, 0, -1.6f), 0);
             Aim(0, 1);
             float closest = 9f;
@@ -330,11 +330,11 @@ namespace Sapuwa.PlayTests
             Save.AddMoney(100);
             await Until(() => !Talk.Running, 14f);
             await Buy(2); await Frames(30);
-            Check("six pots are enough", hud.shop.soldOut.Contains("matka") && Save.Money == 135, Save.Money);
+            Check("six pots are enough", hud.shop.soldOut.Contains("matka") && Save.Money == 140, Save.Money);
             int n = said.Count;
             await Press(hud.shop.leave.Centre);
             await Until(() => !p.busy, 8f);
-            Check("he leaves with a word, and Dada has the last one", said.Count == n + 2 && said[^2].StartsWith("Sapuwa") && DadaSpoke && Save.Money == 135, said[^1]);
+            Check("he leaves with a word, and Dada has the last one", said.Count == n + 2 && said[^2].StartsWith("Sapuwa") && DadaSpoke && Save.Money == 140, said[^1]);
             Check("he tells his name only once", said.FindAll(s => s.Contains("Chunni Dada bol")).Count == 1, Save.Tally("dada"));
             Note("said: " + string.Join(" | ", said));
         }

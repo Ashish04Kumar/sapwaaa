@@ -13,11 +13,13 @@ namespace Sapuwa
         public static event Action<MissionDef, int> Completed;
         public static event Action<MissionDef> Failed;
         public static event Action<MissionDef> Started;
+        public static event Action<string, string, bool> Ended;  // a game: headline, line, was it good
 
         public static MissionDef Running { get; private set; }
         public static MissionStep Step { get; private set; }
         public static string Note { get; private set; } = "";    // added to the text on the screen, such as "(3 left)"
         public static float Meter { get; set; } = -1f;           // a bar under the text, 0 to 1; less than 0 = none
+        public static float Clock { get; set; } = -1f;           // seconds on the screen; less than 0 = none
         public static float Least { get; set; }                  // the mark on it
         public static string Again { get; private set; } = "";   // a finished mission that is played once more
         static MissionDef[] _all = Array.Empty<MissionDef>();
@@ -25,7 +27,7 @@ namespace Sapuwa
         public static void Begin(MissionDef[] all)
         {
             _all = all;
-            StepChanged = null; Completed = null; Failed = null; Started = null;
+            StepChanged = null; Completed = null; Failed = null; Started = null; Ended = null;
             Again = "";
             Forget();
         }
@@ -41,7 +43,7 @@ namespace Sapuwa
         public static bool IsNew(string id)
         {
             var m = Find(id);
-            if (Running != null) return false;
+            if (Running != null || m.game) return false;
             if (Again != "") return id == Again;
             return !Save.Done(id) && (string.IsNullOrEmpty(m.after) || Save.Done(m.after));
         }
@@ -105,6 +107,15 @@ namespace Sapuwa
             Failed?.Invoke(m);
         }
 
-        static void Forget() { Running = null; Step = null; Note = ""; Meter = -1f; }
+        /// a game is over, however it went
+        public static void End(string head, string line, bool good, int money)
+        {
+            Forget();
+            StepChanged?.Invoke();
+            Ended?.Invoke(head, line, good);
+            if (money > 0) Save.AddMoney(money);
+        }
+
+        static void Forget() { Running = null; Step = null; Note = ""; Meter = Clock = -1f; }
     }
 }

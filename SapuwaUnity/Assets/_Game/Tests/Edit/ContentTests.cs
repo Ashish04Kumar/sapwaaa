@@ -32,7 +32,7 @@ namespace Sapuwa.Tests
         /// a line whose speaker nobody plays would be heard, but no mouth would move
         [Test] public void EverySpeakerIsSomebody()
         {
-            foreach (var l in Data.lines) CollectionAssert.Contains(new[] { "Sapuwa", "Bholu", Keeper.Name, Sheru.Name }, l.who, l.id);
+            foreach (var l in Data.lines) CollectionAssert.Contains(new[] { "Sapuwa", "Bholu", Keeper.Name, Sheru.Name, Amma.Name }, l.who, l.id);
             Assert.GreaterOrEqual(Data.lines.Count(l => l.who == Keeper.Name), 17);
             Assert.GreaterOrEqual(Data.lines.Count(l => l.who == Sheru.Name), 17);
         }
@@ -44,7 +44,7 @@ namespace Sapuwa.Tests
 
         [Test] public void MissionsAreInAChain()
         {
-            Assert.AreEqual(8, Data.missions.Length);
+            Assert.AreEqual(14, Data.missions.Count(m => !m.game));
             foreach (var m in Data.missions)
             {
                 Assert.IsNotEmpty(m.steps, m.id);

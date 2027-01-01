@@ -7,7 +7,7 @@ Two kinds, both run by themselves. Results: see the table at the end.
 Unity > Window > General > Test Runner > EditMode > Run All. They check:
 
 - **Ludo rules:** opening with a six, three sixes, capturing, stars, the exact number for home; then 6,000 whole games against each other.
-- **Words:** every line has a voice, mouth timing and as many timed words as written words; every talk finds its lines; everybody who speaks is somebody in the game; the eight missions follow each other.
+- **Words:** every line has a voice, mouth timing and as many timed words as written words; every talk finds its lines; everybody who speaks is somebody in the game; the twelve missions follow each other.
 - **Own recordings:** a file in `Audio/voice/custom` is found, the mouth is fitted to a slower voice with a pause (words within a quarter of a second), and deleting it brings the temporary voice back.
 - **Weight:** triangles of Sapuwa, Bholu, the shopkeeper and Sheru; every texture packed for phones and no larger than 2048.
 - **Scene:** no missing script, no broken material, no empty reference, no shape without triangles, baked light present.
@@ -42,6 +42,12 @@ It touches the screen as a thumb would, and never uses your own saved game. Add 
 | `vip`, `vip_bad` | VIP Savaari: gentle with the bonus; and so wild that Sheru walks home |
 | `pots`, `pots_lost` | Matka Phod: won; and lost, then a second try |
 | `bazaar`, `bazaar_lost` | Bazaar Mein Bholu: three times SHOO, his way is free, chillies, water, bonus; and everything eaten, second try, the rickshaw stays outside the gate |
+| `diary`, `diary_sold` | Udhaar Ki Diary: all eight pages caught; honest with the bonus, and sold to Sheru |
+| `laddoo`, `laddoo_lost` | Laddoo Express: eight rings with Bholu behind, horn, bonus; and everything eaten, second try |
+| `chanda` | Chanda Chor Kaun?: three clues, a wrong name, the right one, the box in the hay |
+| `mela`, `mela_late` | Gaon Ka Mela: Sheru fetched in time, the whole stage scene, dance, reward; and too late, second try |
+| `journal` | a save game of milestone 3, the toast, three pages, scrolling, a mission once more and cancelled, all 30 marbles, a chapter card, the save game again |
+| `wear` | the trunk: nothing on at first, buying, no money, one thing for each place, earned things, taking off, still on after a restart |
 | `dialogue` | who may speak when, waiting, no repetition too soon, answers by touch, Dada's riddle, faces beside the words, what he says to himself |
 | `shop` | Chunni Dada calls, tells his name, answers and says goodbye; tea, paan, pot, no money, putting the pot down, still there after a restart |
 | `controls` | moving and scaling every control, and playing with them afterwards |
@@ -49,6 +55,64 @@ It touches the screen as a thumb would, and never uses your own saved game. Add 
 | `speed` | frame rate, draws, triangles, memory; without `-batchmode`, in a window |
 
 A mistake in the log also counts as a failure. One message is left out, and only in tests without a window: "Screen position out of view frustum (… inf …)". It comes from Unity itself, which looks for the mouse over a window that is not there.
+
+## Results, 1 January 2027, late night: graphics
+
+Dust, mud, glow, light in the skin, puddles, small things in the air. Picture: `graphics_dust.jpg` (left without, right with). Speed on this laptop (Intel Iris Xe, 1920 x 1080, no limit), in milliseconds for the middle picture, lowest and highest of five places; before once, after twice:
+
+| Level | Before | After | Draws more |
+|---|---|---|---|
+| Low | 5.3 to 6.0 | 4.8 to 5.6 | 1 to 8 |
+| Medium | 9.5 to 10.9 | 9.6 to 11.0 | 13 to 17 |
+| High | 12.2 to 15.1 | 9.2 to 13.5 | 11 to 23 |
+
+So no level became slower in a way that can be measured; two runs of the same game differ by more than that. With a limit of 60, every place keeps 59.5 to 59.9. Memory did not grow: 413 MB on Low (420 before), 419 on Medium (425 before). Low draws no dust and no glow. APK: 193.8 MB, 194.4 before. **Old phones, heat and the heat control have not been tried.**
+
+The final, smaller build (the one in the APK): all 30 play tests (seed 3) and 39 of 39 editor tests passed. Its speed is **not settled**: Low 5.2 to 5.9 ms, but Medium came out between 10.2 and 20.2 ms and High between 11.5 and 16.1 ms in repeated runs, because another Unity project was importing files on the same laptop (load 11). The table above is from the build before, with the same effects. Measure Medium and High again when nothing else runs: `handover/work/measure.sh`.
+
+## Results, 1 January 2027, night: clothes
+
+39 of 39 editor tests and seed 3 of all 30 play tests. In the full round one failed: `talk`, because the new trunk closed the way between string bed and sacks. The trunk stands at the other end of the bed now; after that `talk`, `wear`, `glasses`, `race`, `sheru`, `walk`, `bazaar` and `journal` were run again, no failure, and the editor tests too. The other 22 were not repeated.
+
+Later the four lines about clothes got Sapuwa's final voice. After that `wear`, `dialogue`, `shop`, `journal`, `mela` and the editor tests were run again, no failure.
+
+After that the other 97 temporary lines of Sapuwa got his final voice too. The 39 editor tests passed, and 29 of 30 play tests (seed 3). `dialogue` failed in two places, because Amma's announcement now fell just when Sapuwa sees the water tank; he rightly lets her finish, but the test did not wait for him. The test waits now and passes with seeds 1, 3 and 5. The game itself was not changed, so the other 29 were not repeated.
+
+Also repaired: round things of the market and the fair (fruit, laddoos, garlands, baskets) had their faces turned inwards and were lit from the wrong side; the rings of Laddoo Express keep clear of trees.
+
+Speed, same laptop and window as below, Sapuwa without clothes: 59.3 at the start, lane 57.9 (slowest 1 %: 25.8 ms), shop 59.9, behind the houses 59.8, market 59.9; without limit 85 to 106. Not measured: with clothes on (at most 8,100 triangles more).
+
+## Results, 1 January 2027, evening: missions 9 to 12, journal, marbles (milestone 5)
+
+39 of 39 editor tests, and seed 3 of all 29 play tests, no failure in the last run of each. In the first full round four tests failed, all because the tests themselves were out of date:
+
+- `shop`: whoever has no money now gets ₹5 for the achievement "Khaali Jeb", so the sums are 5 higher.
+- `bazaar`: after mission 8 Dada has the next mission; the test expected nobody.
+- `dialogue`: the loudspeaker said something in between; only Sapuwa's own lines are counted now.
+- `glasses_early`: needs `-shots`, as written above.
+
+These four were corrected and run again, the other 25 were not repeated after that. No script of the game was changed in between.
+
+| Test | Checks | | Test | Checks |
+|---|---|---|---|---|
+| `diary` | 21 | | `chanda` | 22 |
+| `diary_sold` | 21 | | `mela` | 16 |
+| `laddoo` | 12 | | `mela_late` | 11 |
+| `laddoo_lost` | 14 | | `journal` | 15 |
+
+Speed, window of 1920 x 1080, level Medium, same laptop:
+
+| Place | At 60 | Slowest 1 % | Without limit | Draws | Triangles |
+|---|---|---|---|---|---|
+| Start, with Sheru | 58.6 | 18.1 ms | 90 | 320 | 404,000 |
+| Lane | 59.9 | 16.9 ms | 91 | 273 | 335,000 |
+| Shop | 59.9 | 16.8 ms | 100 | 210 | 251,000 |
+| Behind the houses | 59.6 | 17.0 ms | 87 | 314 | 394,000 |
+| Market | 59.8 | 16.9 ms | 102 | 176 | 291,000 |
+
+424 MB of memory. Not measured: the stage of the fair, which stands only from mission 11 on, and a real phone.
+
+Nobody has played missions 9 to 12 by hand yet, so how hard they are for a person is not known.
 
 ## Results, 1 January 2027, later: talks (milestone 3)
 

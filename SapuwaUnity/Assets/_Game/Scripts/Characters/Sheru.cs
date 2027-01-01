@@ -160,6 +160,21 @@ namespace Sapuwa
             await Async.Over(0.5f, k => { Hop(from, at, turn, Quaternion.identity, k); _feetUp = feet * k; });
         }
 
+        internal static readonly Vector3 BackSeat = new(0.17f, 0.215f, -0.41f);     // his feet, as if he sat on a chair, in the space of the shell
+        const float Floor = 0.10f;                // the floor of the rickshaw is so much higher than that
+
+        /// walks to the door of the rickshaw, round its corner if need be, and sits down in the back
+        public async Awaitable Board(AutoRickshaw auto, float pace = 2f)
+        {
+            taken = true;
+            Vector3 at = auto.transform.InverseTransformPoint(transform.position);
+            float side = at.x < 0f ? -1f : 1f;
+            Vector3 door = new(side * 1.12f, 0, -0.55f);
+            if (Mathf.Abs(at.x) < 1f) await WalkTo(auto.transform.TransformPoint(side * 1.5f, 0, Mathf.Clamp(at.z, -2f, 2f)), Yaw, pace);
+            await WalkTo(auto.transform.TransformPoint(door), auto.transform.eulerAngles.y - side * 60f, pace);
+            await Sit(auto.shell, BackSeat, Floor);
+        }
+
         public async Awaitable StandUp(Vector3 at, float yaw)
         {
             transform.SetParent(_home, true);
@@ -170,6 +185,9 @@ namespace Sapuwa
             await Async.Over(0.5f, k => { Hop(from, _home.InverseTransformPoint(at), turn, Quaternion.Inverse(_home.rotation) * M.Yaw(yaw), k); _feetUp = feet * (1f - k); });
             Put(transform.position, yaw);
         }
+
+        /// off whatever carried him, at once; BeHome or Put comes next
+        public void Leave() => transform.SetParent(_home, true);
 
         void Hop(Vector3 a, Vector3 b, Quaternion c, Quaternion d, float k) => transform.SetLocalPositionAndRotation(Vector3.Lerp(a, b, k) + Vector3.up * (Mathf.Sin(k * Mathf.PI) * 0.12f), Quaternion.Slerp(c, d, k));
 
@@ -185,7 +203,11 @@ namespace Sapuwa
         async Awaitable Chat(Player p)
         {
             bool met = Save.Tally("sheru") > 0;
-            if (await p.GoTo(spot.transform)) await Scene(p, !met ? "sheru_first" : Save.Done("M04") ? "sheru_friend" : "sheru");
+            if (await p.GoTo(spot.transform))
+            {
+                await Scene(p, !met ? "sheru_first" : Save.Done("M04") ? "sheru_friend" : "sheru");
+                Save.AddCount("talk_sheru");
+            }
             p.busy = false;
         }
 

@@ -29,6 +29,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _AlphaToMask: 0
     - _Cutoff: 0.4
     - _FadeFar: 1.8
     - _FadeNear: 0.5

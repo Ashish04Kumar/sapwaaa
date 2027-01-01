@@ -54,6 +54,7 @@ put('m09_udhaar_ki_diary',[
  L('SAP_M09_042','Dada, aap sab jaante ho na?','दादा, आप सब जानते हो ना?','scared@0','talk'),
  L('DAD_M09_013','Sattar saal ka hoon, beta. Chuna lagana mera kaam hai!','सत्तर साल का हूँ, बेटा। चूना लगाना मेरा काम है!','smug@0 grin@5','laugh'),
 ],{
+ 'm09_start':[['DAD_M09_001','SAP_M09_001','DAD_M09_002','SAP_M09_002','DAD_M09_003']],
  **{f'm09_page{i+1}':[[f'SAP_M09_01{i}']] for i in range(8)},'m09_flee':[['SAP_M09_020'],['SAP_M09_021']],
  'm09_sheru':[['SHR_M09_001','SAP_M09_030','SHR_M09_002','?m09_panne']],
  'm09_sauda':[['SAP_M09_031','SHR_M09_003']],'m09_sach':[['SAP_M09_032','SHR_M09_004']],'m09_sau':[['SAP_M09_033','SHR_M09_005']],
@@ -236,6 +237,6 @@ story=dict(chapters=[
   ('sheru10','Sheru Ka Yaar','Talk to Sheru 10 times','talk_sheru',10,30),('wear3','Fashion Show','Own 3 things to wear','wear',3,50),('replay5','Phir Se!','Play 5 missions again','again',5,60),('hero','Gaon Ka Hero','Finish the story of the village','M12',1,100)]],
  wear=[dict(id=a,name=b,hint=c,price=p,slot=s,need=n) for a,b,c,p,s,n in [
   ('topi','Laal Topi','For the sun and for style',60,'head',''),('pagdi','Kesariya Pagdi','Half the village will salute',150,'head',''),
-  ('chashma','Kaala Chashma','Just like Sheru, only better',120,'eyes',''),('gamchha','Dada Ka Gamchha','For the honest one in Udhaar Ki Diary',0,'neck','gamchha'),
+  ('chashma','Kaala Chashma','Just like Sheru, only better',120,'eyes',''),('gamchha','Dada Ka Gamchha','For the honest one in mission 9',0,'neck','gamchha'),
   ('maala','Gende Ki Maala','For the one who brought all together',0,'neck','M12'),('sona','Kancha Haar','For the Kancha King',0,'neck','kancha30')]])
 json.dump(story,open(D+'story.json','w'),ensure_ascii=False,indent='\t')

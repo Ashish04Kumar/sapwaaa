@@ -201,7 +201,7 @@ namespace Sapuwa
             sheru.spot.usable = true;
             keeper.hush = Interactable.none = false;
             if (!won) _lost++;
-            if (won) Missions.Complete(); else Missions.Fail();
+            if (won) { _lost = 0; Missions.Complete(); } else Missions.Fail();
             player.busy = false;
             sheru.GoHome().Forget();
         }

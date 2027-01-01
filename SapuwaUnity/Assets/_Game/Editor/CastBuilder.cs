@@ -52,6 +52,7 @@ namespace Sapuwa.EditorTools
             var bull = MakeBull();
             Physics.SyncTransforms();
             var sheru = MakeSheru();
+            Borrow(player.hero.body, sheru.body, "dance");
             var pot = MakePot();
             var auto = MakeAuto();
             var pump = MakePump(world);
@@ -64,7 +65,12 @@ namespace Sapuwa.EditorTools
             MakeRide(player, sheru, auto, keeper, bull);
             MakePots(player, sheru, keeper, pot);
             MakeBazaar(player, sheru, bull, keeper, pump);
+            MakeWear(player);
+            MakeMela(player, sheru, bull, keeper, auto);
+            MakeGrandPrix(player, sheru, bull, auto);
+            MakeMurgi(player, keeper);
             MakeChatter(player, auto);
+            MakeLooks(world, pump);
             game.player = player; game.view = view; game.bull = bull;
             game.hud = MakeHud(player);
             gameObject.gameObject.SetActive(true);

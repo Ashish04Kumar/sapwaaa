@@ -141,7 +141,7 @@ namespace Sapuwa
             sheru.Show("fold_arms");
             sheru.spot.usable = true;
             keeper.hush = false;
-            if (won) Missions.Complete(); else { _lost++; Missions.Fail(); }
+            if (won) { _tried = false; _lost = 0; Missions.Complete(); } else { _lost++; Missions.Fail(); }
             p.busy = false;
             sheru.GoHome(won ? 5.5f : 1.45f).Forget();                // Dada wants money: he runs
         }

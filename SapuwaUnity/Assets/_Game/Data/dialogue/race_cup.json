@@ -1,0 +1,134 @@
+{
+	"lines": {
+		"SAP_CUP_001": {
+			"who": "Sapuwa",
+			"text": "Ghadi taiyaar, main bhi taiyaar. Kaunsa raasta?",
+			"say": "घड़ी तैयार, मैं भी तैयार। कौनसा रास्ता?",
+			"look": [
+				"smug@0",
+				"grin@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_CUP_002": {
+			"who": "Sapuwa",
+			"text": "Chhota raasta, badi izzat!",
+			"say": "छोटा रास्ता, बड़ी इज़्ज़त!",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SAP_CUP_003": {
+			"who": "Sapuwa",
+			"text": "Poora gaon ghoomna hai. Petrol Dada se udhaar!",
+			"say": "पूरा गाँव घूमना है। पेट्रोल दादा से उधार!",
+			"look": [
+				"grin@0",
+				"smug@4"
+			]
+		},
+		"SAP_CUP_004": {
+			"who": "Sapuwa",
+			"text": "Ulta chakkar! Seedha toh sab chala lete hain.",
+			"say": "उल्टा चक्कर! सीधा तो सब चला लेते हैं।",
+			"look": [
+				"smug@0"
+			]
+		},
+		"SAP_CUP_010": {
+			"who": "Sapuwa",
+			"text": "Sona! Ab horn bhi sone ka lagwaunga!",
+			"say": "सोना! अब हॉर्न भी सोने का लगवाऊँगा!",
+			"look": [
+				"grin@0",
+				"laugh@2"
+			]
+		},
+		"SAP_CUP_011": {
+			"who": "Sapuwa",
+			"text": "Chaandi! Sona bas zara sa door tha.",
+			"say": "चाँदी! सोना बस ज़रा सा दूर था।",
+			"look": [
+				"grin@0",
+				"sad@3"
+			]
+		},
+		"SAP_CUP_012": {
+			"who": "Sapuwa",
+			"text": "Kaansa! Chalo, thaali toh ban jaayegi.",
+			"say": "काँसा! चलो, थाली तो बन जाएगी।",
+			"look": [
+				"grin@0",
+				"smug@2"
+			]
+		},
+		"SAP_CUP_013": {
+			"who": "Sapuwa",
+			"text": "Ghadi jeet gayi. Uske toh pahiye bhi nahi hain!",
+			"say": "घड़ी जीत गई। उसके तो पहिये भी नहीं हैं!",
+			"look": [
+				"sad@0",
+				"angry@4"
+			]
+		}
+	},
+	"talks": {
+		"cup_ask": [
+			[
+				"SAP_CUP_001",
+				"?cup_way"
+			]
+		],
+		"cup_small": [
+			[
+				"SAP_CUP_002"
+			]
+		],
+		"cup_big": [
+			[
+				"SAP_CUP_003"
+			]
+		],
+		"cup_back": [
+			[
+				"SAP_CUP_004"
+			]
+		],
+		"cup_gold": [
+			[
+				"SAP_CUP_010"
+			]
+		],
+		"cup_silver": [
+			[
+				"SAP_CUP_011"
+			]
+		],
+		"cup_bronze": [
+			[
+				"SAP_CUP_012"
+			]
+		],
+		"cup_none": [
+			[
+				"SAP_CUP_013"
+			]
+		]
+	},
+	"choices": {
+		"cup_way": [
+			{
+				"label": "Chhota chakkar",
+				"then": "cup_small"
+			},
+			{
+				"label": "Bada chakkar",
+				"then": "cup_big"
+			},
+			{
+				"label": "Ulta chakkar",
+				"then": "cup_back"
+			}
+		]
+	}
+}

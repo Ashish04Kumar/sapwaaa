@@ -10,13 +10,13 @@ AnimatorStateMachine:
   m_Name: Base Layer
   m_ChildStates:
   - serializedVersion: 1
-    m_State: {fileID: 8899019538680949065}
+    m_State: {fileID: -4880443854083575370}
     m_Position: {x: 200, y: 0, z: 0}
   - serializedVersion: 1
-    m_State: {fileID: -3277257353238382435}
+    m_State: {fileID: 7774815892846567195}
     m_Position: {x: 235, y: 65, z: 0}
   - serializedVersion: 1
-    m_State: {fileID: 4739728792765768369}
+    m_State: {fileID: 1715465309740639689}
     m_Position: {x: 270, y: 130, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions: []
@@ -27,15 +27,15 @@ AnimatorStateMachine:
   m_EntryPosition: {x: 50, y: 120, z: 0}
   m_ExitPosition: {x: 800, y: 120, z: 0}
   m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
-  m_DefaultState: {fileID: -3277257353238382435}
---- !u!1102 &-3277257353238382435
+  m_DefaultState: {fileID: 7774815892846567195}
+--- !u!1102 &-4880443854083575370
 AnimatorState:
   serializedVersion: 6
   m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: idle
+  m_Name: trot
   m_Speed: 1
   m_CycleOffset: 0
   m_Transitions: []
@@ -48,7 +48,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: -3861841656183989545, guid: e80a2646e4bded5ef8c1e91af14cc147, type: 3}
+  m_Motion: {fileID: 1672260738238622980, guid: e80a2646e4bded5ef8c1e91af14cc147, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -77,7 +77,7 @@ AnimatorController:
     m_SyncedLayerAffectsTiming: 0
     m_Controller: {fileID: 9100000}
   m_EvaluateTransitionsOnStart: 1
---- !u!1102 &4739728792765768369
+--- !u!1102 &1715465309740639689
 AnimatorState:
   serializedVersion: 6
   m_ObjectHideFlags: 1
@@ -103,14 +103,14 @@ AnimatorState:
   m_MirrorParameter: 
   m_CycleOffsetParameter: 
   m_TimeParameter: 
---- !u!1102 &8899019538680949065
+--- !u!1102 &7774815892846567195
 AnimatorState:
   serializedVersion: 6
   m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: trot
+  m_Name: idle
   m_Speed: 1
   m_CycleOffset: 0
   m_Transitions: []
@@ -123,7 +123,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 1672260738238622980, guid: e80a2646e4bded5ef8c1e91af14cc147, type: 3}
+  m_Motion: {fileID: -3861841656183989545, guid: e80a2646e4bded5ef8c1e91af14cc147, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 

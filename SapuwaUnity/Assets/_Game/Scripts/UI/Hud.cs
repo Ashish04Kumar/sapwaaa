@@ -32,13 +32,16 @@ namespace Sapuwa
         public ShopPanel shop { get; private set; }
         public ChoicePanel choice { get; private set; }
         public ControlsScreen controls { get; private set; }
+        public Journal journal { get; private set; }
+        public Notices notices { get; private set; }
         public Vector2 Canvas { get; private set; } = new(1920, 1080);
 
-        VisualElement _game, _touch, _gear, _dark;
+        VisualElement _game, _touch, _gear, _book, _dark;
         readonly Dictionary<int, Role> _fingers = new();
         readonly Dictionary<int, Vector2> _was = new();       // where each finger was in the last picture
-        enum Role { None, Stick, Camera, Button, Controls, Choice }
+        enum Role { None, Stick, Camera, Button, Controls, Choice, Journal }
         Vector2 _gearAt, _last;
+        public Vector2 BookAt => _gearAt - new Vector2(92f, 0);
         Vector2Int _screen;
         Rect _safe;
 
@@ -67,10 +70,14 @@ namespace Sapuwa
             choice = new ChoicePanel(_game);
             _gear = Ui.Add(_game, new VisualElement());
             _gear.generateVisualContent += DrawGear;
+            _book = Ui.Add(_game, new VisualElement());
+            _book.generateVisualContent += DrawBook;
+            notices = new Notices(_game);
             _dark = Ui.Layer(root, new VisualElement());
             _dark.style.backgroundColor = Color.black;
             _dark.Show(false);
             controls = new ControlsScreen(root);
+            journal = new Journal(root, player);
         }
 
         void Start()
@@ -81,7 +88,8 @@ namespace Sapuwa
             player.interactor.Changed += i => { if (i) action.Text = i.verb; action.Appear(i); };
             action.Pressed += player.interactor.Use;
             horn.Pressed += () => { if (player.riding) player.riding.Horn(); };
-            controls.Closed += () => { _game.Show(true); Time.timeScale = 1f; AudioListener.pause = false; };
+            controls.Closed += GoOn;
+            journal.Closed += GoOn;
             ControlsLayout.Changed += Fit;
             Measure();
             objective.Step();
@@ -108,7 +116,10 @@ namespace Sapuwa
             if (shop.Shown) shop.Fit();
             _gearAt = new Vector2(ControlsLayout.Edge.xMax - 33f, ControlsLayout.Edge.y + 33f);
             Ui.Place(_gear, _gearAt.x - 52f, _gearAt.y - 52f, 104f, 104f);
+            Ui.Place(_book, BookAt.x - 52f, BookAt.y - 52f, 104f, 104f);
+            notices.Fit();
             controls.Fit(Canvas);
+            journal.Fit(Canvas);
         }
 
         public Vector2 OnCanvas(Vector3 world)
@@ -122,15 +133,18 @@ namespace Sapuwa
             if (_screen != Size || _safe != Safe) Measure();
             var d = Game.I.dialogue;
             bool dark = _dark.Shown();
-            stick.Shown = !player.view.Taken && (!player.busy || player.interactor.held || (player.riding && !d.Running));
-            horn.Show(player.riding && player.interactor.held);
+            stick.Shown = !player.view.Taken && (!player.busy || player.interactor.held || player.riding && (!player.riding.hold || !d.Running));
+            horn.Show(player.riding && player.riding.driver && !player.riding.hold);
             _gear.Show(!dark && (!d.Running || d.Casual));
+            _book.Show(_gear.Shown());
             Fingers();
-            if (Steering.BackPressed) { if (controls.Shown) controls.Close(); else if (_gear.Shown()) OpenControls(); }
+            if (Steering.BackPressed) { if (controls.Shown) controls.Close(); else if (journal.Shown) journal.Close(); else if (_gear.Shown()) OpenControls(); }
             float dt = Time.deltaTime;
             action.Tick(dt);
             stick.Tick(dt);
             objective.Tick(dt, !objective.hidden && !ludo.Shown && (!box.Shown || d.Casual), Canvas);
+            notices.Tick(dt, !objective.hidden && !ludo.Shown && !player.view.Framing && (!box.Shown || d.Casual));
+            if (journal.Shown) journal.Tick(Steering.Scroll * Time.unscaledDeltaTime);
             ludo.Tick(dt);
             shop.Tick(dt);
             d.Choose(choice.Tick(dt));
@@ -170,8 +184,15 @@ namespace Sapuwa
                 controls.Press(at);
                 return Role.Controls;
             }
+            if (journal.Shown)
+            {
+                if (_fingers.ContainsValue(Role.Journal)) return Role.None;
+                journal.Press(at);
+                return Role.Journal;
+            }
             if (_dark.Shown()) return Role.None;
             if (_gear.Shown() && Vector2.Distance(at, _gearAt) < 52f) { OpenControls(); return Role.None; }
+            if (_book.Shown() && Vector2.Distance(at, BookAt) < 46f) { OpenJournal(); return Role.None; }
             var d = Game.I.dialogue;
             if (choice.Shown) { if (_fingers.ContainsValue(Role.Choice)) return Role.None; choice.Press(at); return Role.Choice; }
             if (d.Running && !d.Casual) { d.Next(); return Role.None; }
@@ -197,6 +218,7 @@ namespace Sapuwa
             if (!_fingers.TryGetValue(id, out var r)) return;
             if (r == Role.Stick) stick.Drag(at);
             else if (r == Role.Controls) controls.Drag(at);
+            else if (r == Role.Journal) journal.Drag(at);
             else if (r == Role.Camera && !player.view.Taken) player.view.DragBy(by);
         }
 
@@ -206,6 +228,7 @@ namespace Sapuwa
             if (r == Role.Stick) stick.Lift();
             else if (r == Role.Camera) player.view.finger = false;
             else if (r == Role.Controls) controls.Lift(at);
+            else if (r == Role.Journal) journal.Lift(at);
             else if (r == Role.Choice) Game.I.dialogue.Choose(choice.Lift(at));
             else if (r == Role.Button) { action.Held = horn.Held = ludo.roll.Held = ludo.leave.Held = false; shop.Lift(); }
         }
@@ -215,15 +238,29 @@ namespace Sapuwa
         /// everything stands still while the player arranges the screen
         public void OpenControls()
         {
-            if (controls.Shown) return;
+            if (controls.Shown || journal.Shown) return;
+            StandStill();
+            controls.Open(Canvas);
+        }
+
+        public void OpenJournal()
+        {
+            if (controls.Shown || journal.Shown) return;
+            StandStill();
+            journal.Open(Canvas);
+        }
+
+        void StandStill()
+        {
             stick.Drop();
             player.view.finger = false;
             _fingers.Clear();
             _game.Show(false);
             Time.timeScale = 0f;
             AudioListener.pause = true;
-            controls.Open(Canvas);
         }
+
+        void GoOn() { _game.Show(true); Time.timeScale = 1f; AudioListener.pause = false; }
 
         /// the picture goes dark, or comes back
         public async Awaitable Fade(bool toDark, float time = 0.3f)
@@ -231,6 +268,25 @@ namespace Sapuwa
             _dark.Show(true);
             await Async.To(toDark ? 0f : 1f, toDark ? 1f : 0f, time, v => _dark.style.opacity = v);
             _dark.Show(toDark);
+        }
+
+        /// an open book
+        static void DrawBook(MeshGenerationContext m)
+        {
+            var g = m.painter2D;
+            Vector2 c = new(52f, 52f);
+            g.fillColor = Ui.Dark(0.36f); g.strokeColor = Ui.Light(0.40f); g.lineWidth = 2f;
+            g.BeginPath(); g.Arc(c, 33f, 0f, 360f); g.ClosePath(); g.Fill(); g.Stroke();
+            g.strokeColor = Ui.White; g.lineWidth = 2.5f; g.lineJoin = LineJoin.Round;
+            foreach (float s in new[] { -1f, 1f })
+            {
+                g.BeginPath();
+                g.MoveTo(c + new Vector2(0, -8f));
+                g.BezierCurveTo(c + new Vector2(5f * s, -13f), c + new Vector2(12f * s, -13f), c + new Vector2(17f * s, -11f));
+                g.LineTo(c + new Vector2(17f * s, 9f));
+                g.BezierCurveTo(c + new Vector2(12f * s, 7f), c + new Vector2(5f * s, 7f), c + new Vector2(0, 12f));
+                g.ClosePath(); g.Stroke();
+            }
         }
 
         static void DrawGear(MeshGenerationContext m)

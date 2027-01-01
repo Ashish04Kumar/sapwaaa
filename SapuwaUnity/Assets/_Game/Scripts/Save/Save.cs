@@ -82,6 +82,9 @@ namespace Sapuwa
             Counted?.Invoke(what);
         }
 
+        /// a number that is set, not counted: a best time in tenths of a second, a medal
+        public static void Keep(string what, int n) { Of(what).n = n; Write(); Counted?.Invoke(what); }
+
         static Count Of(string what)
         {
             var c = _d.tally.Find(x => x.what == what);

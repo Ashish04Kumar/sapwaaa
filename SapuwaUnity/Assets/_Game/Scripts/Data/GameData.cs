@@ -11,6 +11,7 @@ namespace Sapuwa
     {
         public string id, title, after, from, tale;      // tale: what the journal tells about it afterwards
         public int money, bonus;
+        public bool game;                 // no part of the story: a race or a hunt that can be played as often as one likes
         public MissionStep[] steps;
     }
 

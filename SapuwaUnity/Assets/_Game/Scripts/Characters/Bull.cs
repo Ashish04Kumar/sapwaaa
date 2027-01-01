@@ -102,6 +102,27 @@ namespace Sapuwa
             Walking = false;
         }
 
+        /// one step of a chase; call it in every frame, and Halt() at the end
+        public void Chase(Vector3 to, float pace)
+        {
+            Walking = true;
+            float dt = Time.deltaTime;
+            Vector3 left = (to - transform.position).Flat();
+            float want = M.Yaw(left), off = Mathf.Abs(Mathf.DeltaAngle(Yaw, want));
+            if (left.magnitude > 0.2f) Yaw = Mathf.MoveTowardsAngle(Yaw, want, 260f * dt);
+            _speed = Mathf.MoveTowards(_speed, off > 60f ? Mathf.Min(pace, 1.2f) : pace, 7f * dt);
+            Put(transform.position + transform.forward * Mathf.Min(_speed * dt, left.magnitude));
+            Step(_speed);
+        }
+
+        /// one frame of a run along a given way, before the cart
+        public void Trot(Vector3 at, float yaw, float pace) { Walking = pace > 0.1f; _speed = pace; Put(at); Yaw = yaw; Step(pace); }
+
+        public void Halt() { _speed = 0f; Step(0f); Walking = false; }
+
+        /// at once to a place, when nobody can see it
+        public void PutAt(Vector3 at, float yaw) { Put(at); Yaw = yaw; Halt(); }
+
         public async Awaitable Turn(float yaw)
         {
             float from = Yaw, by = Mathf.DeltaAngle(from, yaw);

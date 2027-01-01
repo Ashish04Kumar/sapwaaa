@@ -39,6 +39,15 @@
 			"missions": [
 				"M12"
 			]
+		},
+		{
+			"id": "C5",
+			"title": "Gaon Ke Khiladi",
+			"text": "Mela khatam, masti chaalu. Khel abhi baaki hain.",
+			"missions": [
+				"M13",
+				"M14"
+			]
 		}
 	],
 	"feats": [
@@ -163,6 +172,22 @@
 			"money": 60
 		},
 		{
+			"id": "medal3",
+			"title": "Dhaatu Premi",
+			"text": "Win 3 medals against the clock",
+			"count": "medal",
+			"need": 3,
+			"money": 60
+		},
+		{
+			"id": "gold3",
+			"title": "Sone Pe Sapuwa",
+			"text": "Win 3 gold medals",
+			"count": "gold",
+			"need": 3,
+			"money": 150
+		},
+		{
 			"id": "hero",
 			"title": "Gaon Ka Hero",
 			"text": "Finish the story of the village",
@@ -199,7 +224,7 @@
 		{
 			"id": "gamchha",
 			"name": "Dada Ka Gamchha",
-			"hint": "For the honest one in Udhaar Ki Diary",
+			"hint": "For the honest one in mission 9",
 			"price": 0,
 			"slot": "neck",
 			"need": "gamchha"

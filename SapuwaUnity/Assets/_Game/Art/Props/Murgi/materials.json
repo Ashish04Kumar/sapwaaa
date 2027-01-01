@@ -1,0 +1,5 @@
+{
+ "materials": {
+  "murgi": { "baseMap": "textures/murgi_BaseColor.jpg", "smoothness": 0.1, "surface": "opaque", "twoSided": true }
+ }
+}

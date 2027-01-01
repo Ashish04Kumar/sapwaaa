@@ -27,6 +27,7 @@ namespace Sapuwa
 
         public event Action<string, string> LineStarted;      // who, text; both empty at the end
         public event Action<ChoiceDef> Asked;                  // answers to choose from; null = the choice is made
+        public event Action<string> Answered;                  // the talk an answer leads to
         public AudioSource voice;
         public bool Running { get; private set; }
         public bool Casual { get; private set; }      // said on the way: the game goes on, a tap does not skip it
@@ -133,7 +134,9 @@ namespace Sapuwa
             while (_answer < 0) await Async.Frame();
             Question = null;
             Asked?.Invoke(null);
-            return Chosen = c.options[_answer].then;
+            Chosen = c.options[_answer].then;
+            Answered?.Invoke(Chosen);
+            return Chosen;
         }
 
         public void Choose(int i) { if (Question != null && i >= 0 && i < Question.options.Length) _answer = i; }

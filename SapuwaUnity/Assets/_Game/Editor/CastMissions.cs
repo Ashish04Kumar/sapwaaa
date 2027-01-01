@@ -82,29 +82,32 @@ namespace Sapuwa.EditorTools
             var m = root.gameObject.AddComponent<MissionRide>();
             m.player = player; m.sheru = sheru; m.auto = auto; m.keeper = keeper; m.bull = bull;
             string[] goals = { "vip_shop", "vip_tank", "vip_fan" };
-            m.rings = Stops.Select((s, n) =>
+            m.rings = Stops.Select((s, n) => Ring("Ring " + (n + 1), root, s, n + 1, goals[n])).ToArray();
+        }
+
+        /// a round mark of chalk on the ground, broken off here and there. Each number is a mesh of its own.
+        static Transform Ring(string name, Transform root, Vector2 s, int number, string goal)
+        {
+            var ring = Child(name, root);
+            ring.position = Ground(s.x, s.y);
+            const int N = 60;
+            var random = new System.Random(number + 4);
+            float R(float a, float b) => Mathf.Lerp(a, b, (float)random.NextDouble());
+            var v = new Vector3[2 * N + 2]; var ix = new List<int>();
+            for (int i = 0; i <= N; i++)
             {
-                // chalk on the ground, broken off here and there
-                var ring = Child("Ring " + (n + 1), root, Ground(s.x, s.y));
-                const int N = 60;
-                var random = new System.Random(n + 5);
-                float R(float a, float b) => Mathf.Lerp(a, b, (float)random.NextDouble());
-                var v = new Vector3[2 * N + 2]; var ix = new List<int>();
-                for (int i = 0; i <= N; i++)
+                float a = i * Mathf.PI * 2f / N;
+                for (int k = 0; k < 2; k++)
                 {
-                    float a = i * Mathf.PI * 2f / N;
-                    for (int k = 0; k < 2; k++)
-                    {
-                        float far = 2.1f + (k == 0 ? -1 : 1) * R(0.045f, 0.08f);
-                        v[2 * i + k] = i == N ? v[k] : Ground(s.x + Mathf.Cos(a) * far, s.y + Mathf.Sin(a) * far) + Vector3.up * 0.014f - ring.position;
-                    }
-                    if (i < N && i % 10 != 9) ix.AddRange(new[] { 2 * i, 2 * i + 2, 2 * i + 1, 2 * i + 1, 2 * i + 2, 2 * i + 3 });
+                    float far = 2.1f + (k == 0 ? -1 : 1) * R(0.045f, 0.08f);
+                    v[2 * i + k] = i == N ? v[k] : Ground(s.x + Mathf.Cos(a) * far, s.y + Mathf.Sin(a) * far) + Vector3.up * 0.014f - ring.position;
                 }
-                var chalk = new Mesh { vertices = v, triangles = ix.ToArray(), normals = Enumerable.Repeat(Vector3.up, v.Length).ToArray(), uv = new Vector2[v.Length] };
-                Draw("Chalk", ring, WorldBuilder.Keep(chalk, "vip_ring_" + (n + 1)), MaterialBuilder.Get("chalk"));
-                Mark(ring, goals[n], 1.6f);
-                return ring;
-            }).ToArray();
+                if (i < N && i % 10 != 9) ix.AddRange(new[] { 2 * i, 2 * i + 2, 2 * i + 1, 2 * i + 1, 2 * i + 2, 2 * i + 3 });
+            }
+            var chalk = new Mesh { vertices = v, triangles = ix.ToArray(), normals = Enumerable.Repeat(Vector3.up, v.Length).ToArray(), uv = new Vector2[v.Length] };
+            Draw("Chalk", ring, WorldBuilder.Keep(chalk, "vip_ring_" + number), MaterialBuilder.Get("chalk"));
+            if (goal != "") Mark(ring, goal, 1.6f);
+            return ring;
         }
 
         // --- mission 7 ------------------------------------------------------------------------------

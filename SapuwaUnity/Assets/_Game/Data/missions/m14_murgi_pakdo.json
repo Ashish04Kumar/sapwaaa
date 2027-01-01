@@ -1,0 +1,21 @@
+{
+	"id": "M14",
+	"title": "Murgi Pakdo",
+	"after": "M13",
+	"from": "dada_murgi",
+	"money": 160,
+	"bonus": 40,
+	"tale": "Chhe murgiyan pakdi. Phir ek murge ne mujhe pakda.",
+	"steps": [
+		{
+			"id": "hens",
+			"text": "Catch the hens",
+			"target": "murgi"
+		},
+		{
+			"id": "murga",
+			"text": "Run to Dada! Raja is angry",
+			"target": "murgi_dada"
+		}
+	]
+}

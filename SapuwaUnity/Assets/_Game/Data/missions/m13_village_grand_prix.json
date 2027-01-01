@@ -1,0 +1,16 @@
+{
+	"id": "M13",
+	"title": "Village Grand Prix",
+	"after": "M12",
+	"from": "sheru",
+	"money": 150,
+	"bonus": 0,
+	"tale": "Teen chakkar, ek bail, aur ek raja jo sirf khada tha.",
+	"steps": [
+		{
+			"id": "race",
+			"text": "Drive through the rings",
+			"target": "race_ring"
+		}
+	]
+}

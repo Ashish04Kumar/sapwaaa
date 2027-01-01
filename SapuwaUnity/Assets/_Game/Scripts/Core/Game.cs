@@ -22,6 +22,7 @@ namespace Sapuwa
             Save.Load();
             ControlsLayout.Load();
             Missions.Begin(data.missions);
+            Feats.Begin(data.feats);
         }
 
         void OnApplicationPause(bool away) { if (away) Save.Write(); }

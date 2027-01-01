@@ -25,6 +25,8 @@ keys.env
 
 # output of the helper scripts
 /handover/work/
+# a second copy of the source; git has the older versions anyway
+/handover/before_m6/
 __pycache__/
 
 # Voices: only the recipes, the sample and the chosen lines; no trial takes, no logs, no account files

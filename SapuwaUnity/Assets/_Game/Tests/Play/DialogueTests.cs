@@ -82,15 +82,17 @@ namespace Sapuwa.PlayTests
 
             // --- what he says to himself ---
             said.Clear();
-            Place(new(-9.5f, 0.05f, 39f), 0f); await Frames(90);
-            Check("he sees the water tank for the first time", said.Count == 1 && Talk.LastTalk == "found_tank", said.Count == 1 ? said[0] : said.Count);
+            int His() => said.Count(x => x.StartsWith("Sapuwa"));          // the loudspeaker talks whenever it likes, and he lets it finish
+            Place(new(-9.5f, 0.05f, 39f), 0f); await Until(() => His() > 0, 15f, "his words about the tank");
+            Check("he sees the water tank for the first time", His() == 1 && Talk.LastTalk == "found_tank", string.Join(" | ", said));
             await Snap("d_tank");
             await Silence();
             Place(new(0.6f, 0, 12.5f), 0); await Frames(40);
             Place(new(-9.5f, 0.05f, 39f), 0f); await Frames(90);
-            Check("and says it only once", said.Count == 1, said.Count);
-            Place(new(0.6f, 0, 20.5f), 0); await Frames(60 * 27);
-            Check("left standing he talks to himself", said.Count == 2 && Talk.LastTalk == "idle", said[^1]);
+            Check("and says it only once", His() == 1, string.Join(" | ", said));
+            await Silence(); string tank = said.First(x => x.StartsWith("Sapuwa"));
+            Place(new(0.6f, 0, 20.5f), 0); await Until(() => His() > 1, 60f, "small talk");       // an announcement starts his 25 seconds anew
+            Check("left standing he talks to himself", His() == 2 && said.Last(x => x.StartsWith("Sapuwa")) != tank, string.Join(" | ", said));
             await Silence();
         }
 

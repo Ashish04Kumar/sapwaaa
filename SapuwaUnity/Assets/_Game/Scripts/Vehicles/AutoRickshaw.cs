@@ -60,6 +60,13 @@ namespace Sapuwa
 
         void Start() { Physics.SyncTransforms(); Ride(1f); Physics.SyncTransforms(); }
 
+        /// it stands, and nobody gets out in the middle of a scene
+        public void Freeze(bool on)
+        {
+            hold = on;
+            if (driver) driver.interactor.held = on ? null : spots[0];
+        }
+
         /// at once to another place, without a driver
         public void StandAt(Vector3 at, Quaternion turn)
         {
@@ -171,7 +178,7 @@ namespace Sapuwa
                 Vector3 n = hit.normal.Flat();
                 if (n.magnitude < 0.3f) { transform.position += dir * Mathf.Max(far - step, 0f); break; }          // a bump in the ground, the wheels take it
                 n.Normalize();
-                lost = Mathf.Max(lost, -Vector3.Dot(velocity, n));
+                lost = Mathf.Max(lost, -Vector3.Dot(hit.collider.TryGetComponent<Mover>(out var other) ? velocity - other.velocity : velocity, n));
                 go = Vector3.ProjectOnPlane(dir * Mathf.Max(far - step, 0f), n).Flat();
             }
             return lost;

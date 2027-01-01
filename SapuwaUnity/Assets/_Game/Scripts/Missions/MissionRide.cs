@@ -14,8 +14,6 @@ namespace Sapuwa
         internal const float Windy = 9f;          // metres per second; slower than this the hair does not mind
         const float Good = 0.7f;                  // so much hair at the end is worth the bonus
         const float Ring = 2.5f;                  // metres
-        internal static readonly Vector3 Seat = new(0.17f, 0.215f, -0.41f);     // his feet, as if he sat on a chair, in the space of the shell
-        const float Floor = 0.10f;                // the floor is so much higher than that
         static readonly string[] Stops = { "shop", "tank", "fan" };
 
         public Player player;
@@ -55,8 +53,7 @@ namespace Sapuwa
         /// it stands, and nobody gets out in the middle of a scene
         void Hold(bool on)
         {
-            auto.hold = on;
-            if (auto.driver) player.interactor.held = on ? null : auto.spots[0];
+            auto.Freeze(on);
         }
 
         static void Say(string talk) { Game.I.dialogue.Play(talk, true).Forget(); }
@@ -122,14 +119,8 @@ namespace Sapuwa
         {
             _moving = true;
             Hold(true);
-            sheru.taken = true;
             var d = Game.I.dialogue;
-            Vector3 at = auto.transform.InverseTransformPoint(sheru.transform.position);
-            float side = at.x < 0f ? -1f : 1f;
-            Vector3 door = new(side * 1.12f, 0, -0.55f);
-            if (Mathf.Abs(at.x) < 1f) await sheru.WalkTo(auto.transform.TransformPoint(side * 1.5f, 0, Mathf.Clamp(at.z, -2f, 2f)), sheru.Yaw, 2f);      // round the corner first
-            await sheru.WalkTo(auto.transform.TransformPoint(door), auto.transform.eulerAngles.y - side * 60f, 2f);
-            await sheru.Sit(auto.shell, Seat, Floor);
+            await sheru.Board(auto);
             _in = true;
             _hair = Missions.Meter = 1f;
             Missions.Least = Good;
@@ -173,6 +164,7 @@ namespace Sapuwa
             sheru.taken = false;
             sheru.solid.enabled = sheru.spot.usable = true;
             sheru.Show("fold_arms");
+            _tried = false;
             Missions.Complete(good ? Missions.Running.bonus : 0);
             Hold(false);
             _moving = false;

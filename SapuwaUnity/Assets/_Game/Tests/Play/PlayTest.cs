@@ -26,8 +26,11 @@ namespace Sapuwa.PlayTests
         {
             { "walk", () => new WalkTest() }, { "porch", () => new PorchTest() }, { "talk", () => new TalkTest() }, { "mission", () => new MissionTest() },
             { "drive", () => new DriveTest() }, { "matka", () => new MatkaTest() }, { "ludo", () => new LudoTest() }, { "sheru", () => new SheruTest() }, { "race", () => new RaceTest() }, { "race_lazy", () => new LazyRaceTest() }, { "glasses", () => new GlassesTest() }, { "glasses_early", () => new EarlyGlassesTest() }, { "bazaar", () => new BazaarTest() }, { "bazaar_lost", () => new LostBazaarTest() }, { "vip_bad", () => new RideTest() }, { "vip", () => new GoodRideTest() }, { "pots_lost", () => new PotsTest() }, { "pots", () => new WonPotsTest() },
+            { "journal", () => new JournalTest() }, { "wear", () => new WearTest() }, { "diary", () => new DiaryTest() }, { "diary_sold", () => new SoldDiaryTest() }, { "laddoo", () => new LaddooTest() }, { "laddoo_lost", () => new LostLaddooTest() },
+            { "chanda", () => new ChandaTest() }, { "mela", () => new MelaTest() }, { "mela_late", () => new LateMelaTest() },
+            { "gp", () => new GrandPrixTest() }, { "gp_lost", () => new LostGrandPrixTest() }, { "cup", () => new CupTest() }, { "murgi", () => new MurgiTest() },
             { "shop", () => new ShopTest() }, { "dialogue", () => new DialogueTest() }, { "controls", () => new ControlsTest() },
-            { "look", () => new LookTest() }, { "speed", () => new SpeedTest() },
+            { "look", () => new LookTest() }, { "view", () => new ViewTest() }, { "speed", () => new SpeedTest() },
         };
 
         protected Player p; protected Hud hud; protected FollowCamera cam;

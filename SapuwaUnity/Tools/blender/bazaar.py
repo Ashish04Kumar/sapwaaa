@@ -90,6 +90,12 @@ for name, a in (('bazaar_BaseColor', col), ('bazaar_Normal', nrm * .5 + .5)):
 
 # --- shapes ---------------------------------------------------------------------------------------
 class Shape:
+    def out(s, ref, first):
+        """the faces added since "first" look away from a point: Unity lights and draws the front of a face"""
+        v = np.array(s.v, float)
+        for i in range(first, len(s.f)):
+            a, b, c, d = v[s.f[i]]; n = np.cross(b - a, c - a) + np.cross(c - a, d - a)
+            if np.dot(n, (a + b + c + d) / 4 - np.array(ref, float)) < 0: s.f[i] = s.f[i][::-1]; s.uv[i] = s.uv[i][::-1]
     def __init__(s): s.v = []; s.f = []; s.uv = []; s.smooth = []; s.items = []
     def uvs(s, name, u, v, pad=5):
         x, y, w, h = CELL[name]; return (x + pad + u * (w - 2 * pad)) / N, (y + pad + v * (h - 2 * pad)) / N
@@ -106,16 +112,19 @@ class Shape:
         s.grid(n, 1, lambda u, v: a + (b - a) * v + (x * math.cos(u * 6.2832) + y * math.sin(u * 6.2832)) * (r + ((r2 or r) - r) * v), name, u=(0, .5))
         for e, w in ((a, r), (b, r2 or r)): s.grid(n, 1, lambda u, v: e + (x * math.cos(u * 6.2832) + y * math.sin(u * 6.2832)) * w * v, 'wood', False, (0, .1), (.02, .1))
     def box(s, c, size, name='wood', turn=0., strip=None):
-        cx, cy, cz = c; hx, hy, hz = (k / 2 for k in size); q = random.randrange(8) / 8 if strip is None else strip
+        first = len(s.f); cx, cy, cz = c; hx, hy, hz = (k / 2 for k in size); q = random.randrange(8) / 8 if strip is None else strip
         def P(x, y, z): return cx + x * math.cos(turn) + z * math.sin(turn), cy + y, cz - x * math.sin(turn) + z * math.cos(turn)
         for n, a, b, wa, wb in (((0, hy, 0), (hx, 0, 0), (0, 0, hz), size[0], size[2]), ((0, -hy, 0), (hx, 0, 0), (0, 0, -hz), size[0], size[2]), ((0, 0, hz), (hx, 0, 0), (0, -hy, 0), size[0], size[1]),
                           ((0, 0, -hz), (hx, 0, 0), (0, hy, 0), size[0], size[1]), ((hx, 0, 0), (0, 0, hz), (0, hy, 0), size[2], size[1]), ((-hx, 0, 0), (0, 0, hz), (0, -hy, 0), size[2], size[1])):
             wide = min(max(wb / 2.4, .02), .115) if name == 'wood' else min(wb, 1.)
             s.grid(1, 1, lambda u, v: P(*(n[k] + a[k] * (2 * u - 1) + b[k] * (2 * v - 1) for k in range(3))), name, False, (0, min(wa / 1.6, 1.)), (q + .006, q + .006 + wide) if name == 'wood' else (0, wide))
+        s.out(c, first)
     def lathe(s, c, prof, name, n=14, v=(0, 1)):
+        first = len(s.f)
         for k in range(len(prof) - 1):
             (r0, y0), (r1, y1) = prof[k], prof[k + 1]; t0 = v[0] + (v[1] - v[0]) * k / (len(prof) - 1); t1 = v[0] + (v[1] - v[0]) * (k + 1) / (len(prof) - 1)
             s.grid(n, 1, lambda u, w: (c[0] + math.cos(u * 6.2832) * (r0 + (r1 - r0) * w), c[1] + y0 + (y1 - y0) * w, c[2] + math.sin(u * 6.2832) * (r0 + (r1 - r0) * w)), name, True, (0, 1), (t0, t1))
+        s.f[first:] = [f[::-1] for f in s.f[first:]]; s.uv[first:] = [f[::-1] for f in s.uv[first:]]      # a profile runs upwards on the outside
     def ball(s, c, r, name, nu=8, nv=5, squash=(1, 1, 1), tilt=None, bump=0.):
         """round thing; its top is where v is 1"""
         a = random.random() * 6.28 if tilt is None else tilt[0]; b = (random.random() - .5) * 2.4 if tilt is None else tilt[1]; ph = random.random() * 6
@@ -124,7 +133,7 @@ class Shape:
             x, y, z = math.cos(t) * math.cos(u * 6.2832) * squash[0] * w, math.sin(t) * squash[1], math.cos(t) * math.sin(u * 6.2832) * squash[2] * w
             y, z = y * math.cos(b) - z * math.sin(b), y * math.sin(b) + z * math.cos(b)
             return c[0] + r * (x * math.cos(a) + z * math.sin(a)), c[1] + r * y, c[2] + r * (z * math.cos(a) - x * math.sin(a))
-        s.grid(nu, nv, P, name)
+        first = len(s.f); s.grid(nu, nv, P, name); s.out(c, first)
     def make(s, name, at, mat):
         me = bpy.data.meshes.new(name); ob = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(ob)
         me.from_pydata([(-x, -z, y) for x, y, z in s.v], [], [f[::-1] for f in s.f])

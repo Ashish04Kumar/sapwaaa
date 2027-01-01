@@ -1,0 +1,303 @@
+{
+	"lines": {
+		"SHR_M13_001": {
+			"who": "Sheru",
+			"text": "Beta! Mele ka hero theek hai. Par race ka raja kaun?",
+			"say": "बेटा! मेले का हीरो ठीक है। पर रेस का राजा कौन?",
+			"look": [
+				"grin@0",
+				"smug@6"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M13_001": {
+			"who": "Sapuwa",
+			"text": "Main! Teen pahiye, ek horn, aur poora confidence.",
+			"say": "मैं! तीन पहिये, एक हॉर्न, और पूरा कॉन्फ़िडेंस।",
+			"look": [
+				"smug@0",
+				"grin@6"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M13_002": {
+			"who": "Sheru",
+			"text": "Mere paas bhi gaadi hai. Bina petrol, bina horn.",
+			"say": "मेरे पास भी गाड़ी है। बिना पेट्रोल, बिना हॉर्न।",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M13_002": {
+			"who": "Sapuwa",
+			"text": "Yeh toh Bholu hai! Aur yeh thela kiska hai?",
+			"say": "ये तो भोलू है! और ये ठेला किसका है?",
+			"look": [
+				"shocked@0",
+				"neutral@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M13_003": {
+			"who": "Sheru",
+			"text": "Teen chakkar, beta. Jo pehle aaya, wahi raja.",
+			"say": "तीन चक्कर, बेटा। जो पहले आया, वही राजा।",
+			"look": [
+				"smug@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M13_004": {
+			"who": "Sheru",
+			"text": "Phir se? Bholu abhi garam bhi nahi hua!",
+			"say": "फिर से? भोलू अभी गरम भी नहीं हुआ!",
+			"look": [
+				"laugh@0",
+				"smug@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M13_010": {
+			"who": "Sheru",
+			"text": "Ek... do... Bholu, bhaag!",
+			"say": "एक... दो... भोलू, भाग!",
+			"look": [
+				"smug@0",
+				"grin@2"
+			]
+		},
+		"SAP_M13_010": {
+			"who": "Sapuwa",
+			"text": "Phir teen nahi bola! Yeh iski purani aadat hai!",
+			"say": "फिर तीन नहीं बोला! ये इसकी पुरानी आदत है!",
+			"look": [
+				"angry@0"
+			]
+		},
+		"SAP_M13_011": {
+			"who": "Sapuwa",
+			"text": "Ek chakkar poora! Pahiye garam, dimaag thanda.",
+			"say": "एक चक्कर पूरा! पहिये गरम, दिमाग़ ठंडा।",
+			"look": [
+				"grin@0",
+				"smug@5"
+			]
+		},
+		"SAP_M13_012": {
+			"who": "Sapuwa",
+			"text": "Aakhri chakkar! Horn bajao, raasta khaali karao!",
+			"say": "आख़िरी चक्कर! हॉर्न बजाओ, रास्ता ख़ाली कराओ!",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SHR_M13_020": {
+			"who": "Sheru",
+			"text": "Bholu! Abhi ghaas nahi! Race chal rahi hai!",
+			"say": "भोलू! अभी घास नहीं! रेस चल रही है!",
+			"look": [
+				"angry@0",
+				"scared@4"
+			]
+		},
+		"SAP_M13_020": {
+			"who": "Sapuwa",
+			"text": "Wah! Bholu ne pit stop le liya!",
+			"say": "वाह! भोलू ने पिट स्टॉप ले लिया!",
+			"look": [
+				"laugh@0"
+			]
+		},
+		"SAP_M13_021": {
+			"who": "Sapuwa",
+			"text": "Namaste Sheru Bhai! Chai pe milte hain!",
+			"say": "नमस्ते शेरू भाई! चाय पे मिलते हैं!",
+			"look": [
+				"grin@0",
+				"smug@3"
+			]
+		},
+		"SHR_M13_021": {
+			"who": "Sheru",
+			"text": "Side de, beta! Sher ka thela aa raha hai!",
+			"say": "साइड दे, बेटा! शेर का ठेला आ रहा है!",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SHR_M13_022": {
+			"who": "Sheru",
+			"text": "Petrol khatam? Mera wala toh ghaas pe chalta hai!",
+			"say": "पेट्रोल ख़त्म? मेरा वाला तो घास पे चलता है!",
+			"look": [
+				"laugh@0",
+				"smug@2"
+			]
+		},
+		"SHR_M13_030": {
+			"who": "Sheru",
+			"text": "Ruko! Pehle photo dekhni padegi. Kisi ne li hai?",
+			"say": "रुको! पहले फ़ोटो देखनी पड़ेगी। किसी ने ली है?",
+			"look": [
+				"shocked@0",
+				"peer@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M13_030": {
+			"who": "Sapuwa",
+			"text": "Photo mein bhi main hi aage hoon, Sheru Bhai.",
+			"say": "फ़ोटो में भी मैं ही आगे हूँ, शेरू भाई।",
+			"look": [
+				"smug@0",
+				"grin@7"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M13_031": {
+			"who": "Sheru",
+			"text": "Theek hai, raja tu. Par baal mere zyada achhe hain.",
+			"say": "ठीक है, राजा तू। पर बाल मेरे ज़्यादा अच्छे हैं।",
+			"look": [
+				"sad@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M13_032": {
+			"who": "Sheru",
+			"text": "Do jhande laga diye hain. Ab roz race hogi!",
+			"say": "दो झंडे लगा दिए हैं। अब रोज़ रेस होगी!",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M13_040": {
+			"who": "Sheru",
+			"text": "Dekha? Ek bail ki taaqat, aur ek sher ka style!",
+			"say": "देखा? एक बैल की ताक़त, और एक शेर का स्टाइल!",
+			"look": [
+				"laugh@0",
+				"smug@6"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M13_040": {
+			"who": "Sapuwa",
+			"text": "Bail jeeta hai. Tum toh bas khade the!",
+			"say": "बैल जीता है। तुम तो बस खड़े थे!",
+			"look": [
+				"angry@0",
+				"smug@3"
+			],
+			"gesture": "talk"
+		}
+	},
+	"talks": {
+		"m13_start": [
+			[
+				"SHR_M13_001",
+				"SAP_M13_001",
+				"SHR_M13_002",
+				"SAP_M13_002",
+				"SHR_M13_003"
+			]
+		],
+		"m13_again": [
+			[
+				"SHR_M13_004"
+			]
+		],
+		"m13_count": [
+			[
+				"SHR_M13_010"
+			]
+		],
+		"m13_go": [
+			[
+				"SAP_M13_010"
+			]
+		],
+		"m13_lap": [
+			[
+				"SAP_M13_011"
+			]
+		],
+		"m13_last": [
+			[
+				"SAP_M13_012"
+			]
+		],
+		"m13_grass": [
+			[
+				"SHR_M13_020",
+				"SAP_M13_020"
+			]
+		],
+		"m13_past": [
+			[
+				"SAP_M13_021"
+			]
+		],
+		"m13_passed": [
+			[
+				"SHR_M13_021"
+			],
+			[
+				"SHR_M13_022"
+			]
+		],
+		"m13_won": [
+			[
+				"SHR_M13_030",
+				"SAP_M13_030",
+				"SHR_M13_031",
+				"SHR_M13_032"
+			]
+		],
+		"m13_lost": [
+			[
+				"SHR_M13_040",
+				"SAP_M13_040"
+			]
+		]
+	},
+	"rules": {
+		"m13_go": {
+			"rank": "mission"
+		},
+		"m13_lap": {
+			"rank": "mission"
+		},
+		"m13_last": {
+			"rank": "mission"
+		},
+		"m13_grass": {
+			"rank": "mission"
+		},
+		"m13_past": {
+			"rank": "mission"
+		},
+		"m13_passed": {
+			"rank": "mission"
+		},
+		"m13_start": {
+			"rank": "story"
+		},
+		"m13_again": {
+			"rank": "story"
+		},
+		"m13_count": {
+			"rank": "story"
+		},
+		"m13_won": {
+			"rank": "story"
+		},
+		"m13_lost": {
+			"rank": "story"
+		}
+	}
+}

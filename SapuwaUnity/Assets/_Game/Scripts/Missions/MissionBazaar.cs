@@ -283,6 +283,7 @@ namespace Sapuwa
                 sheru.Feel("smug");
                 await Async.Wait(0.8f);
                 p.view.Release();
+                _tried = false;
                 Missions.Complete(_stock >= Good ? Missions.Running.bonus : 0);
                 _scene = false;
                 bull.spot.usable = true;

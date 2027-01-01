@@ -81,6 +81,7 @@ namespace Sapuwa
                     if (Save.Money < it.price)
                     {
                         _panel.Refuse();
+                        Save.AddCount("poor");
                         if (keeper) keeper.Act("laugh");
                         await Game.I.dialogue.Quiet();
                         await Say("shop_poor");
@@ -177,6 +178,7 @@ namespace Sapuwa
             Look(_p.transform.position, false);
             await d.Play("dada_paheli");
             if (!d.Chosen.StartsWith("paheli_sahi")) return;
+            Save.AddCount("paheli");
             Save.AddMoney(Array.Find(Game.I.data.paanShop.items, i => i.id == "chai").price);
             coins.PlayAt(coins.clip);
         }

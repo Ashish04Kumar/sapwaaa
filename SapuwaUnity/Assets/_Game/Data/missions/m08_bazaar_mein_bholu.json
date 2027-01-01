@@ -1,0 +1,31 @@
+{
+	"id": "M08",
+	"title": "Bazaar Mein Bholu",
+	"after": "M07",
+	"money": 120,
+	"bonus": 30,
+	"from": "haat_dada",
+	"steps": [
+		{
+			"id": "go",
+			"text": "Run to the bazaar",
+			"target": "haat"
+		},
+		{
+			"id": "shoo",
+			"text": "Shoo Bholu away from the stalls!",
+			"target": "bull"
+		},
+		{
+			"id": "water",
+			"text": "Pump water for Bholu",
+			"target": "pump"
+		},
+		{
+			"id": "back",
+			"text": "Tell Sheru that it is safe",
+			"target": "haat_cart"
+		}
+	],
+	"tale": "Bholu ne bazaar ko buffet samajh liya. Teekhi mirch ne sikhaya sabak."
+}

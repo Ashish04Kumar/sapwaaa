@@ -1,0 +1,53 @@
+# secrets
+*.env
+keys.env
+
+# Unity makes these again by itself
+/SapuwaUnity/Library/
+/SapuwaUnity/Temp/
+/SapuwaUnity/Logs/
+/SapuwaUnity/UserSettings/
+/SapuwaUnity/obj/
+/SapuwaUnity/.utmp/
+/SapuwaUnity/build/
+*.csproj
+*.sln
+*.slnx
+
+# APK and test player: larger than GitHub allows (100 MB a file)
+/SapuwaUnity/Builds/
+
+# The shopkeeper's model: creator and licence unknown (SapuwaUnity/Docs/ATTRIBUTION_AND_LICENSES.md),
+# so it is not put on a public page. Without these files the shop has no shopkeeper.
+/SapuwaUnity/Assets/_Game/Art/Characters/dadaji/
+/SapuwaUnity/Assets/_Game/Art/Characters/dadaji.meta
+/SapuwaUnity/Assets/_Game/Art/Generated/dadaji*
+
+# output of the helper scripts
+/handover/work/
+__pycache__/
+
+# Voices: only the recipes, the sample and the chosen lines; no trial takes, no logs, no account files
+/VoiceLab/*
+!/VoiceLab/*.py
+!/VoiceLab/voice_final.json
+!/VoiceLab/sheru_final.json
+!/VoiceLab/maya/
+/VoiceLab/maya/*
+!/VoiceLab/maya/*.py
+!/VoiceLab/maya/run_on_kaggle.sh
+!/VoiceLab/maya/lines.json
+!/VoiceLab/maya/chosen.json
+!/VoiceLab/maya/reference.wav
+!/VoiceLab/maya_missions/
+/VoiceLab/maya_missions/*
+!/VoiceLab/maya_missions/*.py
+!/VoiceLab/maya_missions/*.sh
+!/VoiceLab/maya_missions/lines.json
+!/VoiceLab/maya_missions/chosen.json
+!/VoiceLab/maya_missions/chosen/
+!/VoiceLab/takes/
+/VoiceLab/takes/*
+!/VoiceLab/takes/sheru_missions/
+/VoiceLab/takes/sheru_missions/*
+!/VoiceLab/takes/sheru_missions/SHR_*.wav

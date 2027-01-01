@@ -1,0 +1,230 @@
+{
+	"lines": {
+		"SHR_M04_001": {
+			"who": "Sheru",
+			"text": "Suna hai gaon mein sabse tez tu bhaagta hai?",
+			"say": "सुना है गाँव में सबसे तेज़ तू भागता है?",
+			"look": [
+				"peer@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M04_001": {
+			"who": "Sapuwa",
+			"text": "Haan! Udhaar maangne walon se poochh lo.",
+			"say": "हाँ! उधार माँगने वालों से पूछ लो।",
+			"look": [
+				"smug@0",
+				"grin@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M04_002": {
+			"who": "Sheru",
+			"text": "Toh ho jaaye race! Jhande tak, aur wapas.",
+			"say": "तो हो जाए रेस! झंडे तक, और वापस।",
+			"look": [
+				"grin@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M04_002": {
+			"who": "Sapuwa",
+			"text": "Manzoor! Jo haara, woh chai pilaayega.",
+			"say": "मंज़ूर! जो हारा, वो चाय पिलाएगा।",
+			"look": [
+				"grin@0",
+				"smug@1"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M04_010": {
+			"who": "Sheru",
+			"text": "Phir aa gaya? Haarne ka shauk hai kya?",
+			"say": "फिर आ गया? हारने का शौक़ है क्या?",
+			"look": [
+				"smug@0",
+				"laugh@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M04_010": {
+			"who": "Sapuwa",
+			"text": "Is baar teen tak ginna, Sheru Bhai!",
+			"say": "इस बार तीन तक गिनना, शेरू भाई!",
+			"look": [
+				"angry@0",
+				"smug@5"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M04_020": {
+			"who": "Sheru",
+			"text": "Taiyaar? Ek... do...",
+			"say": "तैयार? एक... दो...",
+			"look": [
+				"smug@0",
+				"grin@2"
+			]
+		},
+		"SAP_M04_020": {
+			"who": "Sapuwa",
+			"text": "Arre! Teen kahan gaya? Cheater!",
+			"say": "अरे! तीन कहाँ गया? चीटर!",
+			"look": [
+				"shocked@0",
+				"angry@4"
+			]
+		},
+		"SHR_M04_030": {
+			"who": "Sheru",
+			"text": "Ek minute! Mere baal bigad gaye.",
+			"say": "एक मिनट! मेरे बाल बिगड़ गए।",
+			"look": [
+				"shocked@0",
+				"sad@2"
+			]
+		},
+		"DAD_M04_001": {
+			"who": "Chunni Dada",
+			"text": "Bhaag beta, bhaag! Sher peeche hai!",
+			"say": "भाग बेटा, भाग! शेर पीछे है!",
+			"look": [
+				"grin@0",
+				"laugh@3"
+			],
+			"gesture": "laugh"
+		},
+		"SHR_M04_040": {
+			"who": "Sheru",
+			"text": "Ruko ruko! Mere joote mein kankad tha.",
+			"say": "रुको रुको! मेरे जूते में कंकड़ था।",
+			"look": [
+				"shocked@0",
+				"sad@2"
+			],
+			"gesture": "no"
+		},
+		"SAP_M04_040": {
+			"who": "Sapuwa",
+			"text": "Sher haar gaya! Jungle mein chhutti kar do.",
+			"say": "शेर हार गया! जंगल में छुट्टी कर दो।",
+			"look": [
+				"laugh@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M04_041": {
+			"who": "Sheru",
+			"text": "Haara nahi, beta. Dost ko jeetne diya. Yeh le inaam.",
+			"say": "हारा नहीं, बेटा। दोस्त को जीतने दिया। ये ले इनाम।",
+			"look": [
+				"peer@0",
+				"grin@3"
+			],
+			"gesture": "yes"
+		},
+		"SAP_M04_041": {
+			"who": "Sapuwa",
+			"text": "Dost bola? Toh chai bhi tu hi pilaayega!",
+			"say": "दोस्त बोला? तो चाय भी तू ही पिलाएगा!",
+			"look": [
+				"shocked@0",
+				"grin@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M04_050": {
+			"who": "Sheru",
+			"text": "Dekha? Sher toh sher hota hai!",
+			"say": "देखा? शेर तो शेर होता है!",
+			"look": [
+				"laugh@0",
+				"smug@1"
+			],
+			"gesture": "dance"
+		},
+		"SAP_M04_050": {
+			"who": "Sapuwa",
+			"text": "Teen bole bina bhaaga tha! Yeh race nahi, chori hai.",
+			"say": "तीन बोले बिना भागा था! ये रेस नहीं, चोरी है।",
+			"look": [
+				"angry@0"
+			],
+			"gesture": "no"
+		},
+		"SHR_M04_051": {
+			"who": "Sheru",
+			"text": "Dada ki chai pi ke aana, beta. Phir dekhte hain.",
+			"say": "दादा की चाय पी के आना, बेटा। फिर देखते हैं।",
+			"look": [
+				"peer@0",
+				"smug@7"
+			],
+			"gesture": "talk"
+		}
+	},
+	"talks": {
+		"m04_start": [
+			[
+				"SHR_M04_001",
+				"SAP_M04_001",
+				"SHR_M04_002",
+				"SAP_M04_002"
+			]
+		],
+		"m04_again": [
+			[
+				"SHR_M04_010",
+				"SAP_M04_010"
+			]
+		],
+		"m04_count": [
+			[
+				"SHR_M04_020"
+			]
+		],
+		"m04_go": [
+			[
+				"SAP_M04_020"
+			]
+		],
+		"m04_hair": [
+			[
+				"SHR_M04_030"
+			]
+		],
+		"m04_dada": [
+			[
+				"DAD_M04_001"
+			]
+		],
+		"m04_won": [
+			[
+				"SHR_M04_040",
+				"SAP_M04_040",
+				"SHR_M04_041",
+				"SAP_M04_041"
+			]
+		],
+		"m04_lost": [
+			[
+				"SHR_M04_050",
+				"SAP_M04_050",
+				"SHR_M04_051"
+			]
+		]
+	},
+	"rank": "mission",
+	"rules": {
+		"m04_hair": {
+			"rank": "ambient"
+		},
+		"m04_dada": {
+			"rank": "ambient"
+		}
+	}
+}

@@ -1,0 +1,154 @@
+{
+	"lines": {
+		"SAP_M02_001": {
+			"who": "Sapuwa",
+			"text": "Arre, meri chitthi? Likha hai, chaar matke auto mein rakh diye hain.",
+			"say": "अरे, मेरी चिट्ठी? लिखा है, चार मटके ऑटो में रख दिए हैं।",
+			"look": [
+				"shocked@0",
+				"neutral@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M02_002": {
+			"who": "Sapuwa",
+			"text": "Teen ghar pahuncha do. Ek extra hai, kyunki tumhari driving dekhi hai.",
+			"say": "तीन घर पहुँचा दो। एक एक्स्ट्रा है, क्योंकि तुम्हारी ड्राइविंग देखी है।",
+			"look": [
+				"neutral@0",
+				"angry@6"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M02_003": {
+			"who": "Sapuwa",
+			"text": "Beizzati bhi, kaam bhi! Chalo, paise toh milenge.",
+			"say": "बेइज़्ज़ती भी, काम भी! चलो, पैसे तो मिलेंगे।",
+			"look": [
+				"angry@0",
+				"grin@4"
+			],
+			"gesture": "no"
+		},
+		"SAP_M02_010": {
+			"who": "Sapuwa",
+			"text": "Chal meri rani! Aaram se, peeche matke baithe hain.",
+			"say": "चल मेरी रानी! आराम से, पीछे मटके बैठे हैं।",
+			"look": [
+				"grin@0",
+				"smug@3"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_M02_020": {
+			"who": "Sapuwa",
+			"text": "Gaya ek matka! Mitti ka tha, mitti mein mil gaya.",
+			"say": "गया एक मटका! मिट्टी का था, मिट्टी में मिल गया।",
+			"look": [
+				"shocked@0",
+				"sad@3"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_M02_021": {
+			"who": "Sapuwa",
+			"text": "Itne matke toot gaye? Ab toh sirf tukde bache hain!",
+			"say": "इतने मटके टूट गए? अब तो सिर्फ़ टुकड़े बचे हैं!",
+			"look": [
+				"shocked@0",
+				"sad@4"
+			],
+			"gesture": "no"
+		},
+		"SAP_M02_030": {
+			"who": "Sapuwa",
+			"text": "Ek matka delivery ho gaya. Paanch star dena, haan!",
+			"say": "एक मटका डिलीवरी हो गया। पाँच स्टार देना, हाँ!",
+			"look": [
+				"smug@0",
+				"grin@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M02_031": {
+			"who": "Sapuwa",
+			"text": "Do ho gaye. Main toh poora matka express hoon!",
+			"say": "दो हो गए। मैं तो पूरा मटका एक्सप्रेस हूँ!",
+			"look": [
+				"smug@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M02_040": {
+			"who": "Sapuwa",
+			"text": "Teeno pahunch gaye! Paise darwaze ke neeche rakhe hain. Imaandaar gaon hai.",
+			"say": "तीनों पहुँच गए! पैसे दरवाज़े के नीचे रखे हैं। ईमानदार गाँव है।",
+			"look": [
+				"grin@0",
+				"smug@9"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M02_041": {
+			"who": "Sapuwa",
+			"text": "Teeno pahunch gaye, aur extra matka bhi bach gaya! Dekhi meri driving?",
+			"say": "तीनों पहुँच गए, और एक्स्ट्रा मटका भी बच गया! देखी मेरी ड्राइविंग?",
+			"look": [
+				"grin@0",
+				"smug@9"
+			],
+			"gesture": "talk"
+		}
+	},
+	"talks": {
+		"m02_letter": [
+			[
+				"SAP_M02_001",
+				"SAP_M02_002",
+				"SAP_M02_003"
+			]
+		],
+		"m02_start": [
+			[
+				"SAP_M02_010"
+			]
+		],
+		"m02_broken": [
+			[
+				"SAP_M02_020"
+			]
+		],
+		"m02_failed": [
+			[
+				"SAP_M02_021"
+			]
+		],
+		"m02_one": [
+			[
+				"SAP_M02_030"
+			]
+		],
+		"m02_two": [
+			[
+				"SAP_M02_031"
+			]
+		],
+		"m02_end": [
+			[
+				"SAP_M02_040"
+			]
+		],
+		"m02_end_extra": [
+			[
+				"SAP_M02_041"
+			]
+		]
+	},
+	"rank": "mission",
+	"rules": {
+		"m02_broken": {
+			"patience": 3
+		}
+	}
+}

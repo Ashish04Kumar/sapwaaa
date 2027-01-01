@@ -1,0 +1,152 @@
+{
+	"lines": {
+		"SAP_KAN_001": {
+			"who": "Sapuwa",
+			"text": "Arre, kancha! Bachpan mein main iska badshah tha.",
+			"say": "अरे, कंचा! बचपन में मैं इसका बादशाह था।",
+			"look": [
+				"shocked@0",
+				"grin@1"
+			]
+		},
+		"SAP_KAN_002": {
+			"who": "Sapuwa",
+			"text": "Paanch kanche! Jeb mein sangeet baj raha hai.",
+			"say": "पाँच कंचे! जेब में संगीत बज रहा है।",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SAP_KAN_003": {
+			"who": "Sapuwa",
+			"text": "Das kanche! Masterji dekhte toh chheen lete.",
+			"say": "दस कंचे! मास्टरजी देखते तो छीन लेते।",
+			"look": [
+				"grin@0",
+				"scared@2"
+			]
+		},
+		"SAP_KAN_004": {
+			"who": "Sapuwa",
+			"text": "Pandrah! Aadha khazaana mera hua.",
+			"say": "पंद्रह! आधा ख़ज़ाना मेरा हुआ।",
+			"look": [
+				"smug@0",
+				"grin@1"
+			]
+		},
+		"SAP_KAN_005": {
+			"who": "Sapuwa",
+			"text": "Bees kanche! Ab toh jeb bhi izzat se bolti hai.",
+			"say": "बीस कंचे! अब तो जेब भी इज़्ज़त से बोलती है।",
+			"look": [
+				"smug@0"
+			]
+		},
+		"SAP_KAN_006": {
+			"who": "Sapuwa",
+			"text": "Pachees! Bas paanch aur, phir raaj mera.",
+			"say": "पच्चीस! बस पाँच और, फिर राज मेरा।",
+			"look": [
+				"grin@0",
+				"smug@4"
+			]
+		},
+		"SAP_KAN_007": {
+			"who": "Sapuwa",
+			"text": "Tees kanche! Kancha King Sapuwa ko salaam karo!",
+			"say": "तीस कंचे! कंचा किंग सपुवा को सलाम करो!",
+			"look": [
+				"laugh@0",
+				"smug@2"
+			]
+		},
+		"SAP_WEA_001": {
+			"who": "Sapuwa",
+			"text": "Waah! Aaina hota toh khud sharma jaata.",
+			"say": "वाह! आईना होता तो ख़ुद शर्मा जाता।",
+			"look": [
+				"shocked@0",
+				"smug@1"
+			]
+		},
+		"SAP_WEA_002": {
+			"who": "Sapuwa",
+			"text": "Style toh pehle bhi tha. Ab saboot hai.",
+			"say": "स्टाइल तो पहले भी था। अब सबूत है।",
+			"look": [
+				"smug@0",
+				"grin@5"
+			]
+		},
+		"SAP_WEA_003": {
+			"who": "Sapuwa",
+			"text": "Ab koi dekhega toh do baar dekhega.",
+			"say": "अब कोई देखेगा तो दो बार देखेगा।",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SAP_WEA_004": {
+			"who": "Sapuwa",
+			"text": "Bina sajaawat ke bhi hero hoon main.",
+			"say": "बिना सजावट के भी हीरो हूँ मैं।",
+			"look": [
+				"smug@0"
+			]
+		}
+	},
+	"talks": {
+		"kancha_1": [
+			[
+				"SAP_KAN_001"
+			]
+		],
+		"kancha_5": [
+			[
+				"SAP_KAN_002"
+			]
+		],
+		"kancha_10": [
+			[
+				"SAP_KAN_003"
+			]
+		],
+		"kancha_15": [
+			[
+				"SAP_KAN_004"
+			]
+		],
+		"kancha_20": [
+			[
+				"SAP_KAN_005"
+			]
+		],
+		"kancha_25": [
+			[
+				"SAP_KAN_006"
+			]
+		],
+		"kancha_30": [
+			[
+				"SAP_KAN_007"
+			]
+		],
+		"wear": [
+			[
+				"SAP_WEA_001"
+			],
+			[
+				"SAP_WEA_002"
+			],
+			[
+				"SAP_WEA_003"
+			]
+		],
+		"wear_off": [
+			[
+				"SAP_WEA_004"
+			]
+		]
+	}
+}

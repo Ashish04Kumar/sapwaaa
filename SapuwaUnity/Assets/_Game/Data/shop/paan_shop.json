@@ -1,0 +1,23 @@
+{
+	"title": "PAAN KI DUKAN",
+	"items": [
+		{
+			"id": "chai",
+			"name": "Chai",
+			"price": 10,
+			"hint": "Sprint faster for 1 minute"
+		},
+		{
+			"id": "paan",
+			"name": "Meetha Paan",
+			"price": 15,
+			"hint": "Keeps him smiling for 1 minute"
+		},
+		{
+			"id": "matka",
+			"name": "Matka",
+			"price": 40,
+			"hint": "Put it where you like. Do not run!"
+		}
+	]
+}

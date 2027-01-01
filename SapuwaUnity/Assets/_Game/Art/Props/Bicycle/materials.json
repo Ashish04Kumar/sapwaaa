@@ -1,0 +1,38 @@
+{
+ "materials": {
+  "bicycle_spokes": {
+   "baseMap": "textures/bicycle_spokes_BaseColor.png",
+   "metallic": 0.0,
+   "smoothness": 0.18,
+   "surface": "cutout",
+   "twoSided": true
+  },
+  "bicycle": {
+   "baseMap": "textures/bicycle_BaseColor.jpg",
+   "metallic": 0.35,
+   "smoothness": 0.62,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Bicycle.fbx": {
+   "source": "p12",
+   "parts": [
+    "Bicycle",
+    "Bicycle_Spokes"
+   ],
+   "tris": 3718,
+   "materials": [
+    "bicycle",
+    "bicycle_spokes"
+   ],
+   "size_m": [
+    0.35,
+    1.78,
+    1.01
+   ],
+   "lowest_m": 0.012
+  }
+ }
+}

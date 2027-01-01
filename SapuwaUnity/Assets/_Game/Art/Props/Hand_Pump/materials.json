@@ -1,0 +1,59 @@
+{
+ "materials": {
+  "Screws": {
+   "baseMap": "textures/Screws_BaseColor.jpg",
+   "normalMap": "textures/Screws_Normal.png",
+   "ormMap": "textures/Screws_ORM.png",
+   "metallicMean": 0.0,
+   "smoothnessMean": 0.29,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "Metal": {
+   "baseMap": "textures/Metal_BaseColor.jpg",
+   "normalMap": "textures/Metal_Normal.png",
+   "ormMap": "textures/Metal_ORM.png",
+   "metallicMean": 0.21,
+   "smoothnessMean": 0.36,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Pump_Bucket.fbx": {
+   "source": "p06b",
+   "parts": [
+    "Bucket"
+   ],
+   "tris": 424,
+   "materials": [
+    "Metal"
+   ],
+   "size_m": [
+    0.27,
+    0.28,
+    0.3
+   ],
+   "lowest_m": 0.0
+  },
+  "Hand_Pump.fbx": {
+   "source": "p06b",
+   "parts": [
+    "Pump_Body",
+    "Pump_Lever",
+    "Pump_Rod"
+   ],
+   "tris": 4247,
+   "materials": [
+    "Metal",
+    "Screws"
+   ],
+   "size_m": [
+    0.44,
+    0.99,
+    1.35
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

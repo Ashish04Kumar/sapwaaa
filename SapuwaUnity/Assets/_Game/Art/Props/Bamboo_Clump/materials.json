@@ -1,0 +1,37 @@
+{
+ "materials": {
+  "bamboo_stem": {
+   "baseMap": "textures/bamboo_stem_BaseColor.jpg",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "bamboo_leaves": {
+   "baseMap": "textures/bamboo_leaves_BaseColor.png",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "surface": "cutout",
+   "twoSided": true
+  }
+ },
+ "models": {
+  "Bamboo_Clump.fbx": {
+   "source": "p23",
+   "parts": [
+    "Bamboo_Clump"
+   ],
+   "tris": 2340,
+   "materials": [
+    "bamboo_leaves",
+    "bamboo_stem"
+   ],
+   "size_m": [
+    2.6,
+    2.65,
+    4.6
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

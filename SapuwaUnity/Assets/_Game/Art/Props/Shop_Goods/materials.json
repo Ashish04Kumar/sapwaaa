@@ -1,0 +1,40 @@
+{
+ "materials": {
+  "shop_goods": {
+   "baseMap": "textures/shop_goods_BaseColor.png",
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "shop_glass": {
+   "baseColor": [
+    0.75,
+    0.85,
+    0.84
+   ],
+   "smoothness": 0.94,
+   "metallic": 0.0,
+   "surface": "transparent",
+   "alpha": 0.2,
+   "twoSided": false
+  },
+  "bulb": {
+   "baseColor": [
+    1,
+    0.8,
+    0.5
+   ],
+   "smoothness": 0.6,
+   "metallic": 0.0,
+   "surface": "opaque",
+   "twoSided": false,
+   "emission": [
+    1,
+    0.72,
+    0.36
+   ],
+   "emissionStrength": 5.0
+  }
+ }
+}

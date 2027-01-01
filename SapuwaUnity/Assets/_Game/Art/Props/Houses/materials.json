@@ -1,0 +1,261 @@
+{
+ "materials": {
+  "house_thatched": {
+   "baseMap": "textures/house_thatched_BaseColor.jpg",
+   "ormMap": "textures/house_thatched_ORM.png",
+   "metallicMean": 0.0,
+   "smoothnessMean": 0.17,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "roof_khaprail": {
+   "baseMap": "textures/roof_khaprail_BaseColor.jpg",
+   "normalMap": "textures/roof_khaprail_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "wood_brown": {
+   "baseMap": "textures/wood_brown_BaseColor.jpg",
+   "normalMap": "textures/wood_brown_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "plaster_geru": {
+   "baseMap": "textures/plaster_geru_BaseColor.jpg",
+   "normalMap": "textures/plaster_geru_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "wood_blue": {
+   "baseMap": "textures/wood_blue_BaseColor.jpg",
+   "normalMap": "textures/wood_blue_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "iron": {
+   "baseColor": [
+    0.256,
+    0.256,
+    0.268
+   ],
+   "metallic": 0.8,
+   "smoothness": 0.55,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "concrete": {
+   "baseMap": "textures/concrete_BaseColor.jpg",
+   "normalMap": "textures/concrete_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "wall_cream": {
+   "baseMap": "textures/wall_cream_BaseColor.jpg",
+   "normalMap": "textures/wall_cream_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "plaster_teal": {
+   "baseMap": "textures/plaster_teal_BaseColor.jpg",
+   "normalMap": "textures/plaster_teal_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "wood_green": {
+   "baseMap": "textures/wood_green_BaseColor.jpg",
+   "normalMap": "textures/wood_green_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "plaster_mud": {
+   "baseMap": "textures/plaster_mud_BaseColor.jpg",
+   "normalMap": "textures/plaster_mud_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "roof_dark": {
+   "baseMap": "textures/roof_dark_BaseColor.jpg",
+   "normalMap": "textures/roof_dark_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "wall_white": {
+   "baseMap": "textures/wall_white_BaseColor.jpg",
+   "normalMap": "textures/wall_white_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "dark": {
+   "baseColor": [
+    0.134,
+    0.129,
+    0.123
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.0,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "sign_panchayat": {
+   "baseMap": "textures/sign_panchayat_BaseColor.jpg",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "plaster_yellow": {
+   "baseMap": "textures/plaster_yellow_BaseColor.jpg",
+   "normalMap": "textures/plaster_yellow_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "wall_peach": {
+   "baseMap": "textures/wall_peach_BaseColor.jpg",
+   "normalMap": "textures/wall_peach_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "roof_mangalore": {
+   "baseMap": "textures/roof_mangalore_BaseColor.jpg",
+   "normalMap": "textures/roof_mangalore_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "House_Thatched.fbx": {
+   "source": "House_Thatched",
+   "parts": [
+    "House_Thatched"
+   ],
+   "tris": 4100,
+   "materials": [
+    "house_thatched"
+   ],
+   "size_m": [
+    8.33,
+    7.5,
+    6.0
+   ],
+   "lowest_m": 0.0
+  },
+  "House_Tiled.fbx": {
+   "source": "House_Tiled",
+   "parts": [
+    "House_Tiled"
+   ],
+   "tris": 2478,
+   "materials": [
+    "concrete",
+    "iron",
+    "plaster_geru",
+    "roof_khaprail",
+    "wall_cream",
+    "wood_blue",
+    "wood_brown"
+   ],
+   "size_m": [
+    10.8,
+    10.98,
+    6.1
+   ],
+   "lowest_m": 0.0
+  },
+  "House_Mud.fbx": {
+   "source": "House_Mud",
+   "parts": [
+    "House_Mud"
+   ],
+   "tris": 855,
+   "materials": [
+    "concrete",
+    "iron",
+    "plaster_mud",
+    "plaster_teal",
+    "roof_dark",
+    "wood_brown",
+    "wood_green"
+   ],
+   "size_m": [
+    7.62,
+    6.33,
+    4.1
+   ],
+   "lowest_m": 0.0
+  },
+  "Panchayat.fbx": {
+   "source": "Panchayat",
+   "parts": [
+    "Panchayat"
+   ],
+   "tris": 1397,
+   "materials": [
+    "concrete",
+    "dark",
+    "iron",
+    "plaster_geru",
+    "plaster_yellow",
+    "sign_panchayat",
+    "wall_white",
+    "wood_brown",
+    "wood_green"
+   ],
+   "size_m": [
+    7.91,
+    7.55,
+    4.0
+   ],
+   "lowest_m": 0.0
+  },
+  "House_TwoStorey.fbx": {
+   "source": "House_TwoStorey",
+   "parts": [
+    "House_TwoStorey"
+   ],
+   "tris": 1926,
+   "materials": [
+    "iron",
+    "plaster_mud",
+    "roof_mangalore",
+    "wall_peach",
+    "wall_white",
+    "wood_blue",
+    "wood_brown"
+   ],
+   "size_m": [
+    10.84,
+    6.96,
+    6.6
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

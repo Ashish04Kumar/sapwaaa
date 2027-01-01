@@ -1,0 +1,149 @@
+{
+	"lines": {
+		"AMA_VIL_001": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Jiski bakri meri chhat pe hai, utaar le!",
+			"say": "सुनो सुनो! जिसकी बकरी मेरी छत पे है, उतार ले!"
+		},
+		"AMA_VIL_002": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Bijli aane wali hai. Kab? Yeh mat poocho!",
+			"say": "सुनो सुनो! बिजली आने वाली है। कब? ये मत पूछो!"
+		},
+		"AMA_VIL_003": {
+			"who": "Sarpanch Amma",
+			"text": "Suno! Pump pe jhagda mat karo. Paani sabka, baalti meri!",
+			"say": "सुनो! पंप पे झगड़ा मत करो। पानी सबका, बाल्टी मेरी!"
+		},
+		"AMA_VIL_004": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Kal mausam saaf rahega, agar baarish nahi hui toh.",
+			"say": "सुनो सुनो! कल मौसम साफ़ रहेगा, अगर बारिश नहीं हुई तो।"
+		},
+		"AMA_VIL_005": {
+			"who": "Sarpanch Amma",
+			"text": "Sapuwa! Horn kam baja! Main so rahi hoon!",
+			"say": "सपुवा! हॉर्न कम बजा! मैं सो रही हूँ!"
+		},
+		"AMA_VIL_006": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Masterji ki kitaab mili hai. Bilkul nayi hai!",
+			"say": "सुनो सुनो! मास्टरजी की किताब मिली है। बिल्कुल नई है!"
+		},
+		"AMA_VIL_007": {
+			"who": "Sarpanch Amma",
+			"text": "Testing, testing! Awaaz aa rahi hai? Nahi? Phir bhi suno!",
+			"say": "टेस्टिंग, टेस्टिंग! आवाज़ आ रही है? नहीं? फिर भी सुनो!"
+		},
+		"AMA_VIL_008": {
+			"who": "Sarpanch Amma",
+			"text": "Suno! Sher ko photo ke liye tang mat karo. Khud aayega!",
+			"say": "सुनो! शेर को फ़ोटो के लिए तंग मत करो। ख़ुद आएगा!"
+		},
+		"AMA_VIL_010": {
+			"who": "Sarpanch Amma",
+			"text": "Kaun? Sapuwa? Loudspeaker mein ungli mat daal!",
+			"say": "कौन? सपुवा? लाउडस्पीकर में उँगली मत डाल!"
+		},
+		"SAP_AMA_001": {
+			"who": "Sapuwa",
+			"text": "Amma, aap dikhti kyun nahi ho?",
+			"say": "अम्मा, आप दिखती क्यों नहीं हो?",
+			"look": [
+				"neutral@0",
+				"smug@2"
+			],
+			"gesture": "talk"
+		},
+		"AMA_VIL_011": {
+			"who": "Sarpanch Amma",
+			"text": "Shakal dekh ke log kaam maangte hain. Awaaz kaafi hai!",
+			"say": "शक्ल देख के लोग काम माँगते हैं। आवाज़ काफ़ी है!"
+		},
+		"SAP_AMA_002": {
+			"who": "Sapuwa",
+			"text": "Amma, koi kaam hai? Paise wala?",
+			"say": "अम्मा, कोई काम है? पैसे वाला?",
+			"look": [
+				"grin@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"AMA_VIL_012": {
+			"who": "Sarpanch Amma",
+			"text": "Hai! Mere liye sau tak ginti gin. Muft mein!",
+			"say": "है! मेरे लिए सौ तक गिनती गिन। मुफ़्त में!"
+		},
+		"SAP_AMA_003": {
+			"who": "Sapuwa",
+			"text": "Amma, aapki awaaz bahut meethi hai.",
+			"say": "अम्मा, आपकी आवाज़ बहुत मीठी है।",
+			"look": [
+				"grin@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"AMA_VIL_013": {
+			"who": "Sarpanch Amma",
+			"text": "Jhooth! Kal kisne bola tha ki kauwa bol raha hai?",
+			"say": "झूठ! कल किसने बोला था कि कौवा बोल रहा है?"
+		}
+	},
+	"talks": {
+		"amma_says": [
+			[
+				"AMA_VIL_001"
+			],
+			[
+				"AMA_VIL_002"
+			],
+			[
+				"AMA_VIL_003"
+			],
+			[
+				"AMA_VIL_004"
+			],
+			[
+				"AMA_VIL_006"
+			],
+			[
+				"AMA_VIL_007"
+			],
+			[
+				"AMA_VIL_008"
+			]
+		],
+		"amma_horn": [
+			[
+				"AMA_VIL_005"
+			]
+		],
+		"amma": [
+			[
+				"AMA_VIL_010",
+				"SAP_AMA_001",
+				"AMA_VIL_011"
+			],
+			[
+				"SAP_AMA_002",
+				"AMA_VIL_012"
+			],
+			[
+				"SAP_AMA_003",
+				"AMA_VIL_013"
+			]
+		]
+	},
+	"rules": {
+		"amma_says": {
+			"rank": "ambient",
+			"cooldown": 100
+		},
+		"amma_horn": {
+			"rank": "ambient",
+			"cooldown": 240
+		}
+	}
+}

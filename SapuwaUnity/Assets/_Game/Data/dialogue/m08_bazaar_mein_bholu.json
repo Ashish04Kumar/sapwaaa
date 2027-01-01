@@ -1,0 +1,343 @@
+{
+	"lines": {
+		"DAD_M08_001": {
+			"who": "Chunni Dada",
+			"text": "Beta! Aaj haat laga hai, aur saare dukaandaar khaana khaane gaye.",
+			"say": "बेटा! आज हाट लगा है, और सारे दुकानदार खाना खाने गए।",
+			"look": [
+				"grin@0",
+				"sad@6"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M08_001": {
+			"who": "Sapuwa",
+			"text": "Toh sabzi ke paas kaun hai?",
+			"say": "तो सब्ज़ी के पास कौन है?",
+			"look": [
+				"neutral@0"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M08_002": {
+			"who": "Chunni Dada",
+			"text": "Bholu!",
+			"say": "भोलू!",
+			"look": [
+				"scared@0"
+			]
+		},
+		"SAP_M08_002": {
+			"who": "Sapuwa",
+			"text": "Waah, Bholu chowkidaar ban gaya?",
+			"say": "वाह, भोलू चौकीदार बन गया?",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M08_003": {
+			"who": "Chunni Dada",
+			"text": "Chowkidaar nahi, grahak! Bina paise wala!",
+			"say": "चौकीदार नहीं, ग्राहक! बिना पैसे वाला!",
+			"look": [
+				"angry@0",
+				"shocked@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M08_003": {
+			"who": "Sapuwa",
+			"text": "Bina paise wala grahak toh main hoon! Abhi jaata hoon.",
+			"say": "बिना पैसे वाला ग्राहक तो मैं हूँ! अभी जाता हूँ।",
+			"look": [
+				"shocked@0",
+				"smug@7"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M08_010": {
+			"who": "Chunni Dada",
+			"text": "Woh bail phir ghus gaya! Is baar jaldi bhaag, beta.",
+			"say": "वो बैल फिर घुस गया! इस बार जल्दी भाग, बेटा।",
+			"look": [
+				"angry@0",
+				"scared@5"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M08_001": {
+			"who": "Sheru",
+			"text": "Beta! Main yahan upar hoon. Nazar rakh raha hoon!",
+			"say": "बेटा! मैं यहाँ ऊपर हूँ। नज़र रख रहा हूँ!",
+			"look": [
+				"scared@0",
+				"smug@5"
+			]
+		},
+		"SAP_M08_010": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai, aap thele pe kyun chadhe ho?",
+			"say": "शेरू भाई, आप ठेले पे क्यों चढ़े हो?",
+			"look": [
+				"shocked@0",
+				"laugh@5"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M08_002": {
+			"who": "Sheru",
+			"text": "Upar se plan achha dikhta hai. Tu neeche sambhaal!",
+			"say": "ऊपर से प्लान अच्छा दिखता है। तू नीचे सँभाल!",
+			"look": [
+				"smug@0",
+				"scared@6"
+			]
+		},
+		"SAP_M08_020": {
+			"who": "Sapuwa",
+			"text": "Hatt! Yeh salad bar nahi hai!",
+			"say": "हट! ये सलाद बार नहीं है!",
+			"look": [
+				"angry@0"
+			]
+		},
+		"SAP_M08_021": {
+			"who": "Sapuwa",
+			"text": "Chal hatt! Pehle bill bhar!",
+			"say": "चल हट! पहले बिल भर!",
+			"look": [
+				"angry@0",
+				"smug@2"
+			]
+		},
+		"SAP_M08_022": {
+			"who": "Sapuwa",
+			"text": "Bholu! Santra chhod, tameez pakad!",
+			"say": "भोलू! संतरा छोड़, तमीज़ पकड़!",
+			"look": [
+				"shocked@0",
+				"angry@1"
+			]
+		},
+		"SHR_M08_020": {
+			"who": "Sheru",
+			"text": "Left! Left! Nahi, doosra wala left!",
+			"say": "लेफ़्ट! लेफ़्ट! नहीं, दूसरा वाला लेफ़्ट!",
+			"look": [
+				"shocked@0",
+				"angry@2"
+			]
+		},
+		"SHR_M08_021": {
+			"who": "Sheru",
+			"text": "Wahan gaya! Main darta nahi, bas bata raha hoon.",
+			"say": "वहाँ गया! मैं डरता नहीं, बस बता रहा हूँ।",
+			"look": [
+				"scared@0",
+				"smug@2"
+			]
+		},
+		"SAP_M08_030": {
+			"who": "Sapuwa",
+			"text": "Nahi Bholu! Woh laal wali mirchi hai!",
+			"say": "नहीं भोलू! वो लाल वाली मिर्ची है!",
+			"look": [
+				"shocked@0",
+				"scared@3"
+			],
+			"gesture": "no"
+		},
+		"BHO_M08_001": {
+			"who": "Bholu",
+			"text": "HMMMMMPHHH!",
+			"sound": "bull_long"
+		},
+		"SHR_M08_030": {
+			"who": "Sheru",
+			"text": "Beta, uske kaan se dhuaan nikal raha hai!",
+			"say": "बेटा, उसके कान से धुआँ निकल रहा है!",
+			"look": [
+				"shocked@0",
+				"laugh@5"
+			]
+		},
+		"SAP_M08_031": {
+			"who": "Sapuwa",
+			"text": "Pump ki taraf bhaaga! Ruk hero, main aaya!",
+			"say": "पंप की तरफ़ भागा! रुक हीरो, मैं आया!",
+			"look": [
+				"shocked@0",
+				"grin@4"
+			]
+		},
+		"SAP_M08_040": {
+			"who": "Sapuwa",
+			"text": "Phir se paani? Tu har mission mein pyaasa hai!",
+			"say": "फिर से पानी? तू हर मिशन में प्यासा है!",
+			"look": [
+				"smug@0",
+				"laugh@3"
+			]
+		},
+		"SAP_M08_041": {
+			"who": "Sapuwa",
+			"text": "Agli baar mirchi khaane se pehle poochh lena.",
+			"say": "अगली बार मिर्ची खाने से पहले पूछ लेना।",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"BHO_M08_002": {
+			"who": "Bholu",
+			"text": "HMMPH!",
+			"sound": "bull_short"
+		},
+		"SHR_M08_050": {
+			"who": "Sheru",
+			"text": "Dekha? Meri ek dahaad, aur bail line pe!",
+			"say": "देखा? मेरी एक दहाड़, और बैल लाइन पे!",
+			"look": [
+				"smug@0",
+				"grin@5"
+			]
+		},
+		"SAP_M08_050": {
+			"who": "Sapuwa",
+			"text": "Dahaad? Aap toh thele pe kaanp rahe the.",
+			"say": "दहाड़? आप तो ठेले पे काँप रहे थे।",
+			"look": [
+				"shocked@0",
+				"laugh@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M08_051": {
+			"who": "Sheru",
+			"text": "Kaanp nahi raha tha. Vibration mode pe tha!",
+			"say": "काँप नहीं रहा था। वाइब्रेशन मोड पे था!",
+			"look": [
+				"angry@0",
+				"smug@4"
+			]
+		},
+		"SAP_M08_051": {
+			"who": "Sapuwa",
+			"text": "Toh ab silent mode pe neeche aa jao, Sheru Bhai.",
+			"say": "तो अब साइलेंट मोड पे नीचे आ जाओ, शेरू भाई।",
+			"look": [
+				"smug@0",
+				"laugh@6"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M08_060": {
+			"who": "Sheru",
+			"text": "Beta, poora haat uske pet mein chala gaya!",
+			"say": "बेटा, पूरा हाट उसके पेट में चला गया!",
+			"look": [
+				"shocked@0",
+				"sad@4"
+			]
+		},
+		"SAP_M08_060": {
+			"who": "Sapuwa",
+			"text": "Ab Dada mujhe hi sabzi bana denge.",
+			"say": "अब दादा मुझे ही सब्ज़ी बना देंगे।",
+			"look": [
+				"scared@0",
+				"sad@4"
+			],
+			"gesture": "talk"
+		}
+	},
+	"talks": {
+		"m08_start": [
+			[
+				"DAD_M08_001",
+				"SAP_M08_001",
+				"DAD_M08_002",
+				"SAP_M08_002",
+				"DAD_M08_003",
+				"SAP_M08_003"
+			]
+		],
+		"m08_again": [
+			[
+				"DAD_M08_010"
+			]
+		],
+		"m08_arrive": [
+			[
+				"SHR_M08_001",
+				"SAP_M08_010",
+				"SHR_M08_002"
+			]
+		],
+		"m08_shoo1": [
+			[
+				"SAP_M08_020"
+			]
+		],
+		"m08_shoo2": [
+			[
+				"SAP_M08_022"
+			]
+		],
+		"m08_shoo3": [
+			[
+				"SAP_M08_021"
+			]
+		],
+		"m08_run": [
+			[
+				"SHR_M08_020"
+			],
+			[
+				"SHR_M08_021"
+			]
+		],
+		"m08_mirchi": [
+			[
+				"SAP_M08_030",
+				"BHO_M08_001",
+				"SHR_M08_030",
+				"SAP_M08_031"
+			]
+		],
+		"m08_pump": [
+			[
+				"SAP_M08_040"
+			]
+		],
+		"m08_drunk": [
+			[
+				"SAP_M08_041",
+				"BHO_M08_002"
+			]
+		],
+		"m08_end": [
+			[
+				"SHR_M08_050",
+				"SAP_M08_050",
+				"SHR_M08_051",
+				"SAP_M08_051"
+			]
+		],
+		"m08_fail": [
+			[
+				"SHR_M08_060",
+				"SAP_M08_060"
+			]
+		]
+	},
+	"rank": "mission",
+	"rules": {
+		"m08_run": {
+			"rank": "ambient",
+			"patience": 4
+		}
+	}
+}

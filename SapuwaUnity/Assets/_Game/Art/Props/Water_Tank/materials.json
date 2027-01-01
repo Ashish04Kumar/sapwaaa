@@ -1,0 +1,31 @@
+{
+ "materials": {
+  "DefaultMaterial": {
+   "baseMap": "textures/DefaultMaterial_BaseColor.jpg",
+   "normalMap": "textures/DefaultMaterial_Normal.png",
+   "ormMap": "textures/DefaultMaterial_ORM.png",
+   "metallicMean": 0.06,
+   "smoothnessMean": 0.03,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Water_Tank.fbx": {
+   "source": "p08",
+   "parts": [
+    "Object_2"
+   ],
+   "tris": 872,
+   "materials": [
+    "DefaultMaterial"
+   ],
+   "size_m": [
+    8.32,
+    8.32,
+    13.0
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

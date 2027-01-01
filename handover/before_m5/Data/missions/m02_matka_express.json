@@ -1,0 +1,14 @@
+{
+	"id": "M02",
+	"title": "Matka Express",
+	"after": "M01",
+	"from": "letter",
+	"money": 90,
+	"bonus": 20,
+	"steps": [
+		{"id": "auto", "text": "Get in the auto", "target": "auto"},
+		{"id": "drop_1", "text": "Take a matka to the two-storey house", "target": "drop_1"},
+		{"id": "drop_2", "text": "Take a matka to the house behind the shop", "target": "drop_2"},
+		{"id": "drop_3", "text": "Take a matka to the thatched house", "target": "drop_3"}
+	]
+}

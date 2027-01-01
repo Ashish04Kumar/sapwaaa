@@ -1,0 +1,26 @@
+{
+	"id": "M09",
+	"title": "Udhaar Ki Diary",
+	"after": "M08",
+	"from": "dada_diary",
+	"money": 100,
+	"bonus": 30,
+	"tale": "Dada ki udhaar wali diary hawa mein udd gayi. Aath panne pakde, aur aadhe gaon ka raaz jaan liya.",
+	"steps": [
+		{
+			"id": "pages",
+			"text": "Catch the flying pages",
+			"target": "page"
+		},
+		{
+			"id": "sheru",
+			"text": "Sheru wants to talk about his pages",
+			"target": "sheru"
+		},
+		{
+			"id": "back",
+			"text": "Take the pages to Chunni Dada",
+			"target": "clue_dada"
+		}
+	]
+}

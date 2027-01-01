@@ -1,0 +1,520 @@
+{
+	"lines": {
+		"AMA_M12_001": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Aaj mela hai, aur mukhya atithi gayab!",
+			"say": "सुनो सुनो! आज मेला है, और मुख्य अतिथि ग़ायब!"
+		},
+		"SAP_M12_001": {
+			"who": "Sapuwa",
+			"text": "Woh safed suit wala? Shaayad baal sukha raha hai.",
+			"say": "वो सफ़ेद सूट वाला? शायद बाल सुखा रहा है।",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M12_002": {
+			"who": "Sarpanch Amma",
+			"text": "Dhoondh ke la! Nahi toh bhaashan tu dega!",
+			"say": "ढूँढ के ला! नहीं तो भाषण तू देगा!"
+		},
+		"AMA_M12_003": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Phir se koshish. Mela tere bharose hai!",
+			"say": "सुनो सुनो! फिर से कोशिश। मेला तेरे भरोसे है!"
+		},
+		"SAP_M12_010": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai! Poora gaon wait kar raha hai.",
+			"say": "शेरू भाई! पूरा गाँव वेट कर रहा है।",
+			"look": [
+				"shocked@0",
+				"angry@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M12_001": {
+			"who": "Sheru",
+			"text": "Beta... mujhe bhaashan se darr lagta hai.",
+			"say": "बेटा... मुझे भाषण से डर लगता है।",
+			"look": [
+				"scared@0",
+				"sad@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M12_011": {
+			"who": "Sapuwa",
+			"text": "Tumhe? Sher ko?",
+			"say": "तुम्हें? शेर को?",
+			"look": [
+				"shocked@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M12_002": {
+			"who": "Sheru",
+			"text": "Sher jungle ka hota hai. Stage ka nahi!",
+			"say": "शेर जंगल का होता है। स्टेज का नहीं!",
+			"look": [
+				"sad@0",
+				"scared@5"
+			],
+			"gesture": "no"
+		},
+		"SAP_M12_012": {
+			"who": "Sapuwa",
+			"text": "Main saath khada rahunga. Dost kis liye hote hain?",
+			"say": "मैं साथ खड़ा रहूँगा। दोस्त किस लिए होते हैं?",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M12_003": {
+			"who": "Sheru",
+			"text": "Dost... theek hai. Par tu aage khada rehna!",
+			"say": "दोस्त... ठीक है। पर तू आगे खड़ा रहना!",
+			"look": [
+				"sad@0",
+				"grin@3"
+			],
+			"gesture": "yes"
+		},
+		"SAP_M12_013": {
+			"who": "Sapuwa",
+			"text": "Aaj baal zabardast lag rahe hain, Sheru Bhai.",
+			"say": "आज बाल ज़बरदस्त लग रहे हैं, शेरू भाई।",
+			"look": [
+				"smug@0",
+				"grin@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M12_004": {
+			"who": "Sheru",
+			"text": "Sach? Toh duniya ko kyun tarsaayein? Chalo!",
+			"say": "सच? तो दुनिया को क्यों तरसाएँ? चलो!",
+			"look": [
+				"peer@0",
+				"smug@1"
+			],
+			"gesture": "hair"
+		},
+		"SAP_M12_014": {
+			"who": "Sapuwa",
+			"text": "Pachaas laddoo hain. Bhaashan ke baad ek tumhara.",
+			"say": "पचास लड्डू हैं। भाषण के बाद एक तुम्हारा।",
+			"look": [
+				"grin@0",
+				"smug@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M12_005": {
+			"who": "Sheru",
+			"text": "Do! Aur kisi ko batana mat.",
+			"say": "दो! और किसी को बताना मत।",
+			"look": [
+				"peer@0",
+				"smug@1"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M12_010": {
+			"who": "Sheru",
+			"text": "Jaldi chala! Nahi, dheere! Nahi, jaldi!",
+			"say": "जल्दी चला! नहीं, धीरे! नहीं, जल्दी!",
+			"look": [
+				"scared@0"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M12_005": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Bas thoda sa time bacha hai!",
+			"say": "सुनो सुनो! बस थोड़ा सा टाइम बचा है!"
+		},
+		"SHR_M12_011": {
+			"who": "Sheru",
+			"text": "Der ho gayi. Chalo, agle saal aate hain!",
+			"say": "देर हो गई। चलो, अगले साल आते हैं!",
+			"look": [
+				"sad@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M12_010": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno suno! Gaon ka mela shuru hota hai!",
+			"say": "सुनो सुनो सुनो! गाँव का मेला शुरू होता है!"
+		},
+		"SHR_M12_020": {
+			"who": "Sheru",
+			"text": "Bhaiyo aur... aur... beta, main bhool gaya!",
+			"say": "भाइयो और... और... बेटा, मैं भूल गया!",
+			"look": [
+				"smug@0",
+				"scared@2"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M12_020": {
+			"who": "Sapuwa",
+			"text": "Is gaon ki chai mein cheeni kam, pyaar zyada hai!",
+			"say": "इस गाँव की चाय में चीनी कम, प्यार ज़्यादा है!",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M12_001": {
+			"who": "Chunni Dada",
+			"text": "Waah! Cheeni mehengi hai, beta. Pyaar muft hai!",
+			"say": "वाह! चीनी महँगी है, बेटा। प्यार मुफ़्त है!",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "laugh"
+		},
+		"SAP_M12_021": {
+			"who": "Sapuwa",
+			"text": "Yahan udhaar band hai, par dosti chaalu hai!",
+			"say": "यहाँ उधार बंद है, पर दोस्ती चालू है!",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M12_002": {
+			"who": "Chunni Dada",
+			"text": "Kya baat hai! Yeh board pe likhwaunga.",
+			"say": "क्या बात है! ये बोर्ड पे लिखवाऊँगा।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "laugh"
+		},
+		"SAP_M12_022": {
+			"who": "Sapuwa",
+			"text": "Main gareeb hoon, par mera style ameer hai!",
+			"say": "मैं ग़रीब हूँ, पर मेरा स्टाइल अमीर है!",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M12_021": {
+			"who": "Sheru",
+			"text": "Arre! Yeh line toh meri thi!",
+			"say": "अरे! ये लाइन तो मेरी थी!",
+			"look": [
+				"shocked@0",
+				"angry@1"
+			],
+			"gesture": "no"
+		},
+		"SHR_M12_022": {
+			"who": "Sheru",
+			"text": "Achha chal raha hai! Ab kuch dil se bol.",
+			"say": "अच्छा चल रहा है! अब कुछ दिल से बोल।",
+			"look": [
+				"grin@0",
+				"peer@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M12_030": {
+			"who": "Sapuwa",
+			"text": "Taali Bholu ke liye! Chor nahi, dil ka raja hai.",
+			"say": "ताली भोलू के लिए! चोर नहीं, दिल का राजा है।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"BHO_M12_001": {
+			"who": "Bholu",
+			"text": "HMMMPH!",
+			"sound": "bull_long"
+		},
+		"SAP_M12_031": {
+			"who": "Sapuwa",
+			"text": "Taali Dada ke liye! Inki chai se gaon jaagta hai.",
+			"say": "ताली दादा के लिए! इनकी चाय से गाँव जागता है।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M12_003": {
+			"who": "Chunni Dada",
+			"text": "Bas kar, beta. Aankh mein dhuaan chala gaya.",
+			"say": "बस कर, बेटा। आँख में धुआँ चला गया।",
+			"look": [
+				"sad@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M12_032": {
+			"who": "Sapuwa",
+			"text": "Taali Sheru Bhai ke liye! Inke bina gaon chupchaap tha.",
+			"say": "ताली शेरू भाई के लिए! इनके बिना गाँव चुपचाप था।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M12_023": {
+			"who": "Sheru",
+			"text": "Main ro nahi raha. Aankh mein gel gaya hai.",
+			"say": "मैं रो नहीं रहा। आँख में जेल गया है।",
+			"look": [
+				"sad@0",
+				"smug@4"
+			],
+			"gesture": "no"
+		},
+		"AMA_M12_020": {
+			"who": "Sarpanch Amma",
+			"text": "Aur is saal ka Gaon Ka Hero hai...",
+			"say": "और इस साल का गाँव का हीरो है..."
+		},
+		"SAP_M12_040": {
+			"who": "Sapuwa",
+			"text": "Main taiyaar hoon. Photo left side se lena.",
+			"say": "मैं तैयार हूँ। फ़ोटो लेफ़्ट साइड से लेना।",
+			"look": [
+				"smug@0",
+				"grin@3"
+			],
+			"gesture": "fold_arms"
+		},
+		"AMA_M12_021": {
+			"who": "Sarpanch Amma",
+			"text": "Bholu! Chanda sambhala, aur laddoo bhi test kiye!",
+			"say": "भोलू! चंदा सँभाला, और लड्डू भी टेस्ट किए!"
+		},
+		"SAP_M12_041": {
+			"who": "Sapuwa",
+			"text": "BHOLU? Usne hi toh sab khaaya tha!",
+			"say": "भोलू? उसने ही तो सब खाया था!",
+			"look": [
+				"shocked@0",
+				"angry@1"
+			],
+			"gesture": "no"
+		},
+		"SHR_M12_030": {
+			"who": "Sheru",
+			"text": "Beta, asli hero woh hai jo doosron ko hero banaye.",
+			"say": "बेटा, असली हीरो वो है जो दूसरों को हीरो बनाए।",
+			"look": [
+				"smug@0",
+				"grin@6"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M12_010": {
+			"who": "Chunni Dada",
+			"text": "Aur jisne sabko joda, uske liye yeh maala.",
+			"say": "और जिसने सबको जोड़ा, उसके लिए ये माला।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "give"
+		},
+		"SAP_M12_042": {
+			"who": "Sapuwa",
+			"text": "Mere liye? Main ro nahi raha. Aankh mein gel gaya hai.",
+			"say": "मेरे लिए? मैं रो नहीं रहा। आँख में जेल गया है।",
+			"look": [
+				"shocked@0",
+				"sad@2",
+				"grin@6"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M12_022": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Ab naacho! Aur udhaar abhi bhi band hai!",
+			"say": "सुनो सुनो! अब नाचो! और उधार अभी भी बंद है!"
+		}
+	},
+	"talks": {
+		"m12_start": [
+			[
+				"AMA_M12_001",
+				"SAP_M12_001",
+				"AMA_M12_002"
+			]
+		],
+		"m12_again": [
+			[
+				"AMA_M12_003"
+			]
+		],
+		"m12_find": [
+			[
+				"SAP_M12_010",
+				"SHR_M12_001",
+				"SAP_M12_011",
+				"SHR_M12_002",
+				"?m12_himmat"
+			]
+		],
+		"m12_saath": [
+			[
+				"SAP_M12_012",
+				"SHR_M12_003"
+			]
+		],
+		"m12_baal": [
+			[
+				"SAP_M12_013",
+				"SHR_M12_004"
+			]
+		],
+		"m12_laddoo": [
+			[
+				"SAP_M12_014",
+				"SHR_M12_005"
+			]
+		],
+		"m12_drive": [
+			[
+				"SHR_M12_010"
+			]
+		],
+		"m12_hurry": [
+			[
+				"AMA_M12_005"
+			]
+		],
+		"m12_late": [
+			[
+				"SHR_M12_011"
+			]
+		],
+		"m12_stage": [
+			[
+				"AMA_M12_010",
+				"SHR_M12_020",
+				"?m12_bhaashan"
+			]
+		],
+		"m12_chai": [
+			[
+				"SAP_M12_020",
+				"DAD_M12_001",
+				"SHR_M12_022",
+				"?m12_dil"
+			]
+		],
+		"m12_dosti": [
+			[
+				"SAP_M12_021",
+				"DAD_M12_002",
+				"SHR_M12_022",
+				"?m12_dil"
+			]
+		],
+		"m12_style": [
+			[
+				"SAP_M12_022",
+				"SHR_M12_021",
+				"SHR_M12_022",
+				"?m12_dil"
+			]
+		],
+		"m12_dil_bholu": [
+			[
+				"SAP_M12_030",
+				"BHO_M12_001"
+			]
+		],
+		"m12_dil_dada": [
+			[
+				"SAP_M12_031",
+				"DAD_M12_003"
+			]
+		],
+		"m12_dil_sheru": [
+			[
+				"SAP_M12_032",
+				"SHR_M12_023"
+			]
+		],
+		"m12_hero": [
+			[
+				"AMA_M12_020",
+				"SAP_M12_040",
+				"AMA_M12_021",
+				"SAP_M12_041",
+				"BHO_M12_001",
+				"SHR_M12_030"
+			]
+		],
+		"m12_maala": [
+			[
+				"DAD_M12_010",
+				"SAP_M12_042"
+			]
+		],
+		"m12_naacho": [
+			[
+				"AMA_M12_022"
+			]
+		]
+	},
+	"rank": "story",
+	"choices": {
+		"m12_himmat": [
+			{
+				"label": "Main saath rahunga",
+				"then": "m12_saath"
+			},
+			{
+				"label": "Baal zabardast hain!",
+				"then": "m12_baal"
+			},
+			{
+				"label": "Laddoo bhi hain...",
+				"then": "m12_laddoo"
+			}
+		],
+		"m12_bhaashan": [
+			{
+				"label": "Gaon ki chai!",
+				"then": "m12_chai"
+			},
+			{
+				"label": "Udhaar aur dosti",
+				"then": "m12_dosti"
+			},
+			{
+				"label": "Mera style!",
+				"then": "m12_style"
+			}
+		],
+		"m12_dil": [
+			{
+				"label": "Taali Bholu ke liye",
+				"then": "m12_dil_bholu"
+			},
+			{
+				"label": "Taali Dada ke liye",
+				"then": "m12_dil_dada"
+			},
+			{
+				"label": "Taali Sheru ke liye",
+				"then": "m12_dil_sheru"
+			}
+		]
+	}
+}

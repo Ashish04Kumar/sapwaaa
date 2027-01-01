@@ -1,0 +1,368 @@
+{
+	"lines": {
+		"SHR_M06_001": {
+			"who": "Sheru",
+			"text": "Beta, aaj Sheru Bhai gaon ka daura karenge. Gaadi lao!",
+			"say": "बेटा, आज शेरू भाई गाँव का दौरा करेंगे। गाड़ी लाओ!",
+			"look": [
+				"smug@0",
+				"grin@8"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M06_001": {
+			"who": "Sapuwa",
+			"text": "Gaadi? Mere paas toh teen pahiye wali hai.",
+			"say": "गाड़ी? मेरे पास तो तीन पहिए वाली है।",
+			"look": [
+				"shocked@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_002": {
+			"who": "Sheru",
+			"text": "Teen pahiye, lekin VIP ek. Bas mere baal nahi hilne chahiye!",
+			"say": "तीन पहिए, लेकिन वीआईपी एक। बस मेरे बाल नहीं हिलने चाहिए!",
+			"look": [
+				"peer@0",
+				"smug@5"
+			],
+			"gesture": "hair"
+		},
+		"SAP_M06_002": {
+			"who": "Sapuwa",
+			"text": "Itna gel lagaya hai, toofan bhi nahi hila sakta.",
+			"say": "इतना जेल लगाया है, तूफ़ान भी नहीं हिला सकता।",
+			"look": [
+				"smug@0",
+				"laugh@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_010": {
+			"who": "Sheru",
+			"text": "Naye baal, naya safar. Is baar aaraam se, haan?",
+			"say": "नए बाल, नया सफ़र। इस बार आराम से, हाँ?",
+			"look": [
+				"smug@0",
+				"peer@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M06_010": {
+			"who": "Sapuwa",
+			"text": "Is baar chai bhi nahi chhalkegi. Promise!",
+			"say": "इस बार चाय भी नहीं छलकेगी। प्रॉमिस!",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_020": {
+			"who": "Sheru",
+			"text": "Hmm, limousine thodi chhoti hai. Chalo, pehle Dada ko jalaate hain!",
+			"say": "हम्म, लिमोज़ीन थोड़ी छोटी है। चलो, पहले दादा को जलाते हैं!",
+			"look": [
+				"peer@0",
+				"grin@5"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M06_001": {
+			"who": "Chunni Dada",
+			"text": "Auto mein sher? Zamaana badal gaya, beta!",
+			"say": "ऑटो में शेर? ज़माना बदल गया, बेटा!",
+			"look": [
+				"shocked@0",
+				"laugh@3"
+			],
+			"gesture": "laugh"
+		},
+		"SHR_M06_030": {
+			"who": "Sheru",
+			"text": "Dada, chai ka bill bhej dena. Bank ko.",
+			"say": "दादा, चाय का बिल भेज देना। बैंक को।",
+			"look": [
+				"smug@0",
+				"peer@6"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_031": {
+			"who": "Sheru",
+			"text": "Waah! Itna bada cup? Kisne jeeta?",
+			"say": "वाह! इतना बड़ा कप? किसने जीता?",
+			"look": [
+				"shocked@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M06_031": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai, woh paani ki tanki hai.",
+			"say": "शेरू भाई, वो पानी की टंकी है।",
+			"look": [
+				"smug@0",
+				"laugh@4"
+			]
+		},
+		"SHR_M06_032": {
+			"who": "Sheru",
+			"text": "Pata hai! Main tera test le raha tha.",
+			"say": "पता है! मैं तेरा टेस्ट ले रहा था।",
+			"look": [
+				"shocked@0",
+				"smug@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_033": {
+			"who": "Sheru",
+			"text": "Ab mere fan se milna hai. Horn baja ke!",
+			"say": "अब मेरे फ़ैन से मिलना है। हॉर्न बजा के!",
+			"look": [
+				"grin@0",
+				"smug@6"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_040": {
+			"who": "Sheru",
+			"text": "Dekha? Mera sabse bada fan! Autograph maang raha hai.",
+			"say": "देखा? मेरा सबसे बड़ा फ़ैन! ऑटोग्राफ़ माँग रहा है।",
+			"look": [
+				"grin@0",
+				"smug@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M06_040": {
+			"who": "Sapuwa",
+			"text": "Autograph nahi, ghaas maang raha hai.",
+			"say": "ऑटोग्राफ़ नहीं, घास माँग रहा है।",
+			"look": [
+				"laugh@0"
+			]
+		},
+		"SHR_M06_050": {
+			"who": "Sheru",
+			"text": "Ek baal bhi nahi hila! Tu driver nahi, kalakaar hai.",
+			"say": "एक बाल भी नहीं हिला! तू ड्राइवर नहीं, कलाकार है।",
+			"look": [
+				"grin@0",
+				"smug@5"
+			],
+			"gesture": "hair"
+		},
+		"SAP_M06_050": {
+			"who": "Sapuwa",
+			"text": "Kalakaar ko paise zyada milte hain, Sheru Bhai!",
+			"say": "कलाकार को पैसे ज़्यादा मिलते हैं, शेरू भाई!",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SHR_M06_051": {
+			"who": "Sheru",
+			"text": "Safar achha tha. Par mere baal ab jhaadu lagte hain!",
+			"say": "सफ़र अच्छा था। पर मेरे बाल अब झाड़ू लगते हैं!",
+			"look": [
+				"grin@0",
+				"sad@3"
+			],
+			"gesture": "hair"
+		},
+		"SAP_M06_051": {
+			"who": "Sapuwa",
+			"text": "Naya style hai! Shehar mein log iske paise dete hain.",
+			"say": "नया स्टाइल है! शहर में लोग इसके पैसे देते हैं।",
+			"look": [
+				"laugh@0"
+			]
+		},
+		"SHR_M06_060": {
+			"who": "Sheru",
+			"text": "Arre! Mere baal!",
+			"say": "अरे! मेरे बाल!",
+			"look": [
+				"scared@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_061": {
+			"who": "Sheru",
+			"text": "Gaadi chala raha hai, ya ladaai kar raha hai?",
+			"say": "गाड़ी चला रहा है, या लड़ाई कर रहा है?",
+			"look": [
+				"angry@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_062": {
+			"who": "Sheru",
+			"text": "Brake naam ki cheez suni hai kabhi?",
+			"say": "ब्रेक नाम की चीज़ सुनी है कभी?",
+			"look": [
+				"peer@0",
+				"angry@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_065": {
+			"who": "Sheru",
+			"text": "Dheere beta! Hawa baalon mein ghus rahi hai.",
+			"say": "धीरे बेटा! हवा बालों में घुस रही है।",
+			"look": [
+				"scared@0",
+				"sad@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_066": {
+			"who": "Sheru",
+			"text": "Yeh auto hai, rocket nahi!",
+			"say": "ये ऑटो है, रॉकेट नहीं!",
+			"look": [
+				"shocked@0",
+				"angry@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_070": {
+			"who": "Sheru",
+			"text": "Rok! Rok gaadi! Mere baal dekh, lagta hai bijli giri hai!",
+			"say": "रोक! रोक गाड़ी! मेरे बाल देख, लगता है बिजली गिरी है!",
+			"look": [
+				"angry@0",
+				"sad@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M06_070": {
+			"who": "Sapuwa",
+			"text": "Bijli nahi, meri driving thi.",
+			"say": "बिजली नहीं, मेरी ड्राइविंग थी।",
+			"look": [
+				"sad@0",
+				"smug@2"
+			]
+		},
+		"SHR_M06_071": {
+			"who": "Sheru",
+			"text": "Main paidal jaa raha hoon!",
+			"say": "मैं पैदल जा रहा हूँ!",
+			"look": [
+				"angry@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M06_075": {
+			"who": "Sheru",
+			"text": "Driver kahan bhaag raha hai? Meter chalu hai!",
+			"say": "ड्राइवर कहाँ भाग रहा है? मीटर चालू है!",
+			"look": [
+				"peer@0",
+				"angry@5"
+			],
+			"gesture": "talk"
+		}
+	},
+	"talks": {
+		"m06_start": [
+			[
+				"SHR_M06_001",
+				"SAP_M06_001",
+				"SHR_M06_002",
+				"SAP_M06_002"
+			]
+		],
+		"m06_again": [
+			[
+				"SHR_M06_010",
+				"SAP_M06_010"
+			]
+		],
+		"m06_in": [
+			[
+				"SHR_M06_020"
+			]
+		],
+		"m06_shop": [
+			[
+				"DAD_M06_001",
+				"SHR_M06_030"
+			]
+		],
+		"m06_tank": [
+			[
+				"SHR_M06_031",
+				"SAP_M06_031",
+				"SHR_M06_032",
+				"SHR_M06_033"
+			]
+		],
+		"m06_fan": [
+			[
+				"SHR_M06_040",
+				"SAP_M06_040"
+			]
+		],
+		"m06_end_good": [
+			[
+				"SHR_M06_050",
+				"SAP_M06_050"
+			]
+		],
+		"m06_end": [
+			[
+				"SHR_M06_051",
+				"SAP_M06_051"
+			]
+		],
+		"m06_knock": [
+			[
+				"SHR_M06_060"
+			],
+			[
+				"SHR_M06_061"
+			],
+			[
+				"SHR_M06_062"
+			]
+		],
+		"m06_wind": [
+			[
+				"SHR_M06_065"
+			],
+			[
+				"SHR_M06_066"
+			]
+		],
+		"m06_fail": [
+			[
+				"SHR_M06_070",
+				"SAP_M06_070",
+				"SHR_M06_071"
+			]
+		],
+		"m06_left": [
+			[
+				"SHR_M06_075"
+			]
+		]
+	},
+	"rank": "mission",
+	"rules": {
+		"m06_wind": {
+			"rank": "ambient"
+		},
+		"m06_knock": {
+			"rank": "ambient"
+		},
+		"m06_left": {
+			"patience": 3
+		}
+	}
+}

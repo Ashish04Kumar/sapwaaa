@@ -1,0 +1,233 @@
+{
+	"lines": {
+		"AMA_M10_001": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno suno! Main Sarpanch Amma bol rahi hoon!",
+			"say": "सुनो सुनो सुनो! मैं सरपंच अम्मा बोल रही हूँ!"
+		},
+		"SAP_M10_001": {
+			"who": "Sapuwa",
+			"text": "Amma, main yahin khada hoon. Dheere bolo!",
+			"say": "अम्मा, मैं यहीं खड़ा हूँ। धीरे बोलो!",
+			"look": [
+				"scared@0",
+				"sad@5"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M10_002": {
+			"who": "Sarpanch Amma",
+			"text": "Loudspeaker ka paisa wasool karna hai! Mele ke laddoo laane hain.",
+			"say": "लाउडस्पीकर का पैसा वसूल करना है! मेले के लड्डू लाने हैं।"
+		},
+		"SAP_M10_002": {
+			"who": "Sapuwa",
+			"text": "Laddoo? Yeh kaam toh main muft mein bhi kar doon.",
+			"say": "लड्डू? ये काम तो मैं मुफ़्त में भी कर दूँ।",
+			"look": [
+				"grin@0",
+				"smug@6"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M10_003": {
+			"who": "Sarpanch Amma",
+			"text": "Yaad rakhna, poore pachaas hain! Aur raste mein Bholu hai.",
+			"say": "याद रखना, पूरे पचास हैं! और रास्ते में भोलू है।"
+		},
+		"AMA_M10_004": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Naye laddoo ban gaye. Is baar bachaana!",
+			"say": "सुनो सुनो! नए लड्डू बन गए। इस बार बचाना!"
+		},
+		"SAP_M10_010": {
+			"who": "Sapuwa",
+			"text": "Pachaas laddoo! Khushboo se hi pet bhar gaya.",
+			"say": "पचास लड्डू! ख़ुशबू से ही पेट भर गया।",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SAP_M10_011": {
+			"who": "Sapuwa",
+			"text": "Ek minute! Peeche yeh dhak dhak kaisi hai?",
+			"say": "एक मिनट! पीछे ये धक धक कैसी है?",
+			"look": [
+				"shocked@0",
+				"scared@3"
+			]
+		},
+		"SAP_M10_020": {
+			"who": "Sapuwa",
+			"text": "Bholu! Yeh mele ke laddoo hain, tere nahi!",
+			"say": "भोलू! ये मेले के लड्डू हैं, तेरे नहीं!",
+			"look": [
+				"angry@0"
+			]
+		},
+		"SAP_M10_021": {
+			"who": "Sapuwa",
+			"text": "Bhaag auto, bhaag! Peeche bhookha bail hai!",
+			"say": "भाग ऑटो, भाग! पीछे भूखा बैल है!",
+			"look": [
+				"scared@0"
+			]
+		},
+		"SAP_M10_022": {
+			"who": "Sapuwa",
+			"text": "Itni speed toh isne khet mein nahi dikhayi!",
+			"say": "इतनी स्पीड तो इसने खेत में नहीं दिखाई!",
+			"look": [
+				"shocked@0"
+			]
+		},
+		"SAP_M10_025": {
+			"who": "Sapuwa",
+			"text": "Arre! Do laddoo ek saath kha gaya!",
+			"say": "अरे! दो लड्डू एक साथ खा गया!",
+			"look": [
+				"shocked@0"
+			]
+		},
+		"SAP_M10_026": {
+			"who": "Sapuwa",
+			"text": "Kam kha, Bholu! Mooh meetha, pet mota!",
+			"say": "कम खा, भोलू! मुँह मीठा, पेट मोटा!",
+			"look": [
+				"angry@0",
+				"smug@3"
+			]
+		},
+		"SAP_M10_030": {
+			"who": "Sapuwa",
+			"text": "Sab kha gaya! Dabba bhi chaat gaya.",
+			"say": "सब खा गया! डब्बा भी चाट गया।",
+			"look": [
+				"sad@0",
+				"shocked@3"
+			]
+		},
+		"AMA_M10_010": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Mele ke laddoo ab Bholu ke pet mein hain!",
+			"say": "सुनो सुनो! मेले के लड्डू अब भोलू के पेट में हैं!"
+		},
+		"AMA_M10_020": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Laddoo aa gaye! Ginti chaalu hai.",
+			"say": "सुनो सुनो! लड्डू आ गए! गिनती चालू है।"
+		},
+		"SAP_M10_040": {
+			"who": "Sapuwa",
+			"text": "Kam lagein toh samajhna hawa kha gayi, Amma.",
+			"say": "कम लगें तो समझना हवा खा गई, अम्मा।",
+			"look": [
+				"smug@0",
+				"grin@5"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M10_021": {
+			"who": "Sarpanch Amma",
+			"text": "Hawa ke seeng nahi hote! Chalo, mele ka mooh meetha hua.",
+			"say": "हवा के सींग नहीं होते! चलो, मेले का मुँह मीठा हुआ।"
+		},
+		"AMA_M10_022": {
+			"who": "Sarpanch Amma",
+			"text": "Ginti poori hai? Is gaon mein chamatkaar hote hain!",
+			"say": "गिनती पूरी है? इस गाँव में चमत्कार होते हैं!"
+		},
+		"SAP_M10_041": {
+			"who": "Sapuwa",
+			"text": "Ek bhi nahi khaya. Bas soongha hai, kasam se.",
+			"say": "एक भी नहीं खाया। बस सूँघा है, क़सम से।",
+			"look": [
+				"grin@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"BHO_M10_001": {
+			"who": "Bholu",
+			"text": "HMMPHHH!",
+			"sound": "bull_long"
+		}
+	},
+	"talks": {
+		"m10_start": [
+			[
+				"AMA_M10_001",
+				"SAP_M10_001",
+				"AMA_M10_002",
+				"SAP_M10_002",
+				"AMA_M10_003"
+			]
+		],
+		"m10_again": [
+			[
+				"AMA_M10_004"
+			]
+		],
+		"m10_load": [
+			[
+				"SAP_M10_010"
+			]
+		],
+		"m10_behind": [
+			[
+				"BHO_M10_001",
+				"SAP_M10_011"
+			]
+		],
+		"m10_chase": [
+			[
+				"SAP_M10_020"
+			],
+			[
+				"SAP_M10_021"
+			],
+			[
+				"SAP_M10_022"
+			]
+		],
+		"m10_bite": [
+			[
+				"SAP_M10_025"
+			],
+			[
+				"SAP_M10_026"
+			]
+		],
+		"m10_lost": [
+			[
+				"SAP_M10_030",
+				"AMA_M10_010"
+			]
+		],
+		"m10_end": [
+			[
+				"AMA_M10_020",
+				"SAP_M10_040",
+				"AMA_M10_021"
+			]
+		],
+		"m10_good": [
+			[
+				"AMA_M10_020",
+				"AMA_M10_022",
+				"SAP_M10_041"
+			]
+		]
+	},
+	"rank": "mission",
+	"rules": {
+		"m10_chase": {
+			"rank": "ambient",
+			"cooldown": 7
+		},
+		"m10_bite": {
+			"rank": "ambient",
+			"cooldown": 5
+		}
+	}
+}

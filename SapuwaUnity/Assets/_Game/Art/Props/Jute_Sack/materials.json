@@ -1,0 +1,31 @@
+{
+ "materials": {
+  "jute_sack": {
+   "baseMap": "textures/jute_sack_BaseColor.jpg",
+   "normalMap": "textures/jute_sack_Normal.png",
+   "ormMap": "textures/jute_sack_ORM.png",
+   "metallicMean": 0.0,
+   "smoothnessMean": 0.21,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Jute_Sack.fbx": {
+   "source": "p18",
+   "parts": [
+    "Jute_Sack"
+   ],
+   "tris": 1500,
+   "materials": [
+    "jute_sack"
+   ],
+   "size_m": [
+    0.61,
+    0.39,
+    0.72
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "materials": {
+  "Sapuwa_Head": {
+   "baseMap": "textures/Sapuwa_Head_Color.png",
+   "normalMap": "textures/Sapuwa_Head_Normal.png",
+   "ormMap": "textures/Sapuwa_Head_ORM.png",
+   "surface": "opaque"
+  },
+  "Sapuwa_Body": {
+   "baseMap": "textures/Sapuwa_Body_Color.png",
+   "normalMap": "textures/Sapuwa_Body_Normal.png",
+   "ormMap": "textures/Sapuwa_Body_ORM.png",
+   "surface": "opaque"
+  },
+  "Sapuwa_Eyes": {
+   "baseMap": "textures/Sapuwa_Eyes_Color.png",
+   "smoothness": 0.94,
+   "surface": "opaque"
+  }
+ }
+}

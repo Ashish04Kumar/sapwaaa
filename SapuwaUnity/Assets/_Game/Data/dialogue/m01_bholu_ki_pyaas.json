@@ -1,0 +1,94 @@
+{
+	"lines": {
+		"SAP_M01_001": {
+			"who": "Sapuwa",
+			"text": "Kya re Bholu, muh kyun latka hai?",
+			"say": "क्या रे भोलू, मुँह क्यों लटका है?",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M01_002": {
+			"who": "Sapuwa",
+			"text": "Pyaas lagi hai? Ruk, tera bhai paani laata hai.",
+			"say": "प्यास लगी है? रुक, तेरा भाई पानी लाता है।",
+			"look": [
+				"sad@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M01_010": {
+			"who": "Sapuwa",
+			"text": "Balti full! Ab dheere chalna hai. Bhaaga toh paani gaya.",
+			"say": "बाल्टी फुल! अब धीरे चलना है। भागा तो पानी गया।",
+			"look": [
+				"grin@0",
+				"smug@6"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M01_020": {
+			"who": "Sapuwa",
+			"text": "Arre yaar! Aadha paani toh zameen pee gayi. Phir se bharo.",
+			"say": "अरे यार! आधा पानी तो ज़मीन पी गई। फिर से भरो।",
+			"look": [
+				"shocked@0",
+				"sad@2"
+			],
+			"gesture": "no"
+		},
+		"SAP_M01_030": {
+			"who": "Sapuwa",
+			"text": "Le Bholu, thanda thanda paani. Bill baad mein bhejunga.",
+			"say": "ले भोलू, ठंडा ठंडा पानी। बिल बाद में भेजूंगा।",
+			"look": [
+				"grin@0",
+				"smug@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M01_040": {
+			"who": "Sapuwa",
+			"text": "Arre! Ghaas ke neeche pachaas rupaye? Bholu, tu toh bank nikla!",
+			"say": "अरे! घास के नीचे पचास रुपये? भोलू, तू तो बैंक निकला!",
+			"look": [
+				"shocked@0",
+				"grin@6"
+			],
+			"gesture": "talk"
+		}
+	},
+	"talks": {
+		"m01_start": [
+			[
+				"SAP_M01_001",
+				"BUL_REPLY_001",
+				"SAP_M01_002"
+			]
+		],
+		"m01_full": [
+			[
+				"SAP_M01_010"
+			]
+		],
+		"m01_spilt": [
+			[
+				"SAP_M01_020"
+			]
+		],
+		"m01_give": [
+			[
+				"SAP_M01_030"
+			]
+		],
+		"m01_thanks": [
+			[
+				"BUL_REPLY_002",
+				"SAP_M01_040"
+			]
+		]
+	},
+	"rank": "mission"
+}

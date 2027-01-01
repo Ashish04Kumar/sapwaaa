@@ -1,0 +1,20 @@
+{
+	"id": "M04",
+	"title": "Sher Ki Race",
+	"after": "M03",
+	"from": "sheru",
+	"money": 80,
+	"steps": [
+		{
+			"id": "turn",
+			"text": "Sprint to the flag! Pull the stick far out",
+			"target": "race_flag"
+		},
+		{
+			"id": "back",
+			"text": "Now back to the line, before Sheru!",
+			"target": "race_line"
+		}
+	],
+	"tale": "Sheru Bhai ko race mein haraya. Unke hisaab se galti hawa ki thi."
+}

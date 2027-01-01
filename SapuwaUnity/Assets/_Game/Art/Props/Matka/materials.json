@@ -1,0 +1,31 @@
+{
+ "materials": {
+  "matka": {
+   "baseMap": "textures/matka_BaseColor.jpg",
+   "normalMap": "textures/matka_Normal.png",
+   "ormMap": "textures/matka_ORM.png",
+   "metallicMean": 0.0,
+   "smoothnessMean": 0.27,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Matka.fbx": {
+   "source": "p16",
+   "parts": [
+    "Matka"
+   ],
+   "tris": 1499,
+   "materials": [
+    "matka"
+   ],
+   "size_m": [
+    0.39,
+    0.39,
+    0.42
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

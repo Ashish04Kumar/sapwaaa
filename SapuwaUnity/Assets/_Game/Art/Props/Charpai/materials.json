@@ -1,0 +1,29 @@
+{
+ "materials": {
+  "charpai": {
+   "baseMap": "textures/charpai_BaseColor.jpg",
+   "metallic": 0.0,
+   "smoothness": 0.0,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Charpai.fbx": {
+   "source": "p15",
+   "parts": [
+    "Charpai"
+   ],
+   "tris": 1043,
+   "materials": [
+    "charpai"
+   ],
+   "size_m": [
+    1.95,
+    0.93,
+    0.62
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

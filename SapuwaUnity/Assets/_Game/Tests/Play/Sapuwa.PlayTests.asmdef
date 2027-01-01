@@ -1,0 +1,1 @@
+{"name":"Sapuwa.PlayTests","rootNamespace":"Sapuwa.PlayTests","references":["Sapuwa.Runtime","Unity.InputSystem"],"defineConstraints":["SAPUWA_PLAYTEST"],"autoReferenced":false}

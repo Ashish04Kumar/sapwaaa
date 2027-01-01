@@ -1,0 +1,54 @@
+{
+ "materials": {
+  "tree_bark": {
+   "baseMap": "textures/tree_bark_BaseColor.jpg",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "tree_leaves": {
+   "baseMap": "textures/tree_leaves_BaseColor.png",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "surface": "cutout",
+   "twoSided": true
+  }
+ },
+ "models": {
+  "Tree_Peepal_Small.fbx": {
+   "source": "p21b",
+   "parts": [
+    "Tree_Peepal_Small"
+   ],
+   "tris": 1052,
+   "materials": [
+    "tree_bark",
+    "tree_leaves"
+   ],
+   "size_m": [
+    4.78,
+    5.2,
+    5.73
+   ],
+   "lowest_m": -0.06
+  },
+  "Tree_Peepal_Tall.fbx": {
+   "source": "p21b",
+   "parts": [
+    "Tree_Peepal_Tall"
+   ],
+   "tris": 812,
+   "materials": [
+    "tree_bark",
+    "tree_leaves"
+   ],
+   "size_m": [
+    7.18,
+    7.51,
+    8.97
+   ],
+   "lowest_m": -0.06
+  }
+ }
+}

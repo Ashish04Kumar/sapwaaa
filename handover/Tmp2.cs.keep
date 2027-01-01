@@ -1,0 +1,16 @@
+using System.Linq; using UnityEditor; using UnityEditor.SceneManagement; using UnityEngine;
+namespace Sapuwa.EditorTools { public static class Tmp { public static void Run() {
+ EditorSceneManager.OpenScene(WorldBuilder.Scene); const string D="/tmp/claude-1000/s/644373867157/scratchpad/look/";
+ var m=Object.FindAnyObjectByType<MissionBazaar>(); var bull=m.bull;
+ foreach (string clip in new[]{"walk","trot"}) { var c=bull.body.animator.runtimeAnimatorController.animationClips.First(x=>x.name==clip); string r="";
+  foreach (string foot in new[]{"DEF-front_toe.L_016","DEF-front_toe.R_024","DEF-toe.L_036","DEF-toe.R_"}) { var b=bull.body.bones.First(x=>x.name.StartsWith(foot)).bone; const int N=60; var p=new Vector3[N+1];
+   for(int i=0;i<=N;i++){ c.SampleAnimation(bull.body.animator.gameObject,c.length*i/N); p[i]=bull.transform.InverseTransformPoint(b.position);} float lo=p.Min(v=>v.y); var back=Enumerable.Range(0,N).Where(i=>p[i].y<lo+0.03f&&p[i+1].y<lo+0.03f).Select(i=>-(p[i+1].z-p[i].z)/(c.length/N)).OrderBy(x=>x).ToArray(); r+=$" {foot}: median {back[back.Length/2]:0.00} of {back.Length}, swing {p.Max(v=>v.z)-p.Min(v=>v.z):0.00}"; }
+  Debug.Log($"DATA {clip} {c.length:0.00} s{r}"); }
+ foreach (var b in Object.FindObjectsByType<Body>(FindObjectsInactive.Exclude)) foreach (var c in b.animator.runtimeAnimatorController.animationClips) if (c.name=="idle") c.SampleAnimation(b.animator.gameObject,0.1f);
+ bull.transform.SetPositionAndRotation(m.eats[0].position,m.eats[0].rotation); m.sheru.transform.SetPositionAndRotation(m.stand.position,m.stand.rotation); m.player.transform.SetPositionAndRotation(m.inside.position+Vector3.right,Quaternion.Euler(0,90,0));
+ Vector3 q=Layout.Market; void S(string n, Vector3 e, Vector3 a, float f)=>Snap.Shot(D+n+".png",q+e,q+a,f,960,540);
+ S("h_far",new(-13,2.2f,1),new(0,1,0),50); S("h_gate",new(-10.2f,1.8f,-0.6f),new(0,1.3f,0),56); S("h_top",new(-9,11,-9),new(0,0,0),50); S("h_in",new(-6,1.7f,0),new(3,1.1f,0.3f),60); S("h_east",new(5.5f,1.8f,0.5f),new(-3,1.1f,0),60);
+ S("s_sabzi",new(-4.3f,1.6f,0.9f),new(-4.3f,0.85f,3.4f),60); S("s_chunni",new(0,1.6f,0.7f),new(0,1.1f,3.4f),60); S("s_tarbooz",new(4.3f,1.6f,0.9f),new(4.3f,0.7f,3.4f),60); S("s_masala",new(-4.3f,1.6f,-0.9f),new(-4.3f,0.7f,-3.4f),60); S("s_santra",new(0,1.6f,-0.9f),new(0,0.9f,-3.4f),60); S("s_matka",new(4.3f,1.6f,-0.9f),new(4.3f,0.6f,-3.4f),60); S("s_bull",new(-1.9f,1.6f,0.4f),new(-4.4f,0.9f,2.4f),50);
+ S("s_cart",new(3.6f,1.2f,-1.0f),new(7.3f,1.5f,0),50);
+ bull.transform.SetPositionAndRotation(m.toPump[^1].position,m.toPump[^1].rotation); Snap.Shot(D+"s_pump.png",new(-3.6f,1.8f,3.8f),new(-1.0f,0.7f,7.3f),50,960,540); Snap.Shot(D+"s_lane.png",new(0.5f,2.2f,-13f),new(8f,0.8f,-5f),56,960,540);
+}}}

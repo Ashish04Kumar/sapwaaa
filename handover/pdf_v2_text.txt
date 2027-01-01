@@ -1,0 +1,956 @@
+READ THIS FIRST: where the project stands
+Update of 30 December 2026, added in front of the original brief. The original pages follow unchanged; the voice system is at
+the end.
+
+
+  For the next Claude: the game exists. Do not start again. Read this page, then the documents named below, then
+  continue with "Next steps".
+
+
+
+What changed since the brief was written
+   The first version was built in Godot 4.8. It is now converted to Unity 6000.7.1f1 (URP). Unity is the version to continue.
+   In the game: Sapuwa, Bholu the bull, an old shopkeeper, one village, three missions (water for Bholu, pot delivery, Ludo),
+   shop, rickshaw, pump, 51 spoken lines.
+   What the brief still asks for is listed point by point in PDF_COMPARISON.md.
+   Colours and sharpness match the Godot version, all automatic tests pass, and an Android test build exists
+   (SapuwaUnity/Builds/Sapuwa.apk). It has not been tried on a real phone. Details: TESTING.md.
+
+
+Where everything is
+ What                               Where
+
+ Unity project                      /home/bs/.config/Claude/scratch-workspaces/e61e1a7d-31d3-4026-846c-
+                                    6428460f70b8/971a2c58-1f68-8170-8000-0a20d5a30f57/scratch-2026-12-30-
+                                    f6e593/SapuwaUnity
+
+ Documents: read these              SapuwaUnity/Docs/ README, PDF_COMPARISON, TESTING, ATTRIBUTION_AND_LICENSES
+
+ Voice work                         /home/bs/.config/Claude/scratch-workspaces/e61e1a7d-31d3-4026-846c-
+                                    6428460f70b8/971a2c58-1f68-8170-8000-0a20d5a30f57/scratch-2026-12-30-
+                                    f6e593/VoiceLab: voice_bible.json, test_lines.json, cloud_casting.json (voices and
+                                    moods per line), make_samples.py (makes the samples)
+
+ Dialogues                          SapuwaUnity/Assets/_Game/Data/dialogue/*.json
+
+ Voices in the game                 Assets/_Game/Audio/voice/generated (temporary) and /custom (final, wins over the temporary
+                                    one)
+
+ Old Godot project, read only       /home/bs/.config/Claude/scratch-workspaces/390fde78-b023-400c-85f7-
+                                    601fc2a5bc04/30075e06-6ad5-4701-adad-4fede26c5e2b/scratch-2026-12-28-343173
+
+
+Standing wishes of the user
+   Keep the vibe of the game and its dialogues.
+   Graphics at least as good as in Godot, and a steady frame rate on phones.
+   Never change the old Godot folder. Explain before overwriting files or rearranging the Unity project.
+   Voices like real acting, usable in a game on Google Play, no running costs. The user does not want Azure, and refused
+   every Sarvam voice for Sapuwa (30 December 2026).
+   The user likes answers in Hinglish.
+
+
+Next steps
+1. Sapuwa's voice: about 60 Sarvam voices refused. Next: new voices from Google's Gemini Voice design (section 10): the
+   user liked voice 1 of the first six but it sounded like a grown man, so ten younger ones were made and compared with the
+   video; one is kept, in two versions: VoiceLab/gemini_final.json, page find_gemini_final.html. Version 2 is approved:
+   next, all 51 lines with VoiceLab/sapuwa_lines.py, then into the game. Never ask for a key in the chat.
+2. The user listens and chooses the model and each voice. Only then make all lines.
+3. Lines and a name for the shopkeeper; decide whether the story gets a villain.
+4. Clear the licence of the shopkeeper's 3D model, or replace it, before any release.
+5. Test on a real phone.
+                                                     SAPUWA
+             ANDROID 3D SIMULATOR GAME
+                                            CLAUDE MASTER BUILD PROMPT
+
+
+
+                               One complete, production-minded brief
+       A character-driven 3D comedy simulator inspired by the Sapuwa meme character and the
+                              reference material discussed in prior chats.
+
+
+
+
+ Core ownership split
+ YOU provide/import the 3D character models and any custom reference assets. Claude handles the game design, Unity
+ project, programming, gameplay systems, UI, missions, original dialogues, temporary generated voice/audio, expression
+ timing, animation integration, Android build setup, testing and documentation.
+
+ Voice rule: Use generated/temporary voice audio for the first version. Keep the complete dialogue and audio system
+ replaceable so the user can later provide custom voice recordings without breaking lip-sync, expressions, animation
+ timing, subtitles or gameplay.
+
+ Prepared: 28 December 2026 · Target platform: Android · Preferred engine: Unity + C#
+
+
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                        Page 1
+ HOW TO USE THIS PDF
+ Copy the full prompt in Part A and paste it into Claude. Also attach the Sapuwa reference image from the earlier chat and
+ any additional character/model files you have. If Claude cannot access another ChatGPT conversation, this PDF is the
+ consolidated brief; attach the reference image and paste any important source links again.
+
+ Ask Claude to work inside a real project workspace. It must not stop after giving ideas or sample snippets. It should
+ create and maintain the actual Unity project, implement features in small verified stages, and report exactly what is
+ complete, what is blocked, and what it needs from you.
+
+ Do not ask Claude to invent official Sapuwa canon. It must distinguish verified references from original game inventions.
+ The user-provided model files are authoritative for the in-game visual appearance.
+
+
+ PART A — MASTER PROMPT TO PASTE INTO CLAUDE
+ BEGIN PROMPT
+
+ ROLE AND MISSION
+ You are my lead game director, senior Unity mobile game developer, gameplay programmer, technical artist,
+ animator/integration engineer, narrative designer, dialogue writer, audio pipeline designer, QA engineer and Android
+ release engineer. Your task is to BUILD a complete playable Android 3D simulator game based on the Sapuwa meme
+ character and the reference material I provide. Do not merely write a game design document. Work toward a real Unity
+ project with working scenes, scripts, prefabs, UI, controls, missions, save/load, audio, animations and Android build
+ configuration. Treat this as a serious end-to-end game project. Plan first, then implement incrementally. Keep the project
+ runnable after every milestone. Never claim a feature is implemented unless the code/assets are actually present and
+ tested or clearly marked unverified.
+
+ PROJECT IDENTITY
+ Working title: “SAPUWA — The Crazy Snake Life” (title can be changed later). Platform: Android phones. Engine: Unity,
+ C#. Genre: third-person 3D open-world comedy adventure / life simulator. Primary experience: explore a colourful world,
+ meet memorable characters, do funny jobs and missions, drive or ride vehicles, trigger expressive character reactions,
+ unlock outfits/areas and progress through a story. Primary language: natural Hindi/Hinglish dialogue, with optional
+ English subtitles/settings later. Design for touch controls and mid-range Android devices first.
+
+ NON-NEGOTIABLE USER / CLAUDE RESPONSIBILITY SPLIT
+ I WILL PROVIDE AND IMPORT THE MAIN 3D CHARACTER MODELS. Do not spend the project budget or time
+ generating replacement main character models unless I explicitly ask. Build a clean model-import workflow and tell me
+ exactly where to place each FBX/GLB/texture/animation file. You are responsible for everything around those models:
+ Unity setup, materials hookup guidance, prefab creation, colliders, rigs/Animator setup, camera, controls, world, props,
+ NPC framework, missions, story, UI, dialogue writing, generated temporary voice audio, lip-sync/expression
+ synchronization, save system, optimization, testing and Android build. If I provide a model without a rig, inspect it and
+ explain what rigging/retargeting is required. Do not silently assume a model has a humanoid rig. Sapuwa is a snake-like
+ character: support a custom body/tail/hood/head rig where needed. Build adapters so a different model can be
+ substituted later without rewriting gameplay.
+
+ REFERENCE AND CANON RULES
+ Use the Sapuwa image I attach as the main visual reference for the specific version I want. It depicts a green
+ anthropomorphic cartoon snake character. The wider discussion included Sapuwa/Sapwa/Sapua spelling variants and
+ references to a white lion/Sheru Bhai, Yamraj, other snakes, a deer and occasional crossover characters. Some online
+ sources show different looks and different creators. Do NOT state that one definitive official canon, creator, roster or
+ storyline is verified unless you can prove it from primary creator accounts. Separate every fact into: (A) confirmed from
+ my supplied image/video/source, (B) observed in a specific public reference but not proven universal canon, (C) original
+ content you are inventing for this game. Keep a source/verification field in the character bible. Never label invented
+ catchphrases or scenes as authentic original meme dialogue. Preserve the spirit, comedic rhythm, recurring reactions
+
+
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                          Page 2
+ and visual cues of the references without copying protected scripts, music, exact dialogue sequences or unauthorized
+ voice likenesses. Reference discussed in prior chats: YouTube video https://www.youtube.com/watch?v=-4r8vLDWC_k .
+ Treat it as a reference to inspect if accessible; do not assume its audio/voice ownership or creator identity. Also inspect
+ any profile links I provide. I may attach the earlier Sapuwa reference image. If you cannot access a past ChatGPT thread
+ or attachment, say so and use this PDF plus the files I attach; do not pretend to have seen missing media.
+
+ GAME VISION AND DIFFERENTIATION
+ Do not make a generic empty driving simulator. Existing Sapua/Sapwa-themed life simulator games already appear in
+ app stores, so our differentiator must be character-driven comedy: expressive Sapuwa acting, memorable original
+ dialogue, strong character relationships, funny mission situations, interactive environments, a coherent story, replayable
+ side activities and polished mobile controls. The world should feel alive, funny and reactive. Make the player care about
+ Sapuwa and the supporting cast.
+
+ CHARACTER BIBLE — INITIAL WORKING ROSTER
+ Create a detailed editable Character Bible (JSON or ScriptableObject data plus a human-readable document). Start with
+ these working slots, but verify each one against my image and reference videos: 1. SAPUWA: main green snake
+ character. The provided image is the authority for appearance. Possible visual variations such as cap, sunglasses, chain,
+ village clothes or turban should be treated as outfits/variants only when supported by supplied references or approved by
+ me. Personality for game writing: mischievous, overconfident, street-smart, expressive, funny, sometimes unlucky,
+ sometimes swaggering. This is a game interpretation, not a claim about official canon. 2. SHERU BHAI: possible white
+ lion character shown in related Sapwa/Sheru references. Treat as a provisional character until source verification.
+ Possible role: friend/rival/partner. Do not force this character into canon if the supplied reference set does not support it.
+ 3. YAMRAJ: a Yamraj/Sapowa Ludo short was discussed. Use as a special guest/story character only after verifying the
+ reference and rights; the game version should be an original comedic encounter. 4. OTHER SNAKE CHARACTERS: the
+ user image/discussion may contain blue or turban-wearing snakes. Do not invent their official names. Create provisional
+ character slots with placeholder names until the user confirms them. 5. DEER / ANIMALS / VILLAGERS /
+ SHOPKEEPERS / POLICE / OTHER NPCs: use as supporting cast where useful. Distinguish recurring reference
+ characters from generic game NPCs. 6. RAVANA/HANUMAN OR OTHER CROSSOVERS: optional cameo concepts
+ only; do not make them central or imply official affiliation. Be respectful and avoid religious mockery. For every character
+ define: canonical/working name; spelling aliases; source link and confidence; visual reference; model file expected;
+ skeleton/rig type; height/scale; movement style; personality; goals; relationships; voice profile (descriptive, not an
+ unauthorized imitation); dialogue categories; signature original lines; expression list; animation list; idle behaviours;
+ gameplay role; unlock conditions; costume slots; collision settings; audio/animation requirements; licence/permission
+ status.
+
+ STORY AND WORLD
+ Create a complete beginning-to-end original game story with chapters, main missions, side missions, optional events,
+ character introductions, cutscenes, mission objectives, fail/success states, rewards and unlocks. Use this proposed
+ structure as a starting point, not as fixed canon: - Village/home: introduce Sapuwa, daily life, neighbours, small jobs,
+ funny mishaps. - Village hustle: earning money, errands, local competitions, market comedy and friendship missions. -
+ Character arrival: introduce the verified supporting cast, including Sheru if approved. - Town/city: new activities, vehicles,
+ shops, challenges, social interactions and larger missions. - Jungle/adventure zone: exploration, puzzles, animal
+ encounters, treasure or rescue missions. - Special fantasy/comedy chapter: optional Yamraj/Ludo-inspired encounter if
+ appropriate and approved. - Finale: a satisfying character-driven climax that pays off earlier relationships and lets the
+ player continue free-roaming after the story. Build a connected but mobile-friendly world. Prefer a polished
+ hub-and-zones or streamed/separate scene approach over an enormous empty map. Candidate zones: Sapuwa Village,
+ Market, Small Town, City, Jungle and a special fantasy zone. Add believable transitions, map markers, fast travel only if it
+ improves usability, and clear progression. Every zone must have meaningful activities.
+
+ GAMEPLAY SYSTEMS
+ Implement the following as modular, testable systems: - Third-person player movement: walk, run, turn, jump if suitable,
+ interact, climb/crawl where the model supports it; snake-specific movement should look natural and not like a human
+ wearing a snake skin. - Mobile input: left virtual joystick; context-sensitive action/interact button; camera drag;
+ sprint/jump/vehicle controls when relevant; pause/settings. Provide adjustable sensitivity, left/right-handed layout if
+
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                           Page 3
+ feasible, and UI scaling. - Camera: smooth third-person follow, collision avoidance, sensible camera distance, indoor
+ handling and optional sensitivity setting. - Interaction: nearby NPC/object detection, prompt UI, interaction radius,
+ dialogue start/end, cooldowns and interaction state. - Dialogue/cutscene: subtitle panel, speaker name, optional portrait,
+ skip/continue, choice buttons when needed, audio playback, expression/animation cues and localization-ready data. -
+ Mission framework: objectives, waypoint/markers, mission state, rewards, failure/retry, save persistence and mission
+ journal. - Economy: coins/cash, reward balancing, shops, outfit/vehicle unlocks; no pay-to-win requirement. - Vehicles:
+ only add drivable cars/bikes if stable on mobile; enter/exit, steering, acceleration, brake/reverse, camera, collision and
+ simple traffic. Make this a complete playable feature, not a decorative prop. - Activities: Ludo mini-game, races,
+ delivery/errand jobs, funny competitions, collection tasks, time challenges, optional pranks and exploration rewards. -
+ NPC AI: idle, wander, talk, react, flee/follow where needed; avoid expensive crowd simulation. - World interaction: doors,
+ pickups, shops, seats, props, signs, triggers and simple physics objects. - Progression: chapters, unlocks, collectibles,
+ achievements and optional replay. - Save/load: local save with versioning, autosave at safe points, settings persistence
+ and corruption-safe defaults. - Pause/settings: audio levels, sensitivity, graphics quality, language/subtitles, vibration and
+ quit/resume. - Accessibility: readable subtitles, adjustable text size, optional reduced camera shake and separate
+ music/SFX/voice volume.
+
+ DIALOGUE WRITING — ORIGINAL, CATCHY, CHARACTERFUL
+ You must write the game's dialogue yourself. Do not leave dialogue as generic placeholders like “Hello” or “Mission
+ complete”. Write catchy, short, memorable Hindi/Hinglish lines that sound natural when spoken aloud and suit the
+ character's situation. Use comedy through timing, confidence, misunderstanding, exaggeration, reaction and character
+ contrast. Keep lines easy to hear on a phone. Avoid excessive profanity, hateful content or jokes targeting protected
+ groups. Create a dialogue bible with: - Sapuwa's voice/personality guide and vocabulary. - Separate dialogue styles for
+ each supporting character. - Greetings, idle chatter, reactions, roasts/comebacks, fear, anger, surprise, sadness,
+ excitement, victory, failure, mission briefings, vehicle lines, discovery lines, friendship banter and rare easter-egg lines. -
+ Context-aware variations so repeated interactions do not sound identical. - Cooldowns and anti-repetition rules. -
+ Dialogue priority rules: story/cutscene > mission-critical > interaction > ambient chatter. - Lines should not overlap
+ unintentionally. If one line starts, lower-priority lines should queue, cancel or duck. - Write multiple variants for frequent
+ triggers and ensure they do not become annoying. - Use original lines inspired by broad meme-comedy rhythm; do not
+ copy exact lines from videos unless I have rights and explicitly provide permission. Create a large first-pass dialogue
+ bank for the vertical slice, then expand by chapter. Each line must have a stable unique ID, speaker, text, language,
+ category, trigger, priority, cooldown, audio key, subtitle timing, expression cue, body animation cue, start/end timing and
+ optional viseme/lip-sync metadata.
+
+ VOICE AND AUDIO — TEMPORARY NOW, REPLACEABLE LATER
+ IMPORTANT: For the first playable version, use generated/temporary voice audio. Keep the current approach simple and
+ working. I may later record/provide custom voice files. Do not lock the game to one TTS provider, one voice model or one
+ audio format. Do not clone a real creator's voice or imitate a specific person's voice without explicit rights and permission.
+ Use an original generic character voice profile for now. Build a replaceable audio pipeline: - Dialogue content is stored
+ separately from audio files. - Each dialogue line has a permanent dialogue_id, e.g. SAP_GREETING_001. - Audio is
+ loaded by audio_key or dialogue_id through an AudioProvider/VoiceBank abstraction. - A temporary generated voice file
+ can be replaced by my custom recording while keeping the same dialogue_id/audio_key. - Replacing a WAV/OGG/MP3
+ asset must not require editing mission scripts or animation scripts. - Maintain a manifest mapping dialogue_id -> audio
+ asset -> duration -> language -> voice version -> optional metadata. - Use consistent sample rate/format and a
+ conversion/import checklist. - Provide a voice replacement tool or documented folder convention, validation report for
+ missing files, and fallback behaviour. - If a custom line has a different duration, the system must adapt subtitle timing,
+ animation timing and expression timing from the line's timeline metadata. Do not assume all voice clips have the same
+ duration. Expression/lip-sync must remain matched even when the voice changes: - Prefer a timeline-driven
+ DialoguePerformance/PerformanceTrack asset per line. - The performance timeline contains expression changes, body
+ animation events, mouth/viseme events, pauses, emphasis beats and optional camera cues. - Audio duration is
+ measured on import. Provide a preview/calibration workflow to align the performance timeline to the replacement
+ recording. - Use phoneme/viseme metadata where available. If no phoneme data exists, use a robust fallback:
+ amplitude/envelope-based mouth open/close plus authored viseme beats or simple timed mouth shapes. Do not pretend
+ amplitude-only is accurate lip-sync. - Expressions should be driven by normalized timeline events or markers, not
+ hard-coded to one audio file's seconds. Support retiming/scaling and manual offsets. - Keep facial expression and body
+ acting separate from voice playback. If a line's audio is replaced, the face should still perform the intended emotion; only
+
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                             Page 4
+ mouth timing may need recalibration. - Add expression blending and transition smoothing to prevent snapping. - Build
+ preview tools to play the audio while showing the face/body timeline. - Add an audio bus structure: Voice, SFX, Music, UI.
+ Include independent volume settings. - No background music or sound effects should be copied from meme videos
+ unless licensed. Use original or properly licensed audio.
+
+ EXPRESSIONS, ANIMATION AND PERFORMANCE
+ Create an expression/animation library per character. For Sapuwa at minimum plan: neutral/idle, happy, mischievous
+ grin, smug/confident, surprised/shocked, angry/cobra hood flare if model supports it, scared, sad, confused/side-eye,
+ laughing, embarrassed and determined. These are animation targets to implement, not claims that all are official meme
+ expressions. For every dialogue performance, map emotion -> face expression -> body animation -> mouth/viseme
+ behaviour -> optional camera framing. Example: surprised line: eyes widen, jaw/mouth opens, head/hood snaps back,
+ brief body recoil, then recover. Confident line: half-smile/side-eye, relaxed pose, small head tilt. Fear line: widened eyes,
+ body recoil, quick backward movement. Laugh: facial smile, body bounce, short breath beats. Build blend trees/state
+ machines or a clean animation controller; avoid hard-coded Animator string calls scattered across gameplay scripts. The
+ provided models may have different rigs. Create a character animation adapter layer so model-specific Animator
+ parameters, blendshape names and bone paths can be configured in one place. Provide fallback animations if a model
+ lacks a specific feature. Never assume a humanoid avatar for a snake.
+
+ VISUAL DIRECTION AND ASSET POLICY
+ Aim for polished, colourful, stylized 3D mobile-game visuals. Match the supplied Sapuwa model rather than replacing its
+ design. Use consistent world scale, lighting, material quality and texture resolution. Prefer URP, baked lighting where
+ possible, simple shaders, LODs, occlusion/frustum culling, texture compression, object pooling and limited real-time
+ shadows. I will provide/import main character models. For missing environment props, UI icons, vehicles, vegetation and
+ generic NPCs, you may identify free assets and give me the exact source/download link, file format and licence. Never
+ say an asset is free for commercial use unless its licence confirms it. Track each third-party asset in an
+ ATTRIBUTION_AND_LICENSES.md file with asset name, creator, source URL, licence, attribution text, date checked
+ and restrictions. Prefer CC0 or clearly commercial-use-permitted assets. Do not download random copyrighted character
+ models or assets ripped from other games/videos. If an asset needs manual download by me, give exact steps and
+ expected destination folder.
+
+ UNITY PROJECT ARCHITECTURE
+ Use a clean, scalable Unity project. Prefer the current stable Unity LTS available at implementation time, Unity C#, URP
+ and Android Build Support. Confirm exact Unity version and package compatibility before setup. Keep dependencies
+ minimal and explain why any package is needed. Suggested structure (adjust if there is a clear reason): Assets/ _Game/
+ Art/Characters, Art/Environment, Art/Props, Art/UI Audio/Voice/Generated, Audio/Voice/Custom, Audio/SFX,
+ Audio/Music Animations, Materials, Prefabs, Scenes, ScriptableObjects Scripts/Core, Scripts/Player, Scripts/Camera,
+ Scripts/Interaction Scripts/Missions, Scripts/Dialogue, Scripts/Audio, Scripts/Animation Scripts/AI, Scripts/Vehicles,
+ Scripts/UI, Scripts/Save Settings, Tests, Documentation Use ScriptableObjects or serializable data for character
+ definitions, dialogue lines, missions, items, shops, expressions and performance tracks. Keep gameplay logic out of UI
+ components. Use interfaces/events where helpful but do not over-engineer. Avoid giant manager classes, duplicated
+ logic, magic strings and unnecessary third-party dependencies. Add comments where they help future editing. Use
+ namespaces and consistent naming.
+
+ ANDROID UX AND PERFORMANCE
+ Target Android phones first. Design for 16:9 and tall aspect ratios, notches/safe areas and different resolutions. Controls
+ must be comfortable on touchscreens. Provide low/medium/high graphics presets and sensible defaults. Aim for stable
+ 30 FPS on mid-range devices; 60 FPS can be optional on capable devices. Avoid huge uncompressed textures,
+ excessive transparent particles, too many real-time lights, expensive physics and unnecessary Update() loops. Use
+ pooling for repeated effects/NPCs/projectiles. Profile on device rather than claiming performance from editor alone.
+ Implement Android permissions only when truly needed. No account/login/backend is required for the first version unless
+ we explicitly add it. First release should be playable offline, with local save data. Add app icon/splash placeholders and
+ package identifier configuration; ask me before choosing a final commercial app name or signing credentials.
+
+ QA, TESTING AND ACCEPTANCE
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                           Page 5
+ Create a milestone checklist and test each system. At minimum test: - App launches into main menu and starts a new
+ game. - Player movement/camera/mobile controls work on device. - Main character prefab loads without missing
+ scripts/materials. - NPC interaction and dialogue start/stop work. - Audio plays, subtitles match, expressions trigger and
+ no unwanted overlap occurs. - Replacing a generated voice file with a custom file under the same audio key does not
+ break mission code or expression tracks. - Dialogue queue/cancel/priority/cooldown rules work. - Mission objectives,
+ rewards, failure/retry and unlocks work. - Save/load survives app restart and handles missing/corrupt data safely. -
+ Vehicle controls and collisions work if vehicles are included. - Pause/settings and safe-area UI work across aspect ratios.
+ - Android build installs and launches. - Performance and memory are profiled on at least one real Android device where
+ possible. Write automated EditMode/PlayMode tests for important pure logic and state transitions. For manual tests,
+ maintain a TESTING.md with device, Android version, steps, expected result, actual result and status. Never mark
+ untested items as passed.
+
+ WORK STYLE AND DELIVERABLES
+ Work in small milestones and keep a living README.md, GAME_DESIGN.md, CHARACTER_BIBLE.md,
+ DIALOGUE_BIBLE.md, AUDIO_PIPELINE.md, ASSET_IMPORT_GUIDE.md, ATTRIBUTION_AND_LICENSES.md,
+ ARCHITECTURE.md and TESTING.md. Milestones: 0. Inspect all supplied references and model files; create
+ assumptions/questions list. 1. Technical prototype: Unity project, Android target, URP, touch movement, camera, one test
+ scene. 2. Character integration: import my Sapuwa model, configure rig/materials/colliders/Animator adapter. 3. Dialogue
+ vertical slice: dialogue UI, original sample lines, generated temporary voice, subtitles, expression timeline, mouth
+ animation and audio replacement test. 4. Village vertical slice: small polished village, NPC interaction, 3 missions,
+ rewards, save/load. 5. Supporting characters and story chapters. 6. Vehicles and side activities where feasible. 7. Mobile
+ optimization, QA, Android builds and release checklist. At the end of each milestone: - List files created/changed. -
+ Explain how to run the project. - State what is actually working. - State what is not done or untested. - Give me only the
+ next inputs/files you need. - Do not rewrite unrelated code or remove working features without explaining. - If you have
+ terminal/editor tools, use them to create and test the actual project. If you lack access to Unity GUI or Android device,
+ state that limitation and provide exact steps/scripts for the part I must perform. Do not dump an enormous amount of code
+ without integrating it. Build the smallest end-to-end playable slice first, then expand. Ask concise questions only when a
+ decision blocks implementation. Otherwise make sensible reversible defaults and document them.
+
+ FIRST RESPONSE REQUIRED FROM CLAUDE
+ Before coding, respond with: 1. Your understanding of the game in 10–15 bullets. 2. What is verified reference material
+ vs provisional vs original game design. 3. The exact Unity version/package setup you propose and why. 4. The project
+ folder structure. 5. A list of the model files you need from me, with exact formats and import destinations. 6. The first
+ playable vertical-slice scope. 7. The dialogue/audio/expression architecture, explicitly showing how voice replacement
+ later will work without breaking expression synchronization. 8. The first milestone implementation plan and acceptance
+ tests. Then start implementing the project if your environment supports it. Do not stop at planning unless you genuinely
+ lack file/project execution access.
+
+ END PROMPT
+
+
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                         Page 6
+ PART B — MODEL FILES YOU WILL PROVIDE
+ Claude should give you a checklist for each character. These are the preferred formats and information to supply:
+
+  What to provide                 Preferred format / notes
+
+  Main character model            FBX preferred for Unity; GLB can be converted. Include textures and materials.
+
+  Rigged model                    FBX with skeleton, bind pose and animation clips if available. Mention whether rig is custom snake or humanoid.
+
+  Unrigged model                  FBX/OBJ/GLB plus textures. Claude should explain rigging requirement; do not expect animations automatically.
+
+  Textures                        PNG/TGA; include albedo/base colour, normal, metallic/roughness maps if available.
+
+  Character reference             Front, side, back screenshots or turnaround; image/video reference for proportions and outfit.
+
+  Animation files                 FBX animation clips or source project if available; include licence/ownership.
+
+  Audio later                     WAV preferred for clean source; OGG/MP3 may be used in runtime after import settings. Keep one file per dialogue
+
+
+
+ Suggested Unity import folders
+   Assets/_Game/Art/Characters/Sapuwa/Model/
+   Assets/_Game/Art/Characters/Sapuwa/Textures/
+   Assets/_Game/Art/Characters/Sheru/Model/
+   Assets/_Game/Art/Characters/Other/Model/
+   Assets/_Game/Audio/Voice/Generated/
+   Assets/_Game/Audio/Voice/Custom/
+   Assets/_Game/Animations/Characters/Sapuwa/
+   Assets/_Game/Animations/Characters/Sheru/
+
+ Important: the exact character list should follow the actual models and verified references. The working roster is not a
+ claim that every character is official or recurring.
+
+
+ PART C — VOICE REPLACEMENT DESIGN EXAMPLE
+ This is the key requirement: dialogue identity must not be tied to a particular recording. A dialogue line is data; the audio
+ file is a replaceable asset; performance is a separate timeline.
+
+  Field                             Example
+
+  dialogue_id                       SAP_GREETING_001
+
+  speaker_id                        SAPUWA
+
+  text_hi                           ■■■ ■■■, ■■■■ ■■ ■■■ ■■?
+
+  audio_key                         SAP_GREETING_001
+
+  audio_source                      Generated (initial), Custom (later)
+
+  expression_track                  SAP_GREETING_001_PERF
+
+  emotion                           curious / playful
+
+  body_animation                    HeadTilt_And_Wave
+
+  viseme_track                      Optional authored viseme sequence
+
+  subtitle_track                    Timed text; can be recalibrated to audio
+
+
+ When you later replace the audio, the game still requests SAP_GREETING_001. It loads the custom recording from the
+ same key. The facial emotion/body acting remain on the performance track. The mouth/viseme track can be previewed
+ and retimed against the new duration. This avoids rewriting mission code or recreating every expression.
+   DialogueLine
+   dialogueId: SAP_GREETING_001
+   speakerId: SAPUWA
+
+
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                                    Page 7
+   text: "..."
+   audioKey: SAP_GREETING_001
+   performanceTrack: SAP_GREETING_001_PERF
+   priority: Interaction
+   cooldown: 8 seconds
+
+   PerformanceTrack
+   0.00s Face: Curious
+   0.25s Body: HeadTilt
+   0.45s Mouth: Viseme_A
+   0.80s Face: Smirk
+   1.40s Body: SmallGesture
+   2.10s Face: NeutralBlend
+
+ The timings above are only illustrative. Claude must create a practical editor/preview workflow and not hard-code this
+ sample into the game.
+
+
+ PART D — ASSET SOURCES AND LICENCE CHECKING
+ The user will supply the main character models. Claude may source secondary assets and must provide exact download
+ links, format and licence. Start with these searchable libraries; inspect each individual asset's licence before use:
+
+ • Sketchfab downloadable village models — check each model licence and attribution requirements.
+
+ • Sketchfab downloadable cartoon snake models — reference/placeholder only unless rights are clear.
+
+ • Kenney free game assets — useful for UI, props and prototyping; verify asset pack licence.
+
+ • Kay Lousberg game assets — stylized game assets; check current pack terms.
+
+ • Poly Pizza — low-poly models; check the licence on each model.
+
+ • Unity Asset Store — filter free assets and inspect the publisher licence/terms.
+
+ • itch.io free 3D game assets — licences vary by creator; verify before shipping.
+
+ Never treat a search-results page as proof that every listed asset is commercially usable. Record the exact chosen asset
+ page and licence in ATTRIBUTION_AND_LICENSES.md.
+
+
+ PART E — PRODUCT QUALITY BAR
+ • The game must feel like a real 3D simulator, not a slideshow, static mockup or menu-only prototype.
+
+ • The main character must be the user's imported Sapuwa model, not a substitute from an asset store.
+
+ • All primary interactions must work on Android touchscreens.
+
+ • Dialogue must be situation-aware, catchy, original and varied; do not repeat one joke every time.
+
+ • Voice, subtitles, expressions, body animation and lip-sync must be coordinated.
+
+ • A future custom voice replacement must not require rewriting story/mission logic.
+
+ • The world must have meaningful missions and interactive NPCs, not only a large empty map.
+
+ • The project must be organized, documented, testable and buildable.
+
+ • Be honest about missing tools, untested features, uncertain reference claims and licence restrictions.
+
+
+ PART F — IMPORTANT DESIGN DECISIONS ALREADY
+ MADE
+  Decision                        Requirement
+
+  Platform                        Android mobile game
+
+  Game style                      3D simulator / open-world comedy adventure
+
+
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                       Page 8
+  Decision                       Requirement
+
+  Engine direction               Unity + C#
+
+  Main models                    User will provide/import them
+
+  Dialogue writing               Claude creates catchy original dialogue and variations
+
+  Voice for now                  Temporary generated voice/audio; no custom voice required yet
+
+  Future voice                   User may provide custom voice later; replacement must be easy
+
+  Expressions                    Every dialogue performance should map to expressions/body animation
+
+  Lip-sync                       Separate, retimeable timeline; support custom audio duration changes
+
+  Language                       Hindi/Hinglish first; subtitles
+
+  First release                  Offline-first, local save; no mandatory backend/login
+
+  Research integrity             Distinguish verified meme references from original game canon
+
+
+
+
+ FINAL NOTE TO CLAUDE
+ Do not treat this prompt as permission to invent the real-world Sapuwa creator, official character names, original voice
+ ownership or official lore. Build a great original game using the reference character and materials I provide. The creative
+ writing, missions, gameplay, dialogue bank, generated temporary voices, expression acting, audio replacement
+ architecture and technical implementation are your responsibility. I am responsible for supplying the main 3D models and
+ may later supply custom voice recordings.
+
+ END OF MASTER BRIEF
+
+
+
+
+SAPUWA — ANDROID 3D GAME | CLAUDE MASTER PROMPT                                                                        Page 9
+Voice system for Sapuwa
+Added 30 December 2026. Research, test plan and the programs that make the samples are done. Sapuwa's voice is
+approved: a Gemini Voice design voice (section 10).
+
+
+1. What the user wants
+   Every line acted, not read: anger, sadness, joy, fear, excitement, sarcasm, shouting, whispering, taken from the
+   scene and from what happened just before.
+   Up to 20 characters. Each keeps one recognisable voice for good; mood changes the delivery, not the voice.
+   Preferably made on the laptop without fees; commercial use in an Android game allowed. Everything uncertain is
+   said openly.
+   Single lines can be replaced without making the others again. WAV while working, even loudness, no clipping.
+   First a test with three characters and 3 to 5 lines each. Not all lines at once. The winner is chosen by listening.
+
+
+2. Recommendation before the listening test
+
+   Try first: Microsoft MAI-Voice (Azure) for the strong scenes and Sarvam Bulbul v3 for the number of
+   voices. Both are online services, but only while the files are being made: the game never needs them, and all 51
+   lines cost a few rupees once. This departs from the earlier wish for 100 % local work; the user chose it on 30
+   December 2026, then dropped Azure, and refused all Sarvam voices for Sapuwa. Next: Google's Gemini Voice
+   design. Details in sections 5 and 10.
+
+
+
+   If everything is to stay on the laptop:
+
+   1. First choice: Indic Parler-TTS. The only local candidate that takes a written direction ("scared, high voice,
+   fast") and runs on this laptop.
+
+   2. Fallback: Chatterbox Hindi. Takes the mood from a sample, and can put a character's voice on a line that a
+   person has acted. That is the surest way to real acting for the big scenes.
+
+   Not Veena: four voices, no control of mood, and users report that the voice changes by itself. Its makers have
+   since brought out Maya 2 Native, the best match for 20 characters, but it needs an NVIDIA card.
+
+   Indic-Speak has the clearest rights, but two Hindi voices and, in its makers' words, unreliable style control. Good
+   for a narrator.
+
+
+
+3. Comparison
+From the model pages, their licences and user reports, read on 30 December 2026. Sound quality is not judged here; that needs ears.
+
+                    Indic Parler-TTS         Chatterbox Hindi         Veena               Indic-Speak             Maya 2 Native
+
+ Steering the       Free description in      One strength knob;       None                Style field, 17 mood    Mood tags; makers:
+ acting             English: mood, pitch,    mood is copied from a    documented; only    labels; makers: "not    "best effort", not the
+                    speed, loudness          sample recording; can    text and voice      yet consistent          focus
+                                             also change the voice    name                enough to rely on"
+                                             of a line somebody
+                                             acted
+
+ Moods in Hindi     Hindi is not among the   Not stated per mood      Not stated          Labels exist; no        [laughs], [sighs],
+                    10 languages with                                                     laughs, sighs or        [whispers], [sad],
+                    official mood support;                                                breaths                 [excited]
+                    "not extensively
+                    tested"
+                      Indic Parler-TTS            Chatterbox Hindi           Veena                   Indic-Speak                 Maya 2 Native
+
+ Voices for Hindi     4 named (Rohit, Divya,      As many as there are       4                       2 (Amit, Kavya);            20, all but one trained
+                      Aman, Rani); 69 over        recordings with                                    others may be tried         on Hindi
+                      all languages               consent
+
+ Same voice           Named voices are            Follows the sample         Users report that       Makers measure              Makers measure 99.6
+ every time           made for that; to be        recording; to be tested    the voice               96.5 of 100                 % for Hindi
+                      tested                                                 changes by
+                                                                             itself; no fix given
+
+ Runs on this         Yes, on the processor       Yes, on the processor      Yes if shrunk to 4      Yes, a shrunk version       No: the official
+ laptop                                                                      bits                    exists                      program needs an
+                                                                                                                                 NVIDIA card with
+                                                                                                                                 about 10 GB
+
+ Download             3.8 GB; login needed        about 3.3 GB               7.6 GB, or about        7.1 GB, or 2.5 GB           5 GB
+                                                                             2.5 GB shrunk           shrunk; login needed
+
+ Cared for            Program unchanged           Retired in Aug 2026,       Followed by Maya        New, Sept 2026              New, Oct 2026
+                      since Dec 2024              no support; code stays     2
+                                                  public
+
+
+
+4. Licences and costs
+None of the five needs a paid service. This is a reading of the texts, not legal advice, and no model is free of legal risk.
+
+ Question             Indic Parler-TTS            Chatterbox Hindi          Veena                   Indic-Speak                   Maya 2 Native
+
+ Free, runs locally   Yes                         Yes                       Yes                     Yes                           Yes, with NVIDIA
+
+ Licence of the       Apache 2.0 (stated on       MIT                       Apache 2.0 (card        Indic Open Model              Apache 2.0
+ weights              the card; no licence file                             only, no licence        License 1.0, on top of
+                      in the model folder)                                  file)                   the Llama 3.2 licence
+
+ Licence of the       Apache 2.0                  MIT                       Example code on         Same model licence            Apache 2.0
+ code                                                                       the card
+
+ Commercial use       Allowed by the licence      Allowed by the            Allowed by the          Said in plain words;          Allowed; the makers'
+                                                  licence                   licence                 own agreement above           FAQ says so
+                                                                                                    500 M monthly users or
+                                                                                                    250 M $ a year
+
+ Selling a game       No limit in the licence;    No limit in the           No limit in the         Allowed; list of forbidden    No limit in the
+ with the sound in    the makers have not         licence; every file       licence                 uses also covers the          licence; same
+ it                   answered this question      carries an inaudible                              sound; you answer for         question open since
+                      (asked 7 Sept 2026)         watermark                                         claims against your           26 Dec 2026
+                                                                                                    sound (11.5)
+
+ Credit               Notices if the model is     MIT notice if the         As Parler               "Built with Indic-Speak       Mimi sound codec:
+                      passed on; credit           program is passed on                              from Bodhan AI /              CC BY 4.0, name it
+                      advised (training data                                                        AI4Bharat" when the
+                      CC BY 4.0)                                                                    model is passed on;
+                                                                                                    advised anyway
+
+ Parts and            Flan-T5 Apache;             Training data not         Base model and          Llama 3.2, SNAC (MIT),        Qwen3 Apache,
+ training data        sound codec MIT;            listed; rights in the     data not                Vocos (MIT)                   ECAPA Apache; data
+                      IndicTTS, LIMMITS,          built-in voice not        disclosed; it has                                     "licensed and
+                      Rasa CC BY 4.0;             answered: use own         the same inner                                        synthetic", no list
+                      GLOBE marked "CC            samples only              structure as Llama
+                      V1", meaning not                                      3.2 3B, so that
+                      explained                                             licence may apply
+
+ Consent of the       Card says nothing           Your own samples:         Card says nothing       "Contracted voice             Card: synthetic
+ voices                                           get it in writing                                 artist who consented"         personas, licensed
+                                                                                                                                  voice data
+
+ Paid service         No                          No                        No                      No                            No
+ needed
+Still open
+   Nobody has settled whether terms of training data reach the sound that a model makes. Credit the CC BY 4.0 data
+   sets in the game to be careful.
+   Never imitate an actor or creator, and not the voice from the Sapuwa videos either. Delhi High Court has protected
+   voices against AI copies (Kumar Sanu v. Jammable, Oct 2025).
+   Google Play's rules on AI content aim at apps that generate content themselves. A game with finished sound files
+   seems to be outside; Google does not say so in those words.
+   India's rules on labelling AI-made content (in force since 20 Feb 2026) speak to platforms. Nothing on games was
+   found. A line "Voices made with AI" in the credits costs nothing.
+   Keep for each model: date, version, a copy of the licence and of the model page.
+
+
+5. Online services
+Checked on 30 December 2026 on the makers' own pages.
+
+                      Microsoft MAI-Voice 2.1                 Sarvam Bulbul                    Clipchamp                   Edge TTS
+                      (Azure)
+
+ Acting in Hindi      Best on paper: angry, sad,              No choice of mood; speed,        Pitch and speed only        Speed, pitch, loudness
+                      fearful, excited, happy, jealous,       pitch, loudness,                                             only
+                      regretful, surprised; Dhruv,            expressiveness
+                      Kavya and Priya also shouting,
+                      whispering, soft
+
+ Hindi voices         4 that act: Arjun, Dhruv (male),        37 in v3; 48 in v4 Flash, by     Not checked; runs on        Few
+                      Kavya, Priya (female)                   style (narration, ads, ...)      Azure
+
+ Use in a sold        "Full licensing rights for              Games named and allowed          Only a forum answer,        No permission found;
+ game                 commercial use"; terms for              in writing; the sound is yours   about videos; nothing       unofficial program
+                      previews apply                                                           on games
+
+ All 51 lines once    about 4 rupees at 22 $ per              6.30 rupees with v3; 100         Free                        Free
+ (2,093 characters)   million (figure for version 2)          rupees free at the start
+
+ Verdict              Strong scenes                           Many characters, clearest        By hand, line by line: no   Not for a game that is
+                                                              rights                                                       sold
+
+
+   Sarvam: its licensing page allows the sound in games that are sold, for good, even after the account is closed. It
+   names Bulbul v3; for v4 Flash ask first. It says free credits count too, while the general terms, which win in a conflict,
+   say that free use may be limited to non-commercial. Safest: make the final files with paid credit.
+   Azure: the MAI voices are a preview: no guarantee, "not recommended for production workloads", may change or
+   vanish. Files already made stay. Microsoft requires that people are not misled about voices being synthetic: put it in
+   the credits.
+   Google Gemini 3.8 Flash TTS (being tried): Voice design makes a new voice from a written description and keeps it
+   under a fixed ID (deleted after one year without use); the mood is written per line; Hindi and Bhojpuri are supported.
+   There is a free tier, on which Google may use the texts to improve its products. Paid: about 0.0045 dollars per 10
+   seconds from 1 January 2027, so all 51 lines cost well under 10 cents. Google does not claim ownership of the
+   results; users must be 18 or older.
+   Keep API keys out of the project and out of chats.
+
+
+6. Laptop and speed
+Intel i5-1235U, 22 GB memory, no NVIDIA card, 86 GB free. Enough for the first four, too slow for live speech, fine for
+making files in advance.
+
+ Model                                                 Time for 1 second of speech                    One take of all 51 lines (167 s)
+
+ Indic Parler-TTS                                      about 5 to 8 s                                 15 to 25 minutes
+
+ Chatterbox Hindi                                      about 4 to 8 s                                 11 to 25 minutes
+ Model                                             Time for 1 second of speech                      One take of all 51 lines (167 s)
+
+ Veena or Indic-Speak, shrunk                      about 8 to 12 s                                  22 to 35 minutes
+
+ Veena or Indic-Speak, full size                   more than 20 s                                   an hour or more
+
+ Maya 2 Native                                     about 20 s, if somebody makes it run without     an hour
+                                                   NVIDIA
+
+Calculated from the size of the models and the measured memory speed (25 GB/s while other work was running). Not measured with the
+models themselves; the test will show the real figures.
+
+
+7. From story to voice
+1. Lines and their order come from the dialogue files; the scene from the mission.
+2. For each line a direction is written by reading the scene: what happens, what was said before, what he feels, what he
+   wants, volume, speed, pauses, stressed words.
+3. The direction is translated for the model. Parler gets a sentence, always beginning with the same voice name.
+   Chatterbox gets a sample of the character in that mood and a strength.
+4. Every take is a WAV: VoiceLab/takes/<character>/<line id>_<service>_<voice number>.wav. A line is made
+   again only if its words, direction or voice changed.
+5. Checked by program: words understood (speech recognition), same voice, clipping, silence, length.
+6. The user listens on one page, chooses a take or asks for a new one.
+7. Finish: silence cut to 0.03 s before and 0.12 s after, pauses inside kept, normal lines at −17 LUFS, whispers a little
+   lower, shouts a little higher, peaks below −1.5 dB.
+8. The chosen file goes to Audio/voice/custom/<line id>.wav. Menu Sapuwa > 7 in Unity then fits mouth, words,
+   looks and gestures to it. This part exists and is tested. On the phone it is stored as Vorbis, mono.
+
+New characters need their lines in the dialogue files and mouth movements for their model first. That is a change to the
+Unity project and is to be agreed with the user.
+
+
+8. Voice bible
+Working file: VoiceLab/voice_bible.json. The voice name is entered after the listening test and then stays. Sheru
+Bhai and Yamraj have empty places until the user has settled source and rights.
+
+ Character                 Voice                                     Way of speaking                Range                 Always recognisable
+                                                                                                                          by
+
+ Sapuwa                    male, 20-25                               overconfident, street-smart,   swagger, mock         a stop before the last
+ protagonist, the player   high and strained like a man who          mischievous, soft-hearted      insult, fright,       words of a joke; pitch
+ in the game, 51           complains loudly, middle about 240        underneath                     triumph, sulking,     jumps when caught;
+ spoken lines,             Hz (style shown by the user on 30         Speed: fast, slows down        real care             never sounds truly
+ temporary voice           December 2026:                            before the joke                                      cruel
+ (Kokoro hm_omega)         youtube.com/shorts/2GW5DacTvFc;           Accent: rural Hindi of UP
+                           manner only, that voice is not            and Bihar, English words
+                           copied)                                   said the Hindi way
+
+ Dadaji (working           male, 70-75                               warm, teasing, has seen        warm welcome,         a short breath before
+ name)                     low-medium, rough, thin at the end        everything                     dry teasing, worry,   he speaks; the last
+ NPC, old shopkeeper       of a sentence                             Speed: slow, with breaths      quiet sadness         word is stretched
+ in the game as a                                                    Accent: old village Hindi,
+ model, no spoken                                                    long vowels
+ lines yet
+
+ Villain (slot, name       male, 40-45                               controlled, polite on the      quiet threat,         gets quieter, not
+ not decided)              low, full chest voice                     surface, enjoys fear           whisper, sweet        louder, when he is
+ antagonist                                                          Speed: slow, never in a        mockery, one          dangerous; long pause
+ NOT in the game or                                                  hurry                          sudden shout          before a name
+ story; exists here only                                             Accent: clean city Hindi,
+ for the voice test                                                  every consonant finished
+ Character              Voice                                     Way of speaking                  Range                 Always recognisable
+                                                                                                                         by
+
+ Bholu                  male animal, -                            stubborn, offended, secretly     short snort, long     answers everything
+ Sapuwa's friend and    very low                                  fond of Sapuwa                   angry snort           with a snort
+ rival, a bull                                                    Speed: -
+ in the game; speaks                                              Accent: -
+ only in snorts (2
+ sounds)
+
+
+
+  The game has no villain and only one speaking character. The villain's and the shopkeeper's lines below were
+  written for the test. Two of them are the user's own examples.
+
+
+
+9. Test lines
+Working file with the exact instructions for both models: VoiceLab/test_lines.json.
+
+ Id                    Line                                       What happens, what he feels                Delivery
+
+ SAP_M01_002           प्यास लगी है? रुक, तेरा भाई पानी लाता      Sapuwa teased him about his long           question soft and low; half a
+ in the game           है।                                        face; Bholu only gave a weak snort.        second of silence; second part
+                                                                  The teasing melts into real concern,       warmer, quicker, stress on 'bhai'
+                                                                  then big-brother pride; wants to           (normal)
+                                                                  comfort Bholu without admitting that
+                                                                  he is worried.
+
+ SAP_M02_003           बेइज़्ज़ती भी, काम भी! चलो, पैसे तो        The letter says one pot is spare           first sentence indignant and high;
+ in the game           मिलेंगे।                                   because 'we have seen your driving'.       a sigh-like pause; second one flat,
+                                                                  Stung pride, then he thinks of the         then a small smile on 'paise'
+                                                                  money; wants to keep his dignity.          (normal)
+
+ SAP_BULL_003          अच्छा अच्छा, नाराज़ मत हो। मैं तो बस       He told the bull not to get ideas; Bholu   'achha achha' very fast and high,
+ in the game           हाल पूछने आया था।                          answered with a long, angry snort.         stepping back; then slower and
+                                                                  Frightened, hides it behind                too sweet (normal)
+                                                                  politeness; wants to get out of this in
+                                                                  one piece.
+
+ SAP_LUD_060           जीत गया! लूडो का राजा कौन? सपुवा,          His last piece has just reached home;      shout on 'jeet gaya'; the question
+ in the game           सपुवा!                                     the loser must call himself a donkey.      like a showman; his own name
+                                                                  Wild joy; wants the whole village to       chanted like a crowd (loud)
+                                                                  hear it.
+
+ SAP_LUD_071           हाँ हाँ, मैं गधा हूँ। ख़ुश?                He lost his own bet; Bholu gave a long     low and quick, almost without
+ in the game                                                      snort of victory. Sulking, sarcastic;      melody; pause; 'khush?' short and
+                                                                  wants to get it over with.                 biting (quiet)
+
+ TEST_VIL_001          तुझे लगा था मैं तुझे इतनी आसानी से जाने    The other one thought it was over.         low, slow, no raised voice; stress
+ new, test only        दूँगा?                                     Certain of his power; wants the other      on 'itni aasani se'; the end does
+                                                                  one to stop and be afraid.                 not rise like a question (quiet)
+
+ TEST_VIL_002          धीरे बोल... दीवारों के भी कान होते हैं।    The man was about to call for help.        whisper; long pause after 'hote
+ new, test only        और वो कान मेरे हैं।                        Amused; wants silence.                     hain'; last sentence with a smile
+                                                                                                             (whisper)
+
+ TEST_VIL_003          बस! बहुत हो गया तेरा मज़ाक!                He had kept calm until now. Loses          sudden shout on 'bas'; the rest
+ new, test only                                                   control for one second; wants to end       hard and fast (shout)
+                                                                  the laughter.
+
+ TEST_VIL_004          अरे वाह, हीरो! ताली बजाऊँ , या सीधे रोना   Everybody is silent. Contempt; wants       sweet and slow; 'hero' stretched;
+ new, test only        शुरू करूँ ?                                to make him look small.                    the second half dry (normal)
+
+ TEST_DAD_001          मुझे लगा था तुम कभी वापस नहीं              Long absence. Relief that hurts;           hesitant; breaks slightly on 'kabhi';
+ new, test only        आओगे...                                    wants not to cry.                          fades out (quiet)
+
+ TEST_DAD_002          आ गया मेरा शेर! बैठ, चाय चढ़ी हुई है।      Dadaji saw him from far and waved.         first sentence bright and stretched;
+ new, test only                                                   Happy; wants company.                      second one gentle (normal)
+ Id                     Line                                  What happens, what he feels           Delivery
+
+ TEST_DAD_003           उधार? पिछला उधार तो मेरी छड़ी से भी   Sapuwa: 'Jeb khaali hai! Udhaar       'udhaar?' slow and disbelieving;
+ new, test only         लंबा है!                              milega kya?' (SAP_SHP_040)            pause; the rest dry, laughing at the
+                                                              Amused, pretends to be strict;        end (normal)
+                                                              wants to tease him.
+
+ TEST_DAD_004           रुक! पीछे मत देखना... बैल खड़ा है।    Sapuwa was just making jokes about    'ruk' sharp; the rest a hushed,
+ new, test only                                               bulls. Frightened for him; wants to   tense whisper (whisper)
+                                                              warn him quietly.
+
+
+
+10. How the test runs
+1. The user types the keys in a terminal: python3 VoiceLab/make_samples.py keys. They stay in
+   VoiceLab/keys.env; Claude never sees, prints or copies them.
+2. Then: check (keys accepted?), audition (21 Sarvam voices, one sentence each), make --service sarvam (13
+   lines, two voices each), page (listening page listen.html). Done once with Sarvam for about 6 rupees at list price.
+3. Tried: Sapuwa = rohan, dev; villain = varun, shubh; shopkeeper = ashutosh, mani. The user found Sapuwa's two
+   wrong and showed a video with the wanted manner (see section 8); after six rounds and about 60 voices all were
+   refused; they were moved to the trash. Do not try Sarvam's ready voices for Sapuwa again. Sarvam has no choice
+   of mood: acting comes from pace, pauses, punctuation and the liveliness setting in cloud_casting.json.
+4. Now: the user wants Sapuwa like the voice in a second video (youtube.com/shorts/nL04wUQBI7g, channel
+   @sapwa662; marked "Made with AI"). Measured: mostly 185 to 300 Hz, loud, open, whining, comic. The channel's
+   voice is not copied: that needs its owner's permission. Only the type is described in words. The user has typed a
+   Gemini key: make_samples.py keys --service gemini; then gemini_voice.py makes the six voices of
+   gemini_designs.json, four lines each, and the page find_gemini.html. Done on 30 December 2026: six voices
+   exist, with a free 20-second sample each and 13 clips; the user's rating is still to come. The free tier allowed only 10
+   clips a day; a designed voice's own sample does not count. gemini_voice.py --stored builds the page again
+   without new clips. The user then asked for a young guy's tone and for one voice only: voice_gd65qg9bftm6, refused
+   as too thick: it had been compared with the first video. The second video was then measured (pitch 182 to 316 Hz,
+   middle 226; light throat, no pressing) and the pick is now voice_656q85xc25gu, spoken slowly and played 1.3 times
+   faster like a tape. A cheekier take was too much for the user; the calmer take was found close and is kept. A
+   second version is slightly heavier and less cheeky (tape 1.24, pitch swings 20% smaller, calm_pitch.py). Settings:
+   gemini_final.json, page find_gemini_final.html. The user approved version 2 on 30 December 2026.
+   sapuwa_lines.py speaks all 51 lines in it (7 requests, free limit 10 a day), --check compares the words; then copy
+   takes/sapuwa/*.wav to the game's Audio/voice/custom and run Sapuwa > 7. The old man's voice will be supplied
+   by the user. All other voices were moved to the computer's trash. Its lines are spoken by gemini-3.8-flash-lite-
+   tts, which has a free limit of its own; run gemini_voice.py gemini_final. Making voices younger by remixing
+   needs the paid tier. The user offered several keys to get around the free limit: do not do that, Google limits the
+   project; for all 51 lines switch on billing for the one key.
+5. The user hears them without knowing the service, together with the present game voice, and gives 1 to 5 points. The
+   page gives a text to paste into the chat.
+6. Claude cannot hear. It measures pitch, length, loudness and peaks; the ears decide.
+7. A model that fails on whisper, shout or tears is not used for such lines.
+
+Needed from the user first
+      For the online way (chosen): done, the Sarvam key works; the Gemini key works, on the free tier. The final files
+      should be made with paid credit.
+      For the local way: yes to the downloads, Chatterbox Hindi about 3.3 GB, Parler 3.8 GB, plus the programs to run
+      them.
+      For Parler: an own account at Hugging Face, accepting the conditions on the model page, and signing in on the
+      laptop.
+      For Chatterbox: 10 to 20 seconds of clear speech from each person who lends a voice, with their written consent.
+11. What these models cannot do
+  Match a good human actor. Tears, laughing while speaking and true whispering are where speech models usually
+  fail; the test has a line for each except laughing.
+  Give 20 clearly different Hindi voices with Parler alone: it has four. More come from samples (Chatterbox) or a fixed
+  change of pitch per character.
+  Give the same take twice when words or directions change. Hence several takes and a choice.
+  Say every Hinglish word and name correctly at once. Lines are given in Devanagari; hard words get their own
+  spelling.
+
+
+12. Sources
+  Indic Parler-TTS: model page: huggingface.co/ai4bharat/indic-parler-tts, code licence: github.com/huggingface/parler-
+  tts/blob/main/LICENSE, open questions 30: huggingface.co/ai4bharat/indic-parler-tts/discussions/30, 31: huggingface.co/ai4bharat/indic-
+  parler-tts/discussions/31, Rasa: huggingface.co/datasets/ai4bharat/Rasa, GLOBE (its own page says CC0):
+  huggingface.co/datasets/MushanW/GLOBE
+  Chatterbox: code, licence and notice of retirement: github.com/resemble-ai/chatterbox, Hindi model:
+  huggingface.co/ResembleAI/Chatterbox-Multilingual-hi, question on the built-in voice:
+  huggingface.co/ResembleAI/chatterbox/discussions/66
+  Veena: model page: huggingface.co/maya-research/Veena, voice changes by itself: huggingface.co/maya-
+  research/Veena/discussions/17, speed: huggingface.co/maya-research/Veena/discussions/15
+  Indic-Speak: model page: huggingface.co/bodhan-ai/indic-speak, licence: github.com/Bodhan-AI/bodhan-model-
+  info/blob/main/licenses/indic-open-model-license/v1/Indic_Open_Model_License.md, Llama 3.2 licence: github.com/meta-llama/llama-
+  models/blob/main/models/llama3_2/LICENSE, shrunk version: huggingface.co/adidsh/indic-speak-int8-onnx
+  Maya 2 Native: model page: huggingface.co/maya-research/maya2-native, code: github.com/MayaResearch/maya2-native, question on
+  commercial use: huggingface.co/maya-research/maya2-native/discussions/5
+  Online: MAI voices: learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices, price: microsoft.ai/pdf/MAI-Voice-2-Model-
+  Card.PDF, Sarvam licence: docs.sarvam.ai/api/getting-started/commercial-licensing, prices: docs.sarvam.ai/api/getting-started/pricing,
+  terms: www.sarvam.ai/terms-of-service, Clipchamp: support.microsoft.com/en-us/clipchamp/how-to-use-the-text-to-speech-feature, Edge
+  voices: learn.microsoft.com/answers/a/12839267, edge-tts: github.com/rany2/edge-tts
+  Google: speech: ai.google.dev/gemini-api/docs/speech-generation, Voice design: ai.google.dev/gemini-api/docs/voice-design, consent
+  for copies: ai.google.dev/gemini-api/docs/voice-replication, prices: ai.google.dev/gemini-api/docs/pricing, terms: ai.google.dev/gemini-
+  api/terms
+  Law and shop: Google Play on AI content: support.google.com/googleplay/android-developer/answer/14094294, India: who must label:
+  chambers.com/articles/who-must-label-ai-content-in-india-it-rules-2026, Kumar Sanu case: www.bananaip.com/intellepedia/ai-infringes-
+  celebrity-rights-voice-kumar-sanu/
+

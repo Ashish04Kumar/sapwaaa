@@ -1,0 +1,31 @@
+{
+	"id": "M10",
+	"title": "Laddoo Express",
+	"after": "M09",
+	"from": "bhompu",
+	"money": 110,
+	"bonus": 30,
+	"tale": "Pachaas laddoo, teen pahiye, aur peeche ek bhookha bail.",
+	"steps": [
+		{
+			"id": "auto",
+			"text": "Get in the auto",
+			"target": "auto"
+		},
+		{
+			"id": "load",
+			"text": "Stop in the ring at the thatched house",
+			"target": "laddoo_load"
+		},
+		{
+			"id": "run",
+			"text": "Drive through the rings! Bholu smells the laddoos",
+			"target": "laddoo_ring"
+		},
+		{
+			"id": "end",
+			"text": "Stop in the ring at the bazaar",
+			"target": "laddoo_end"
+		}
+	]
+}

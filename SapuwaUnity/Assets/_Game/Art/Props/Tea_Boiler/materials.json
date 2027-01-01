@@ -1,0 +1,41 @@
+{
+ "materials": {
+  "boiler_steel": {
+   "baseMap": "textures/boiler_steel_BaseColor.jpg",
+   "normalMap": "textures/boiler_steel_Normal.png",
+   "ormMap": "textures/boiler_steel_ORM.png",
+   "metallicMean": 0.72,
+   "smoothnessMean": 0.43,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "boiler_copper": {
+   "baseMap": "textures/boiler_copper_BaseColor.jpg",
+   "normalMap": "textures/boiler_copper_Normal.png",
+   "ormMap": "textures/boiler_copper_ORM.png",
+   "metallicMean": 0.83,
+   "smoothnessMean": 0.79,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Tea_Boiler.fbx": {
+   "source": "p17",
+   "parts": [
+    "Tea_Boiler"
+   ],
+   "tris": 3724,
+   "materials": [
+    "boiler_copper",
+    "boiler_steel"
+   ],
+   "size_m": [
+    0.4,
+    0.4,
+    0.55
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

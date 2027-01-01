@@ -1,0 +1,170 @@
+{
+	"lines": {
+		"SAP_IDL_001": {
+			"who": "Sapuwa",
+			"text": "Itni shaanti? Zaroor kuch gadbad hai.",
+			"say": "इतनी शांति? ज़रूर कुछ गड़बड़ है।",
+			"look": [
+				"smug@0",
+				"scared@2"
+			]
+		},
+		"SAP_IDL_002": {
+			"who": "Sapuwa",
+			"text": "Khade khade toh main statue ban jaunga.",
+			"say": "खड़े खड़े तो मैं स्टैच्यू बन जाऊँगा।",
+			"look": [
+				"sad@0",
+				"smug@4"
+			]
+		},
+		"SAP_IDL_003": {
+			"who": "Sapuwa",
+			"text": "Koi dekh raha hai kya? Thoda style maar loon.",
+			"say": "कोई देख रहा है क्या? थोड़ा स्टाइल मार लूँ।",
+			"look": [
+				"smug@0",
+				"grin@5"
+			]
+		},
+		"SAP_IDL_004": {
+			"who": "Sapuwa",
+			"text": "Hawa achhi hai. Kaam hi bura hai.",
+			"say": "हवा अच्छी है। काम ही बुरा है।",
+			"look": [
+				"grin@0",
+				"sad@3"
+			]
+		},
+		"SAP_DRV_001": {
+			"who": "Sapuwa",
+			"text": "Seat belt? Auto mein toh himmat baandhte hain.",
+			"say": "सीट बेल्ट? ऑटो में तो हिम्मत बाँधते हैं।",
+			"look": [
+				"smug@0",
+				"grin@4"
+			]
+		},
+		"SAP_DRV_002": {
+			"who": "Sapuwa",
+			"text": "Chalo! Gaon ki Formula One shuru.",
+			"say": "चलो! गाँव की फ़ॉर्मूला वन शुरू।",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SAP_DRV_003": {
+			"who": "Sapuwa",
+			"text": "Meter kharab hai, par dil saaf hai.",
+			"say": "मीटर ख़राब है, पर दिल साफ़ है।",
+			"look": [
+				"smug@0",
+				"grin@4"
+			]
+		},
+		"SAP_CRS_001": {
+			"who": "Sapuwa",
+			"text": "Arre! Deewar khud saamne aa gayi!",
+			"say": "अरे! दीवार ख़ुद सामने आ गई!",
+			"look": [
+				"shocked@0",
+				"angry@2"
+			]
+		},
+		"SAP_CRS_002": {
+			"who": "Sapuwa",
+			"text": "Gaadi ne bas halka sa pyaar kiya.",
+			"say": "गाड़ी ने बस हल्का सा प्यार किया।",
+			"look": [
+				"scared@0",
+				"smug@3"
+			]
+		},
+		"SAP_CRS_003": {
+			"who": "Sapuwa",
+			"text": "Kisi ne dekha toh nahi na?",
+			"say": "किसी ने देखा तो नहीं ना?",
+			"look": [
+				"scared@0"
+			]
+		},
+		"SAP_FND_001": {
+			"who": "Sapuwa",
+			"text": "Paani ki tanki! Upar se dialogue maarne ka mann hai.",
+			"say": "पानी की टंकी! ऊपर से डायलॉग मारने का मन है।",
+			"look": [
+				"shocked@0",
+				"grin@3"
+			]
+		},
+		"SAP_FND_002": {
+			"who": "Sapuwa",
+			"text": "Haat lag gaya! Jeb khaali, aankhein bhari.",
+			"say": "हाट लग गया! जेब ख़ाली, आँखें भरी।",
+			"look": [
+				"grin@0",
+				"sad@3"
+			]
+		}
+	},
+	"talks": {
+		"idle": [
+			[
+				"SAP_IDL_001"
+			],
+			[
+				"SAP_IDL_002"
+			],
+			[
+				"SAP_IDL_003"
+			],
+			[
+				"SAP_IDL_004"
+			]
+		],
+		"drive": [
+			[
+				"SAP_DRV_001"
+			],
+			[
+				"SAP_DRV_002"
+			],
+			[
+				"SAP_DRV_003"
+			]
+		],
+		"crash": [
+			[
+				"SAP_CRS_001"
+			],
+			[
+				"SAP_CRS_002"
+			],
+			[
+				"SAP_CRS_003"
+			]
+		],
+		"found_tank": [
+			[
+				"SAP_FND_001"
+			]
+		],
+		"found_haat": [
+			[
+				"SAP_FND_002"
+			]
+		]
+	},
+	"rank": "ambient",
+	"rules": {
+		"idle": {
+			"cooldown": 45
+		},
+		"drive": {
+			"cooldown": 60
+		},
+		"crash": {
+			"cooldown": 15
+		}
+	}
+}

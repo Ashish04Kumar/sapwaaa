@@ -1,0 +1,14 @@
+{
+	"id": "M03",
+	"title": "Ludo Ka Raja",
+	"after": "M02",
+	"from": "ludo",
+	"money": 60,
+	"steps": [
+		{
+			"id": "win",
+			"text": "Beat Bholu at Ludo",
+			"target": "ludo"
+		}
+	]
+}

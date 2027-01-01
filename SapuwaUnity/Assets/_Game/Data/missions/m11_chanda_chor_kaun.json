@@ -1,0 +1,31 @@
+{
+	"id": "M11",
+	"title": "Chanda Chor Kaun?",
+	"after": "M10",
+	"from": "bhompu",
+	"money": 130,
+	"bonus": 20,
+	"tale": "Mele ka chanda gayab tha. Inspector Sapuwa ne chor pakda, aur maaf bhi kar diya.",
+	"steps": [
+		{
+			"id": "clues",
+			"text": "Find out who took the money box",
+			"target": "clue"
+		},
+		{
+			"id": "accuse",
+			"text": "Tell Sarpanch Amma who it was",
+			"target": "bhompu"
+		},
+		{
+			"id": "hay",
+			"text": "Look in the haystack",
+			"target": "hay"
+		},
+		{
+			"id": "back",
+			"text": "Take the box to Sarpanch Amma",
+			"target": "bhompu"
+		}
+	]
+}

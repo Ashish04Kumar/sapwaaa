@@ -1,0 +1,35 @@
+{
+ "materials": {
+  "thela": {
+   "baseMap": "textures/thela_BaseColor.jpg",
+   "normalMap": "textures/thela_Normal.png",
+   "ormMap": "textures/thela_ORM.png",
+   "metallicMean": 0.14,
+   "smoothnessMean": 0.27,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Thela.fbx": {
+   "source": "p10",
+   "parts": [
+    "Thela_Body",
+    "Thela_Wheel_BL",
+    "Thela_Wheel_BR",
+    "Thela_Wheel_FL",
+    "Thela_Wheel_FR"
+   ],
+   "tris": 7596,
+   "materials": [
+    "thela"
+   ],
+   "size_m": [
+    2.6,
+    1.31,
+    0.96
+   ],
+   "lowest_m": -0.001
+  }
+ }
+}

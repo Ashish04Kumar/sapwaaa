@@ -1,0 +1,40 @@
+{
+	"id": "M06",
+	"title": "VIP Savaari",
+	"after": "M05",
+	"money": 90,
+	"bonus": 30,
+	"from": "sheru",
+	"steps": [
+		{
+			"id": "fetch",
+			"text": "Get in the auto",
+			"target": "auto"
+		},
+		{
+			"id": "pick",
+			"text": "Stop beside Sheru",
+			"target": "sheru"
+		},
+		{
+			"id": "shop",
+			"text": "Stop in the ring at the shop",
+			"target": "vip_shop"
+		},
+		{
+			"id": "tank",
+			"text": "Stop in the ring at the water tank",
+			"target": "vip_tank"
+		},
+		{
+			"id": "fan",
+			"text": "Stop in the ring near Bholu and press HORN",
+			"target": "vip_fan"
+		},
+		{
+			"id": "end",
+			"text": "Goodbye, Sheru Bhai!",
+			"target": "sheru"
+		}
+	]
+}

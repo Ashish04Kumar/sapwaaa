@@ -1,0 +1,69 @@
+{
+ "materials": {
+  "rickshaw_glass": {
+   "baseMap": "textures/rickshaw_glass_BaseColor.png",
+   "metallic": 0.0,
+   "smoothness": 0.92,
+   "alpha": 0.28,
+   "surface": "transparent",
+   "twoSided": true
+  },
+  "rickshaw": {
+   "baseMap": "textures/rickshaw_BaseColor.jpg",
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "surface": "opaque",
+   "twoSided": true
+  },
+  "auto_rubber": {
+   "baseColor": [
+    0.018,
+    0.017,
+    0.016
+   ],
+   "smoothness": 0.15,
+   "metallic": 0.0,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "auto_steel": {
+   "baseColor": [
+    0.52,
+    0.5,
+    0.46
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.55,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Autorickshaw.fbx": {
+   "source": "p11",
+   "parts": [
+    "Autorickshaw_Autorickshaw_0"
+   ],
+   "tris": 8128,
+   "materials": [
+    "rickshaw",
+    "rickshaw_glass"
+   ],
+   "size_m": [
+    1.38,
+    2.65,
+    1.75
+   ],
+   "lowest_m": 0.0
+  },
+  "Auto_Drive.fbx": {
+   "source": "Autorickshaw.fbx, changed by tools/blender/auto_drive.py",
+   "materials": [
+    "rickshaw",
+    "rickshaw_glass",
+    "auto_rubber",
+    "auto_steel"
+   ]
+  }
+ }
+}

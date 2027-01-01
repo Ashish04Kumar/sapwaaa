@@ -1,0 +1,592 @@
+{
+	"lines": {
+		"SAP_SHP_001": {
+			"who": "Sapuwa",
+			"text": "Bhaiya, ek chai! Cheeni kam, baatein zyada.",
+			"say": "भैया, एक चाय! चीनी कम, बातें ज़्यादा।",
+			"look": [
+				"grin@0",
+				"smug@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHP_002": {
+			"who": "Sapuwa",
+			"text": "Aaj kya milega? Udhaar chhod ke sab bolna.",
+			"say": "आज क्या मिलेगा? उधार छोड़ के सब बोलना।",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHP_010": {
+			"who": "Sapuwa",
+			"text": "Aaah! Ab toh main rocket hoon, rocket!",
+			"say": "आह! अब तो मैं रॉकेट हूँ, रॉकेट!",
+			"look": [
+				"grin@0",
+				"laugh@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHP_011": {
+			"who": "Sapuwa",
+			"text": "Garam hai! Garam hai! Par mazaa aa gaya.",
+			"say": "गरम है! गरम है! पर मज़ा आ गया।",
+			"look": [
+				"shocked@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHP_020": {
+			"who": "Sapuwa",
+			"text": "Mmm! Meetha paan, aur main bhi meetha.",
+			"say": "म्म! मीठा पान, और मैं भी मीठा।",
+			"look": [
+				"smug@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHP_030": {
+			"who": "Sapuwa",
+			"text": "Is baar matka nahi tootega. Shayad.",
+			"say": "इस बार मटका नहीं टूटेगा। शायद।",
+			"look": [
+				"smug@0",
+				"scared@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHP_040": {
+			"who": "Sapuwa",
+			"text": "Jeb khaali hai! Udhaar milega kya?",
+			"say": "जेब ख़ाली है! उधार मिलेगा क्या?",
+			"look": [
+				"shocked@0",
+				"sad@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHP_050": {
+			"who": "Sapuwa",
+			"text": "Bas dekh raha tha. Dekhna toh free hai na?",
+			"say": "बस देख रहा था। देखना तो फ़्री है न?",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"DAD_SHP_001": {
+			"who": "Chunni Dada",
+			"text": "Bhaiya? Baal dekh mere! Chunni Dada bol, Chunni Dada.",
+			"say": "भैया? बाल देख मेरे! चुन्नी दादा बोल, चुन्नी दादा।",
+			"look": [
+				"shocked@0",
+				"smug@4"
+			]
+		},
+		"DAD_SHP_002": {
+			"who": "Chunni Dada",
+			"text": "Udhaar chhod ke? Phir toh tere liye sirf namaste hai!",
+			"say": "उधार छोड़ के? फिर तो तेरे लिए सिर्फ़ नमस्ते है!",
+			"look": [
+				"smug@0",
+				"laugh@7"
+			]
+		},
+		"DAD_SHP_003": {
+			"who": "Chunni Dada",
+			"text": "Aa gaya gaon ka hero! Jeb mein kuch hai, ya sirf style hai?",
+			"say": "आ गया गाँव का हीरो! जेब में कुछ है, या सिर्फ़ स्टाइल है?",
+			"look": [
+				"grin@0",
+				"smug@5"
+			]
+		},
+		"DAD_SHP_004": {
+			"who": "Chunni Dada",
+			"text": "Baatein zyada? Baaton ka alag paisa lagega, beta.",
+			"say": "बातें ज़्यादा? बातों का अलग पैसा लगेगा, बेटा।",
+			"look": [
+				"shocked@0",
+				"smug@2"
+			]
+		},
+		"DAD_SHP_005": {
+			"who": "Chunni Dada",
+			"text": "Are, door se kya dekh raha hai? Aa ja! Udhaar band hai, dukaan khuli hai.",
+			"say": "अरे, दूर से क्या देख रहा है? आ जा! उधार बंद है, दुकान खुली है।",
+			"look": [
+				"grin@0",
+				"smug@9"
+			]
+		},
+		"DAD_SHP_006": {
+			"who": "Chunni Dada",
+			"text": "O hero! Chai piyega, ya sirf hawa khaayega?",
+			"say": "ओ हीरो! चाय पिएगा, या सिर्फ़ हवा खाएगा?",
+			"look": [
+				"grin@0",
+				"smug@4"
+			]
+		},
+		"DAD_SHP_010": {
+			"who": "Chunni Dada",
+			"text": "Das rupaye mein rocket? Sarkar ko mat batana!",
+			"say": "दस रुपये में रॉकेट? सरकार को मत बताना!",
+			"look": [
+				"shocked@0",
+				"laugh@4"
+			],
+			"gesture": "laugh"
+		},
+		"DAD_SHP_011": {
+			"who": "Chunni Dada",
+			"text": "Chai hai beta, sharbat nahi! Phoonk maar ke peete hain.",
+			"say": "चाय है बेटा, शरबत नहीं! फूँक मार के पीते हैं।",
+			"look": [
+				"smug@0",
+				"grin@5"
+			]
+		},
+		"DAD_SHP_020": {
+			"who": "Chunni Dada",
+			"text": "Tu meetha? Phir toh chuna zyada lagana padega!",
+			"say": "तू मीठा? फिर तो चूना ज़्यादा लगाना पड़ेगा!",
+			"look": [
+				"smug@0",
+				"laugh@4"
+			],
+			"gesture": "laugh"
+		},
+		"DAD_SHP_021": {
+			"who": "Chunni Dada",
+			"text": "Thookna mat! Deewar kal hi saaf ki hai.",
+			"say": "थूकना मत! दीवार कल ही साफ़ की है।",
+			"look": [
+				"angry@0",
+				"smug@2"
+			]
+		},
+		"DAD_SHP_030": {
+			"who": "Chunni Dada",
+			"text": "Shayad? Toota hua matka wapas nahi hota, beta!",
+			"say": "शायद? टूटा हुआ मटका वापस नहीं होता, बेटा!",
+			"look": [
+				"shocked@0",
+				"smug@1"
+			]
+		},
+		"DAD_SHP_031": {
+			"who": "Chunni Dada",
+			"text": "Pichhle wale ne bhi yahi bola tha!",
+			"say": "पिछले वाले ने भी यही बोला था!",
+			"look": [
+				"smug@0",
+				"laugh@4"
+			],
+			"gesture": "laugh"
+		},
+		"DAD_SHP_040": {
+			"who": "Chunni Dada",
+			"text": "Udhaar? Pichhla udhaar toh meri chhadi se bhi lamba hai!",
+			"say": "उधार? पिछला उधार तो मेरी छड़ी से भी लंबा है!",
+			"look": [
+				"shocked@0",
+				"laugh@5"
+			]
+		},
+		"DAD_SHP_041": {
+			"who": "Chunni Dada",
+			"text": "Board padh le: aaj nakad, kal udhaar!",
+			"say": "बोर्ड पढ़ ले: आज नक़द, कल उधार!",
+			"look": [
+				"smug@0",
+				"grin@5"
+			]
+		},
+		"DAD_SHP_050": {
+			"who": "Chunni Dada",
+			"text": "Aaj free hai. Kal se dekhne ka bhi ek rupaya!",
+			"say": "आज फ़्री है। कल से देखने का भी एक रुपया!",
+			"look": [
+				"smug@0",
+				"laugh@6"
+			]
+		},
+		"DAD_SHP_060": {
+			"who": "Chunni Dada",
+			"text": "Phir aana beta! Aur jeb bhar ke aana.",
+			"say": "फिर आना बेटा! और जेब भर के आना।",
+			"look": [
+				"grin@0",
+				"smug@4"
+			],
+			"gesture": "greet"
+		},
+		"DAD_SHP_061": {
+			"who": "Chunni Dada",
+			"text": "Jaa beta, aur Bholu ko mera namaste bolna.",
+			"say": "जा बेटा, और भोलू को मेरा नमस्ते बोलना।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "greet"
+		},
+		"DAD_PAH_001": {
+			"who": "Chunni Dada",
+			"text": "Paheli sun! Do seeng, chaar taang, aur akal zero. Kaun?",
+			"say": "पहेली सुन! दो सींग, चार टाँग, और अक़्ल ज़ीरो। कौन?",
+			"look": [
+				"grin@0",
+				"smug@6"
+			],
+			"gesture": "talk"
+		},
+		"DAD_PAH_002": {
+			"who": "Chunni Dada",
+			"text": "Jitna sukhaata hai, utna khud bheegta hai. Kya?",
+			"say": "जितना सुखाता है, उतना ख़ुद भीगता है। क्या?",
+			"look": [
+				"smug@0",
+				"grin@7"
+			],
+			"gesture": "talk"
+		},
+		"DAD_PAH_003": {
+			"who": "Chunni Dada",
+			"text": "Sab khaate hain, par pet kisi ka nahi bharta!",
+			"say": "सब खाते हैं, पर पेट किसी का नहीं भरता!",
+			"look": [
+				"smug@0",
+				"grin@6"
+			],
+			"gesture": "talk"
+		},
+		"SAP_PAH_011": {
+			"who": "Sapuwa",
+			"text": "Bholu! Par dheere bolo, sun lega.",
+			"say": "भोलू! पर धीरे बोलो, सुन लेगा।",
+			"look": [
+				"grin@0",
+				"scared@3"
+			]
+		},
+		"SAP_PAH_012": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai! Seeng baalon mein chhupe hain.",
+			"say": "शेरू भाई! सींग बालों में छुपे हैं।",
+			"look": [
+				"smug@0",
+				"laugh@3"
+			]
+		},
+		"SAP_PAH_013": {
+			"who": "Sapuwa",
+			"text": "Aapka purana scooter, Dada!",
+			"say": "आपका पुराना स्कूटर, दादा!",
+			"look": [
+				"smug@0",
+				"grin@2"
+			]
+		},
+		"SAP_PAH_021": {
+			"who": "Sapuwa",
+			"text": "Tauliya! Roz nahata hoon main, Dada.",
+			"say": "तौलिया! रोज़ नहाता हूँ मैं, दादा।",
+			"look": [
+				"grin@0",
+				"smug@2"
+			]
+		},
+		"SAP_PAH_022": {
+			"who": "Sapuwa",
+			"text": "Sheru ke baal! Teen ghante lagte hain.",
+			"say": "शेरू के बाल! तीन घंटे लगते हैं।",
+			"look": [
+				"smug@0",
+				"laugh@3"
+			]
+		},
+		"SAP_PAH_023": {
+			"who": "Sapuwa",
+			"text": "Meri kismat! Hamesha paani phir jaata hai.",
+			"say": "मेरी क़िस्मत! हमेशा पानी फिर जाता है।",
+			"look": [
+				"sad@0",
+				"smug@4"
+			]
+		},
+		"SAP_PAH_031": {
+			"who": "Sapuwa",
+			"text": "Kasam! Main toh roz khaata hoon.",
+			"say": "क़सम! मैं तो रोज़ खाता हूँ।",
+			"look": [
+				"grin@0",
+				"smug@2"
+			]
+		},
+		"SAP_PAH_032": {
+			"who": "Sapuwa",
+			"text": "Aapka paan! Jeb zaroor khaali hoti hai.",
+			"say": "आपका पान! जेब ज़रूर ख़ाली होती है।",
+			"look": [
+				"smug@0",
+				"grin@3"
+			]
+		},
+		"SAP_PAH_033": {
+			"who": "Sapuwa",
+			"text": "Chai! Isliye toh doosri maangta hoon.",
+			"say": "चाय! इसलिए तो दूसरी माँगता हूँ।",
+			"look": [
+				"grin@0"
+			]
+		},
+		"DAD_PAH_010": {
+			"who": "Chunni Dada",
+			"text": "Sahi jawab! Is baar chai mere khaate mein.",
+			"say": "सही जवाब! इस बार चाय मेरे खाते में।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "laugh"
+		},
+		"DAD_PAH_011": {
+			"who": "Chunni Dada",
+			"text": "Arre waah! Chai ke saath akal bhi garam hai.",
+			"say": "अरे वाह! चाय के साथ अक़्ल भी गरम है।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "laugh"
+		},
+		"DAD_PAH_020": {
+			"who": "Chunni Dada",
+			"text": "Galat! Akal bhi udhaar pe chahiye kya?",
+			"say": "ग़लत! अक़्ल भी उधार पे चाहिए क्या?",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"DAD_PAH_021": {
+			"who": "Chunni Dada",
+			"text": "Galat beta! Par hansa diya, maaf kiya.",
+			"say": "ग़लत बेटा! पर हँसा दिया, माफ़ किया।",
+			"look": [
+				"smug@0",
+				"laugh@3"
+			],
+			"gesture": "laugh"
+		}
+	},
+	"talks": {
+		"shop_call": [
+			[
+				"DAD_SHP_005"
+			],
+			[
+				"DAD_SHP_006"
+			]
+		],
+		"shop_first": [
+			[
+				"SAP_SHP_001",
+				"DAD_SHP_001"
+			]
+		],
+		"shop_in": [
+			[
+				"SAP_SHP_002",
+				"DAD_SHP_002"
+			],
+			[
+				"DAD_SHP_003"
+			],
+			[
+				"SAP_SHP_001",
+				"DAD_SHP_004"
+			]
+		],
+		"shop_chai": [
+			[
+				"SAP_SHP_010",
+				"DAD_SHP_010"
+			],
+			[
+				"SAP_SHP_011",
+				"DAD_SHP_011"
+			]
+		],
+		"shop_paan": [
+			[
+				"SAP_SHP_020",
+				"DAD_SHP_020"
+			],
+			[
+				"SAP_SHP_020",
+				"DAD_SHP_021"
+			]
+		],
+		"shop_matka": [
+			[
+				"SAP_SHP_030",
+				"DAD_SHP_030"
+			],
+			[
+				"SAP_SHP_030",
+				"DAD_SHP_031"
+			]
+		],
+		"shop_poor": [
+			[
+				"SAP_SHP_040",
+				"DAD_SHP_040"
+			],
+			[
+				"SAP_SHP_040",
+				"DAD_SHP_041"
+			]
+		],
+		"shop_out": [
+			[
+				"SAP_SHP_050",
+				"DAD_SHP_050"
+			]
+		],
+		"shop_bye": [
+			[
+				"DAD_SHP_060"
+			],
+			[
+				"DAD_SHP_061"
+			]
+		],
+		"dada_paheli": [
+			[
+				"DAD_PAH_001",
+				"?paheli_bholu"
+			],
+			[
+				"DAD_PAH_002",
+				"?paheli_tauliya"
+			],
+			[
+				"DAD_PAH_003",
+				"?paheli_kasam"
+			]
+		],
+		"paheli_sahi_bholu": [
+			[
+				"SAP_PAH_011",
+				"DAD_PAH_010"
+			]
+		],
+		"paheli_sahi_tauliya": [
+			[
+				"SAP_PAH_021",
+				"DAD_PAH_011"
+			]
+		],
+		"paheli_sahi_kasam": [
+			[
+				"SAP_PAH_031",
+				"DAD_PAH_010"
+			]
+		],
+		"paheli_sheru": [
+			[
+				"SAP_PAH_012",
+				"DAD_PAH_021"
+			]
+		],
+		"paheli_scooter": [
+			[
+				"SAP_PAH_013",
+				"DAD_PAH_020"
+			]
+		],
+		"paheli_baal": [
+			[
+				"SAP_PAH_022",
+				"DAD_PAH_021"
+			]
+		],
+		"paheli_kismat": [
+			[
+				"SAP_PAH_023",
+				"DAD_PAH_020"
+			]
+		],
+		"paheli_paan": [
+			[
+				"SAP_PAH_032",
+				"DAD_PAH_021"
+			]
+		],
+		"paheli_chai": [
+			[
+				"SAP_PAH_033",
+				"DAD_PAH_020"
+			]
+		]
+	},
+	"rules": {
+		"shop_call": {
+			"rank": "ambient",
+			"cooldown": 60
+		},
+		"shop_bye": {
+			"rank": "ambient"
+		}
+	},
+	"choices": {
+		"paheli_bholu": [
+			{
+				"label": "Sheru Bhai!",
+				"then": "paheli_sheru"
+			},
+			{
+				"label": "Bholu!",
+				"then": "paheli_sahi_bholu"
+			},
+			{
+				"label": "Aapka scooter!",
+				"then": "paheli_scooter"
+			}
+		],
+		"paheli_tauliya": [
+			{
+				"label": "Tauliya!",
+				"then": "paheli_sahi_tauliya"
+			},
+			{
+				"label": "Sheru ke baal!",
+				"then": "paheli_baal"
+			},
+			{
+				"label": "Meri kismat!",
+				"then": "paheli_kismat"
+			}
+		],
+		"paheli_kasam": [
+			{
+				"label": "Aapka paan!",
+				"then": "paheli_paan"
+			},
+			{
+				"label": "Chai!",
+				"then": "paheli_chai"
+			},
+			{
+				"label": "Kasam!",
+				"then": "paheli_sahi_kasam"
+			}
+		]
+	}
+}

@@ -1,0 +1,31 @@
+{
+ "materials": {
+  "Sheru_Head": {
+   "baseMap": "textures/Sheru_Head_Color.png",
+   "normalMap": "textures/Sheru_Head_Normal.png",
+   "ormMap": "textures/Sheru_Head_ORM.png",
+   "baseColor": [
+    0.694,
+    0.694,
+    0.694
+   ],
+   "surface": "opaque"
+  },
+  "Sheru_Body": {
+   "baseMap": "textures/Sheru_Body_Color.png",
+   "normalMap": "textures/Sheru_Body_Normal.png",
+   "ormMap": "textures/Sheru_Body_ORM.png",
+   "baseColor": [
+    0.694,
+    0.694,
+    0.694
+   ],
+   "surface": "opaque"
+  },
+  "Sheru_Eyes": {
+   "baseMap": "textures/Sheru_Eyes_Color.png",
+   "smoothness": 0.94,
+   "surface": "opaque"
+  }
+ }
+}

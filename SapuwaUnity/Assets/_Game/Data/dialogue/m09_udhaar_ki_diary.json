@@ -1,0 +1,410 @@
+{
+	"lines": {
+		"DAD_M09_001": {
+			"who": "Chunni Dada",
+			"text": "Beta, pakad! Meri udhaar ki diary hawa mein udd gayi!",
+			"say": "बेटा, पकड़! मेरी उधार की डायरी हवा में उड़ गई!",
+			"look": [
+				"scared@0"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M09_001": {
+			"who": "Sapuwa",
+			"text": "Udhaar band hai bolte ho, aur diary bhi rakhte ho?",
+			"say": "उधार बंद है बोलते हो, और डायरी भी रखते हो?",
+			"look": [
+				"neutral@0",
+				"smug@5"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M09_002": {
+			"who": "Chunni Dada",
+			"text": "Naya udhaar band hai. Purana toh khazaana hai!",
+			"say": "नया उधार बंद है। पुराना तो ख़ज़ाना है!",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M09_002": {
+			"who": "Sapuwa",
+			"text": "Khazaana pakadna mera shauk hai. Kitne panne?",
+			"say": "ख़ज़ाना पकड़ना मेरा शौक़ है। कितने पन्ने?",
+			"look": [
+				"grin@0",
+				"smug@5"
+			]
+		},
+		"DAD_M09_003": {
+			"who": "Chunni Dada",
+			"text": "Aath panne! Jiska panna gaya, uska udhaar maaf.",
+			"say": "आठ पन्ने! जिसका पन्ना गया, उसका उधार माफ़।",
+			"look": [
+				"scared@0",
+				"sad@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M09_010": {
+			"who": "Sapuwa",
+			"text": "Pakda! Likha hai: Masterji, do paan, teen saal.",
+			"say": "पकड़ा! लिखा है: मास्टरजी, दो पान, तीन साल।",
+			"look": [
+				"grin@0",
+				"shocked@6"
+			]
+		},
+		"SAP_M09_011": {
+			"who": "Sapuwa",
+			"text": "Bholu, chaar kilo bhindi. Khur ka nishaan bhi hai!",
+			"say": "भोलू, चार किलो भिंडी। खुर का निशान भी है!",
+			"look": [
+				"neutral@0",
+				"laugh@4"
+			]
+		},
+		"SAP_M09_012": {
+			"who": "Sapuwa",
+			"text": "Sarpanch Amma, ek loudspeaker. Wajah: pehla wala phat gaya.",
+			"say": "सरपंच अम्मा, एक लाउडस्पीकर। वजह: पहला वाला फट गया।",
+			"look": [
+				"neutral@0",
+				"grin@5"
+			]
+		},
+		"SAP_M09_013": {
+			"who": "Sapuwa",
+			"text": "Yeh mera naam hai! Yeh panna hawa mein hi theek tha.",
+			"say": "ये मेरा नाम है! ये पन्ना हवा में ही ठीक था।",
+			"look": [
+				"shocked@0",
+				"sad@4"
+			]
+		},
+		"SAP_M09_014": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai, teen sau barah chai. Teen sau barah!",
+			"say": "शेरू भाई, तीन सौ बारह चाय। तीन सौ बारह!",
+			"look": [
+				"neutral@0",
+				"shocked@6"
+			]
+		},
+		"SAP_M09_015": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai, ek kanghi. Phir ek aur kanghi.",
+			"say": "शेरू भाई, एक कंघी। फिर एक और कंघी।",
+			"look": [
+				"neutral@0",
+				"smug@4"
+			]
+		},
+		"SAP_M09_016": {
+			"who": "Sapuwa",
+			"text": "Phir se Sheru Bhai? Yeh diary hai ya uski kahani?",
+			"say": "फिर से शेरू भाई? ये डायरी है या उसकी कहानी?",
+			"look": [
+				"shocked@0",
+				"laugh@4"
+			]
+		},
+		"SAP_M09_017": {
+			"who": "Sapuwa",
+			"text": "Aakhri panna! Hisaab poora, saans adhoori.",
+			"say": "आख़िरी पन्ना! हिसाब पूरा, साँस अधूरी।",
+			"look": [
+				"grin@0",
+				"sad@4"
+			]
+		},
+		"SAP_M09_020": {
+			"who": "Sapuwa",
+			"text": "Arre! Kaagaz ke bhi pair lag gaye?",
+			"say": "अरे! काग़ज़ के भी पैर लग गए?",
+			"look": [
+				"shocked@0"
+			]
+		},
+		"SAP_M09_021": {
+			"who": "Sapuwa",
+			"text": "Ruk ja, kaagaz! Main shareef aadmi hoon.",
+			"say": "रुक जा, काग़ज़! मैं शरीफ़ आदमी हूँ।",
+			"look": [
+				"angry@0",
+				"smug@3"
+			]
+		},
+		"SHR_M09_001": {
+			"who": "Sheru",
+			"text": "Beta! Suna hai mera naam kuch pannon mein hai?",
+			"say": "बेटा! सुना है मेरा नाम कुछ पन्नों में है?",
+			"look": [
+				"grin@0",
+				"peer@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M09_030": {
+			"who": "Sapuwa",
+			"text": "Kuch? Teen sau barah chai, Sheru Bhai!",
+			"say": "कुछ? तीन सौ बारह चाय, शेरू भाई!",
+			"look": [
+				"smug@0",
+				"laugh@1"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M09_002": {
+			"who": "Sheru",
+			"text": "Dheere bol! Yeh le pachaas. Panne mujhe de de.",
+			"say": "धीरे बोल! ये ले पचास। पन्ने मुझे दे दे।",
+			"look": [
+				"scared@0",
+				"smug@2"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M09_031": {
+			"who": "Sapuwa",
+			"text": "Pachaas? Lao! Kitni tez hawa hai na aaj.",
+			"say": "पचास? लाओ! कितनी तेज़ हवा है ना आज।",
+			"look": [
+				"grin@0",
+				"smug@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M09_003": {
+			"who": "Sheru",
+			"text": "Samajhdaar ladka! Saari galti hawa ki hai.",
+			"say": "समझदार लड़का! सारी ग़लती हवा की है।",
+			"look": [
+				"grin@0",
+				"smug@2"
+			],
+			"gesture": "yes"
+		},
+		"SAP_M09_032": {
+			"who": "Sapuwa",
+			"text": "Nahi! Dada ki chai imaandaari se banti hai.",
+			"say": "नहीं! दादा की चाय ईमानदारी से बनती है।",
+			"look": [
+				"angry@0",
+				"smug@4"
+			],
+			"gesture": "no"
+		},
+		"SHR_M09_004": {
+			"who": "Sheru",
+			"text": "Aur meri izzat? Woh kis se banti hai?",
+			"say": "और मेरी इज़्ज़त? वो किस से बनती है?",
+			"look": [
+				"sad@0"
+			],
+			"gesture": "no"
+		},
+		"SAP_M09_033": {
+			"who": "Sapuwa",
+			"text": "Sau do, tab sochta hoon.",
+			"say": "सौ दो, तब सोचता हूँ।",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M09_005": {
+			"who": "Sheru",
+			"text": "Sau? Itne mein toh naye baal aa jaate hain!",
+			"say": "सौ? इतने में तो नए बाल आ जाते हैं!",
+			"look": [
+				"shocked@0",
+				"sad@3"
+			],
+			"gesture": "no"
+		},
+		"SAP_M09_040": {
+			"who": "Sapuwa",
+			"text": "Dada, poore aath panne. Ek bhi kam nahi.",
+			"say": "दादा, पूरे आठ पन्ने। एक भी कम नहीं।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M09_010": {
+			"who": "Chunni Dada",
+			"text": "Waah beta! Imaandaar aadmi, aur mere gaon mein?",
+			"say": "वाह बेटा! ईमानदार आदमी, और मेरे गाँव में?",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "laugh"
+		},
+		"DAD_M09_011": {
+			"who": "Chunni Dada",
+			"text": "Yeh le, mera purana gamchha. Shaan se pehenna.",
+			"say": "ये ले, मेरा पुराना गमछा। शान से पहनना।",
+			"look": [
+				"smug@0",
+				"grin@5"
+			],
+			"gesture": "give"
+		},
+		"SAP_M09_041": {
+			"who": "Sapuwa",
+			"text": "Dada, paanch panne mile. Baaki hawa kha gayi.",
+			"say": "दादा, पाँच पन्ने मिले। बाक़ी हवा खा गई।",
+			"look": [
+				"neutral@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M09_012": {
+			"who": "Chunni Dada",
+			"text": "Hawa ke baal safed the kya? Suit bhi pehna tha?",
+			"say": "हवा के बाल सफ़ेद थे क्या? सूट भी पहना था?",
+			"look": [
+				"smug@0",
+				"laugh@6"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M09_042": {
+			"who": "Sapuwa",
+			"text": "Dada, aap sab jaante ho na?",
+			"say": "दादा, आप सब जानते हो ना?",
+			"look": [
+				"scared@0"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M09_013": {
+			"who": "Chunni Dada",
+			"text": "Sattar saal ka hoon, beta. Chuna lagana mera kaam hai!",
+			"say": "सत्तर साल का हूँ, बेटा। चूना लगाना मेरा काम है!",
+			"look": [
+				"smug@0",
+				"grin@5"
+			],
+			"gesture": "laugh"
+		}
+	},
+	"talks": {
+		"m09_page1": [
+			[
+				"SAP_M09_010"
+			]
+		],
+		"m09_page2": [
+			[
+				"SAP_M09_011"
+			]
+		],
+		"m09_page3": [
+			[
+				"SAP_M09_012"
+			]
+		],
+		"m09_page4": [
+			[
+				"SAP_M09_013"
+			]
+		],
+		"m09_page5": [
+			[
+				"SAP_M09_014"
+			]
+		],
+		"m09_page6": [
+			[
+				"SAP_M09_015"
+			]
+		],
+		"m09_page7": [
+			[
+				"SAP_M09_016"
+			]
+		],
+		"m09_page8": [
+			[
+				"SAP_M09_017"
+			]
+		],
+		"m09_flee": [
+			[
+				"SAP_M09_020"
+			],
+			[
+				"SAP_M09_021"
+			]
+		],
+		"m09_sheru": [
+			[
+				"SHR_M09_001",
+				"SAP_M09_030",
+				"SHR_M09_002",
+				"?m09_panne"
+			]
+		],
+		"m09_sauda": [
+			[
+				"SAP_M09_031",
+				"SHR_M09_003"
+			]
+		],
+		"m09_sach": [
+			[
+				"SAP_M09_032",
+				"SHR_M09_004"
+			]
+		],
+		"m09_sau": [
+			[
+				"SAP_M09_033",
+				"SHR_M09_005"
+			]
+		],
+		"m09_end_sach": [
+			[
+				"SAP_M09_040",
+				"DAD_M09_010",
+				"DAD_M09_011"
+			]
+		],
+		"m09_end_sauda": [
+			[
+				"SAP_M09_041",
+				"DAD_M09_012",
+				"SAP_M09_042",
+				"DAD_M09_013"
+			]
+		]
+	},
+	"rank": "mission",
+	"rules": {
+		"m09_flee": {
+			"rank": "ambient",
+			"cooldown": 12
+		}
+	},
+	"choices": {
+		"m09_panne": [
+			{
+				"label": "Pachaas mein sauda!",
+				"then": "m09_sauda"
+			},
+			{
+				"label": "Dada ko sach bolunga",
+				"then": "m09_sach"
+			},
+			{
+				"label": "Sau do!",
+				"then": "m09_sau"
+			}
+		]
+	}
+}

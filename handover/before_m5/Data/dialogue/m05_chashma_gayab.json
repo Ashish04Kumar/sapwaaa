@@ -1,0 +1,335 @@
+{
+	"lines": {
+		"SHR_M05_001": {
+			"who": "Sheru",
+			"text": "Beta! Anarth ho gaya! Mera chashma gayab hai!",
+			"say": "बेटा! अनर्थ हो गया! मेरा चश्मा ग़ायब है!",
+			"look": [
+				"shocked@0",
+				"sad@4"
+			],
+			"gesture": "no"
+		},
+		"SAP_M05_001": {
+			"who": "Sapuwa",
+			"text": "Arre waah! Sheru Bhai ki aankhein bhi hain!",
+			"say": "अरे वाह! शेरू भाई की आँखें भी हैं!",
+			"look": [
+				"shocked@0",
+				"laugh@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M05_002": {
+			"who": "Sheru",
+			"text": "Hanso mat! Bina chashme ke main sher nahi, billi lagta hoon.",
+			"say": "हँसो मत! बिना चश्मे के मैं शेर नहीं, बिल्ली लगता हूँ।",
+			"look": [
+				"angry@0",
+				"sad@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M05_002": {
+			"who": "Sapuwa",
+			"text": "Subah se kahan kahan gaye the?",
+			"say": "सुबह से कहाँ कहाँ गए थे?",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M05_003": {
+			"who": "Sheru",
+			"text": "Khaat pe leta, pump pe baal dhoye, phir Dada ki chai.",
+			"say": "खाट पे लेटा, पंप पे बाल धोए, फिर दादा की चाय।",
+			"look": [
+				"sad@0",
+				"grin@8"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M05_003": {
+			"who": "Sapuwa",
+			"text": "Fikar mat karo. Jasoos Sapuwa case pe hai!",
+			"say": "फ़िकर मत करो। जासूस सपुवा केस पे है!",
+			"look": [
+				"smug@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M05_004": {
+			"who": "Sheru",
+			"text": "Mila kya? Jaldi karo, log mujhe pehchaan nahi rahe!",
+			"say": "मिला क्या? जल्दी करो, लोग मुझे पहचान नहीं रहे!",
+			"look": [
+				"sad@0",
+				"scared@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M05_010": {
+			"who": "Sapuwa",
+			"text": "Khaat ke neeche ek chappal, do makkhi. Chashma nahi!",
+			"say": "खाट के नीचे एक चप्पल, दो मक्खी। चश्मा नहीं!",
+			"look": [
+				"smug@0",
+				"sad@7"
+			]
+		},
+		"SAP_M05_011": {
+			"who": "Sapuwa",
+			"text": "Itne saare baal? Sher hai, ya purani rajai?",
+			"say": "इतने सारे बाल? शेर है, या पुरानी रजाई?",
+			"look": [
+				"shocked@0",
+				"laugh@5"
+			]
+		},
+		"SAP_M05_012": {
+			"who": "Sapuwa",
+			"text": "Dada! Sheru ka chashma dekha kya?",
+			"say": "दादा! शेरू का चश्मा देखा क्या?",
+			"look": [
+				"neutral@0"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M05_001": {
+			"who": "Chunni Dada",
+			"text": "Chashma? Subah ek hero chai peene aaya tha. Chaar pair, do seeng!",
+			"say": "चश्मा? सुबह एक हीरो चाय पीने आया था। चार पैर, दो सींग!",
+			"look": [
+				"grin@0",
+				"laugh@8"
+			],
+			"gesture": "laugh"
+		},
+		"SAP_M05_013": {
+			"who": "Sapuwa",
+			"text": "Do seeng? Bholu!",
+			"say": "दो सींग? भोलू!",
+			"look": [
+				"shocked@0",
+				"grin@2"
+			]
+		},
+		"SAP_M05_014": {
+			"who": "Sapuwa",
+			"text": "Ek minute... Bholu! Yeh chashma kahan se aaya?",
+			"say": "एक मिनट... भोलू! ये चश्मा कहाँ से आया?",
+			"look": [
+				"neutral@0",
+				"shocked@2"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M05_020": {
+			"who": "Sapuwa",
+			"text": "Bholu! Tu toh bilkul film ka villain lag raha hai.",
+			"say": "भोलू! तू तो बिल्कुल फ़िल्म का विलेन लग रहा है।",
+			"look": [
+				"shocked@0",
+				"laugh@3"
+			],
+			"gesture": "talk"
+		},
+		"BHO_M05_001": {
+			"who": "Bholu",
+			"text": "HMMPH!",
+			"sound": "bull_short"
+		},
+		"SAP_M05_021": {
+			"who": "Sapuwa",
+			"text": "Chalo, chashma wapas do. Sheru ro raha hai.",
+			"say": "चलो, चश्मा वापस दो। शेरू रो रहा है।",
+			"look": [
+				"smug@0",
+				"sad@4"
+			],
+			"gesture": "talk"
+		},
+		"BHO_M05_002": {
+			"who": "Bholu",
+			"text": "HMMMMMPHHH!",
+			"sound": "bull_long"
+		},
+		"SAP_M05_022": {
+			"who": "Sapuwa",
+			"text": "Achha! Pehle ghaas, phir chashma? Pakka business hai tera.",
+			"say": "अच्छा! पहले घास, फिर चश्मा? पक्का बिज़नेस है तेरा।",
+			"look": [
+				"shocked@0",
+				"smug@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M05_030": {
+			"who": "Sapuwa",
+			"text": "Bail ke liye waiter ban gaya main!",
+			"say": "बैल के लिए वेटर बन गया मैं!",
+			"look": [
+				"sad@0",
+				"smug@3"
+			]
+		},
+		"SAP_M05_040": {
+			"who": "Sapuwa",
+			"text": "Yeh lo hero, special thali! Ab chashma utaaro.",
+			"say": "ये लो हीरो, स्पेशल थाली! अब चश्मा उतारो।",
+			"look": [
+				"grin@0",
+				"smug@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M05_041": {
+			"who": "Sapuwa",
+			"text": "Waah! Yeh toh mujhpe zyada jach raha hai.",
+			"say": "वाह! ये तो मुझपे ज़्यादा जच रहा है।",
+			"look": [
+				"grin@0",
+				"smug@3"
+			],
+			"gesture": "talk"
+		},
+		"BHO_M05_003": {
+			"who": "Bholu",
+			"text": "HMMPH!",
+			"sound": "bull_short"
+		},
+		"SHR_M05_040": {
+			"who": "Sheru",
+			"text": "Mera chashma! Par yeh teri naak pe kyun hai?",
+			"say": "मेरा चश्मा! पर ये तेरी नाक पे क्यों है?",
+			"look": [
+				"grin@0",
+				"angry@2"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M05_050": {
+			"who": "Sapuwa",
+			"text": "Check kar raha tha. Isme sab kuch kaala dikhta hai!",
+			"say": "चेक कर रहा था। इसमें सब कुछ काला दिखता है!",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M05_041": {
+			"who": "Sheru",
+			"text": "Ab duniya phir se mujhe dekh sakti hai. Kiske paas tha?",
+			"say": "अब दुनिया फिर से मुझे देख सकती है। किसके पास था?",
+			"look": [
+				"smug@0",
+				"peer@8"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M05_051": {
+			"who": "Sapuwa",
+			"text": "Bholu ke paas. Uspe tumse zyada jach raha tha.",
+			"say": "भोलू के पास। उसपे तुमसे ज़्यादा जच रहा था।",
+			"look": [
+				"smug@0",
+				"laugh@5"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M05_042": {
+			"who": "Sheru",
+			"text": "Bail ne pehna? Ab isko teen baar dhona padega!",
+			"say": "बैल ने पहना? अब इसको तीन बार धोना पड़ेगा!",
+			"look": [
+				"shocked@0",
+				"sad@3"
+			],
+			"gesture": "no"
+		}
+	},
+	"talks": {
+		"m05_start": [
+			[
+				"SHR_M05_001",
+				"SAP_M05_001",
+				"SHR_M05_002",
+				"SAP_M05_002",
+				"SHR_M05_003",
+				"SAP_M05_003"
+			]
+		],
+		"m05_wait": [
+			[
+				"SHR_M05_004"
+			]
+		],
+		"m05_cot": [
+			[
+				"SAP_M05_010"
+			]
+		],
+		"m05_pump": [
+			[
+				"SAP_M05_011"
+			]
+		],
+		"m05_dada": [
+			[
+				"SAP_M05_012",
+				"DAD_M05_001",
+				"SAP_M05_013"
+			]
+		],
+		"m05_early": [
+			[
+				"SAP_M05_014",
+				"BHO_M05_001",
+				"SAP_M05_021",
+				"BHO_M05_002",
+				"SAP_M05_022"
+			]
+		],
+		"m05_bholu": [
+			[
+				"SAP_M05_020",
+				"BHO_M05_001",
+				"SAP_M05_021",
+				"BHO_M05_002",
+				"SAP_M05_022"
+			]
+		],
+		"m05_hay": [
+			[
+				"SAP_M05_030"
+			]
+		],
+		"m05_give": [
+			[
+				"SAP_M05_040"
+			]
+		],
+		"m05_wear": [
+			[
+				"SAP_M05_041",
+				"BHO_M05_003"
+			]
+		],
+		"m05_back": [
+			[
+				"SHR_M05_040",
+				"SAP_M05_050"
+			]
+		],
+		"m05_end": [
+			[
+				"SHR_M05_041",
+				"SAP_M05_051",
+				"SHR_M05_042"
+			]
+		]
+	},
+	"rank": "mission"
+}

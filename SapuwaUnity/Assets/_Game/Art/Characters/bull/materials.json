@@ -1,0 +1,9 @@
+{
+ "materials": {
+  "Bull": {
+   "baseMap": "textures/Bull_Color.png",
+   "smoothness": 0.15,
+   "surface": "opaque"
+  }
+ }
+}

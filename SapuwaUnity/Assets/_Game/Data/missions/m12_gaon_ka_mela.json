@@ -1,0 +1,31 @@
+{
+	"id": "M12",
+	"title": "Gaon Ka Mela",
+	"after": "M11",
+	"from": "bhompu",
+	"money": 200,
+	"bonus": 50,
+	"tale": "Poora gaon ek saath. Bholu bana Hero, aur Sapuwa ko mili maala. Kahani abhi baaki hai!",
+	"steps": [
+		{
+			"id": "auto",
+			"text": "Get in the auto",
+			"target": "auto"
+		},
+		{
+			"id": "find",
+			"text": "Find Sheru at the water tank",
+			"target": "m12_sheru"
+		},
+		{
+			"id": "bring",
+			"text": "Bring Sheru to the bazaar before it starts!",
+			"target": "laddoo_end"
+		},
+		{
+			"id": "stage",
+			"text": "The fair begins!",
+			"target": "bhompu"
+		}
+	]
+}

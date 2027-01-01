@@ -1,0 +1,6 @@
+{
+ "materials": {
+  "bazaar": { "baseMap": "textures/bazaar_BaseColor.jpg", "normalMap": "textures/bazaar_Normal.png", "smoothness": 0.1, "surface": "opaque", "twoSided": true },
+  "bazaar_fresh": { "baseMap": "textures/bazaar_BaseColor.jpg", "normalMap": "textures/bazaar_Normal.png", "smoothness": 0.45, "surface": "opaque", "twoSided": false }
+ }
+}

@@ -1,0 +1,362 @@
+{
+	"lines": {
+		"SHR_M07_001": {
+			"who": "Sheru",
+			"text": "Beta, sher ka nishaana kabhi chookta nahi.",
+			"say": "बेटा, शेर का निशाना कभी चूकता नहीं।",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M07_001": {
+			"who": "Sapuwa",
+			"text": "Achha? Kal toh chai bhi munh ke bahar gayi thi.",
+			"say": "अच्छा? कल तो चाय भी मुँह के बाहर गई थी।",
+			"look": [
+				"shocked@0",
+				"laugh@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M07_002": {
+			"who": "Sheru",
+			"text": "Deewar pe matke hain. Paanch patthar tere, paanch mere!",
+			"say": "दीवार पे मटके हैं। पाँच पत्थर तेरे, पाँच मेरे!",
+			"look": [
+				"grin@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M07_002": {
+			"who": "Sapuwa",
+			"text": "Matke kiske hain?",
+			"say": "मटके किसके हैं?",
+			"look": [
+				"neutral@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M07_003": {
+			"who": "Sheru",
+			"text": "Toot jaayenge, toh kisi ke nahi.",
+			"say": "टूट जाएँगे, तो किसी के नहीं।",
+			"look": [
+				"peer@0",
+				"grin@3"
+			],
+			"gesture": "yes"
+		},
+		"SHR_M07_010": {
+			"who": "Sheru",
+			"text": "Naye matke, purana haarne wala. Aa jaa!",
+			"say": "नए मटके, पुराना हारने वाला। आ जा!",
+			"look": [
+				"smug@0",
+				"laugh@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M07_010": {
+			"who": "Sapuwa",
+			"text": "Kal raat sapne mein practice ki hai!",
+			"say": "कल रात सपने में प्रैक्टिस की है!",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M07_020": {
+			"who": "Sheru",
+			"text": "Pehle tu. Mehmaan pehle, champion baad mein.",
+			"say": "पहले तू। मेहमान पहले, चैंपियन बाद में।",
+			"look": [
+				"grin@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M07_030": {
+			"who": "Sapuwa",
+			"text": "Phoota! Ek dum beech mein.",
+			"say": "फूटा! एक दम बीच में।",
+			"look": [
+				"laugh@0"
+			]
+		},
+		"SAP_M07_031": {
+			"who": "Sapuwa",
+			"text": "Dhadaam! Matka gaya, izzat bachi.",
+			"say": "धड़ाम! मटका गया, इज़्ज़त बची।",
+			"look": [
+				"grin@0"
+			]
+		},
+		"SAP_M07_032": {
+			"who": "Sapuwa",
+			"text": "Isko kehte hain nishaana!",
+			"say": "इसको कहते हैं निशाना!",
+			"look": [
+				"smug@0",
+				"grin@3"
+			]
+		},
+		"SAP_M07_040": {
+			"who": "Sapuwa",
+			"text": "Arre! Patthar hi tedha tha.",
+			"say": "अरे! पत्थर ही टेढ़ा था।",
+			"look": [
+				"shocked@0",
+				"sad@2"
+			]
+		},
+		"SAP_M07_041": {
+			"who": "Sapuwa",
+			"text": "Yeh toh warning thi. Agla pakka!",
+			"say": "ये तो वॉर्निंग थी। अगला पक्का!",
+			"look": [
+				"smug@0",
+				"angry@4"
+			]
+		},
+		"SHR_M07_030": {
+			"who": "Sheru",
+			"text": "Dekha? Aankh band karke!",
+			"say": "देखा? आँख बंद करके!",
+			"look": [
+				"grin@0",
+				"smug@1"
+			]
+		},
+		"SHR_M07_031": {
+			"who": "Sheru",
+			"text": "Matka sher se darr gaya.",
+			"say": "मटका शेर से डर गया।",
+			"look": [
+				"laugh@0"
+			]
+		},
+		"SHR_M07_032": {
+			"who": "Sheru",
+			"text": "Style dekha? Style!",
+			"say": "स्टाइल देखा? स्टाइल!",
+			"look": [
+				"smug@0",
+				"grin@2"
+			],
+			"gesture": "hair"
+		},
+		"SHR_M07_040": {
+			"who": "Sheru",
+			"text": "Hawa! Hawa ne dhakka diya.",
+			"say": "हवा! हवा ने धक्का दिया।",
+			"look": [
+				"shocked@0",
+				"sad@1"
+			],
+			"gesture": "no"
+		},
+		"SHR_M07_041": {
+			"who": "Sheru",
+			"text": "Sooraj aankh mein tha.",
+			"say": "सूरज आँख में था।",
+			"look": [
+				"sad@0"
+			],
+			"gesture": "no"
+		},
+		"SAP_M07_045": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai, chashma pehen ke bhi?",
+			"say": "शेरू भाई, चश्मा पहन के भी?",
+			"look": [
+				"smug@0",
+				"laugh@4"
+			]
+		},
+		"SHR_M07_042": {
+			"who": "Sheru",
+			"text": "Baal aankh mein aa gaye!",
+			"say": "बाल आँख में आ गए!",
+			"look": [
+				"shocked@0",
+				"sad@2"
+			],
+			"gesture": "hair"
+		},
+		"DAD_M07_001": {
+			"who": "Chunni Dada",
+			"text": "Kaun phod raha hai mere matke? Ginn raha hoon main!",
+			"say": "कौन फोड़ रहा है मेरे मटके? गिन रहा हूँ मैं!",
+			"look": [
+				"angry@0"
+			]
+		},
+		"SHR_M07_050": {
+			"who": "Sheru",
+			"text": "Barabar? Sher barabar nahi khelta. Ek aur!",
+			"say": "बराबर? शेर बराबर नहीं खेलता। एक और!",
+			"look": [
+				"shocked@0",
+				"angry@1"
+			],
+			"gesture": "no"
+		},
+		"SHR_M07_060": {
+			"who": "Sheru",
+			"text": "Theek hai, tu jeeta. Par mera wala style mein phoota!",
+			"say": "ठीक है, तू जीता। पर मेरा वाला स्टाइल में फूटा!",
+			"look": [
+				"sad@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M07_060": {
+			"who": "Sapuwa",
+			"text": "Matka style se nahi, patthar se phoota hai.",
+			"say": "मटका स्टाइल से नहीं, पत्थर से फूटा है।",
+			"look": [
+				"laugh@0"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M07_060": {
+			"who": "Chunni Dada",
+			"text": "Aur paise kaun dega? Dono idhar aao!",
+			"say": "और पैसे कौन देगा? दोनों इधर आओ!",
+			"look": [
+				"angry@0"
+			]
+		},
+		"SHR_M07_061": {
+			"who": "Sheru",
+			"text": "Beta... bhaag!",
+			"say": "बेटा... भाग!",
+			"look": [
+				"scared@0"
+			]
+		},
+		"SHR_M07_070": {
+			"who": "Sheru",
+			"text": "Sher ka nishaana, sher ka mukut!",
+			"say": "शेर का निशाना, शेर का मुकुट!",
+			"look": [
+				"laugh@0"
+			],
+			"gesture": "dance"
+		},
+		"SAP_M07_070": {
+			"who": "Sapuwa",
+			"text": "Mukut nahi, matka pehen lo.",
+			"say": "मुकुट नहीं, मटका पहन लो।",
+			"look": [
+				"smug@0",
+				"laugh@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M07_071": {
+			"who": "Sheru",
+			"text": "Jal mat, beta. Practice kar ke aana.",
+			"say": "जल मत, बेटा। प्रैक्टिस कर के आना।",
+			"look": [
+				"peer@0",
+				"smug@3"
+			],
+			"gesture": "talk"
+		}
+	},
+	"talks": {
+		"m07_start": [
+			[
+				"SHR_M07_001",
+				"SAP_M07_001",
+				"SHR_M07_002",
+				"SAP_M07_002",
+				"SHR_M07_003"
+			]
+		],
+		"m07_again": [
+			[
+				"SHR_M07_010",
+				"SAP_M07_010"
+			]
+		],
+		"m07_ready": [
+			[
+				"SHR_M07_020"
+			]
+		],
+		"m07_hit": [
+			[
+				"SAP_M07_030"
+			],
+			[
+				"SAP_M07_031"
+			],
+			[
+				"SAP_M07_032"
+			]
+		],
+		"m07_miss": [
+			[
+				"SAP_M07_040"
+			],
+			[
+				"SAP_M07_041"
+			]
+		],
+		"m07_his_hit": [
+			[
+				"SHR_M07_030"
+			],
+			[
+				"SHR_M07_031"
+			],
+			[
+				"SHR_M07_032"
+			]
+		],
+		"m07_his_miss": [
+			[
+				"SHR_M07_040"
+			],
+			[
+				"SHR_M07_041",
+				"SAP_M07_045"
+			],
+			[
+				"SHR_M07_042"
+			]
+		],
+		"m07_dada": [
+			[
+				"DAD_M07_001"
+			]
+		],
+		"m07_tie": [
+			[
+				"SHR_M07_050"
+			]
+		],
+		"m07_won": [
+			[
+				"SHR_M07_060",
+				"SAP_M07_060",
+				"DAD_M07_060",
+				"SHR_M07_061"
+			]
+		],
+		"m07_lost": [
+			[
+				"SHR_M07_070",
+				"SAP_M07_070",
+				"SHR_M07_071"
+			]
+		]
+	},
+	"rank": "mission"
+}

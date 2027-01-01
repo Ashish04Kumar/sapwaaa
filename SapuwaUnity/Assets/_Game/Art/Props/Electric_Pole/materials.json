@@ -1,0 +1,31 @@
+{
+ "materials": {
+  "electric_pole": {
+   "baseMap": "textures/electric_pole_BaseColor.jpg",
+   "normalMap": "textures/electric_pole_Normal.png",
+   "ormMap": "textures/electric_pole_ORM.png",
+   "metallicMean": 0.07,
+   "smoothnessMean": 0.47,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Electric_Pole.fbx": {
+   "source": "p13",
+   "parts": [
+    "Electric_Pole"
+   ],
+   "tris": 1718,
+   "materials": [
+    "electric_pole"
+   ],
+   "size_m": [
+    2.41,
+    1.05,
+    8.0
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

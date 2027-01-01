@@ -1,0 +1,224 @@
+{
+	"chapters": [
+		{
+			"id": "C1",
+			"title": "Gaon Ka Hero",
+			"text": "Sapuwa ko hero banna hai. Shuruaat: ek balti paani.",
+			"missions": [
+				"M01",
+				"M02",
+				"M03"
+			]
+		},
+		{
+			"id": "C2",
+			"title": "Sheru Bhai Aaye",
+			"text": "Safed suit, kaala chashma, aur bahut saare baal.",
+			"missions": [
+				"M04",
+				"M05",
+				"M06",
+				"M07"
+			]
+		},
+		{
+			"id": "C3",
+			"title": "Bazaar Mein Bawaal",
+			"text": "Jahan bazaar, wahan bawaal. Aur wahan Bholu.",
+			"missions": [
+				"M08",
+				"M09",
+				"M10",
+				"M11"
+			]
+		},
+		{
+			"id": "C4",
+			"title": "Gaon Ka Mela",
+			"text": "Saal ka sabse bada din. Sab aayenge, Bholu bhi.",
+			"missions": [
+				"M12"
+			]
+		}
+	],
+	"feats": [
+		{
+			"id": "chai10",
+			"title": "Chai Premi",
+			"text": "Drink 10 chai",
+			"count": "chai",
+			"need": 10,
+			"money": 50
+		},
+		{
+			"id": "paan5",
+			"title": "Paan Shaukeen",
+			"text": "Eat 5 sweet paan",
+			"count": "paan",
+			"need": 5,
+			"money": 40
+		},
+		{
+			"id": "poor",
+			"title": "Khaali Jeb",
+			"text": "Try to buy something without money",
+			"count": "poor",
+			"need": 1,
+			"money": 5
+		},
+		{
+			"id": "paheli3",
+			"title": "Paheli Pandit",
+			"text": "Solve 3 of Dada's riddles",
+			"count": "paheli",
+			"need": 3,
+			"money": 40
+		},
+		{
+			"id": "ludo3",
+			"title": "Ludo Ustaad",
+			"text": "Beat Bholu at Ludo 3 times",
+			"count": "ludo_won",
+			"need": 3,
+			"money": 60
+		},
+		{
+			"id": "horn50",
+			"title": "Horn OK Please",
+			"text": "Press the horn 50 times",
+			"count": "horn",
+			"need": 50,
+			"money": 30
+		},
+		{
+			"id": "crash25",
+			"title": "Crash Test",
+			"text": "Bump into things 25 times",
+			"count": "crash",
+			"need": 25,
+			"money": 30
+		},
+		{
+			"id": "sprint",
+			"title": "Naagin Express",
+			"text": "Sprint 3000 metres",
+			"count": "sprint",
+			"need": 3000,
+			"money": 50
+		},
+		{
+			"id": "drive",
+			"title": "Auto Raja",
+			"text": "Drive 5000 metres",
+			"count": "drive",
+			"need": 5000,
+			"money": 60
+		},
+		{
+			"id": "kancha10",
+			"title": "Kancha Khiladi",
+			"text": "Find 10 kanche",
+			"count": "kancha",
+			"need": 10,
+			"money": 50
+		},
+		{
+			"id": "kancha30",
+			"title": "Kancha King",
+			"text": "Find all 30 kanche",
+			"count": "kancha",
+			"need": 30,
+			"money": 150
+		},
+		{
+			"id": "bonus3",
+			"title": "Ekdum Perfect",
+			"text": "Finish 3 missions with the bonus",
+			"count": "bonus",
+			"need": 3,
+			"money": 80
+		},
+		{
+			"id": "sheru10",
+			"title": "Sheru Ka Yaar",
+			"text": "Talk to Sheru 10 times",
+			"count": "talk_sheru",
+			"need": 10,
+			"money": 30
+		},
+		{
+			"id": "wear3",
+			"title": "Fashion Show",
+			"text": "Own 3 things to wear",
+			"count": "wear",
+			"need": 3,
+			"money": 50
+		},
+		{
+			"id": "replay5",
+			"title": "Phir Se!",
+			"text": "Play 5 missions again",
+			"count": "again",
+			"need": 5,
+			"money": 60
+		},
+		{
+			"id": "hero",
+			"title": "Gaon Ka Hero",
+			"text": "Finish the story of the village",
+			"count": "M12",
+			"need": 1,
+			"money": 100
+		}
+	],
+	"wear": [
+		{
+			"id": "topi",
+			"name": "Laal Topi",
+			"hint": "For the sun and for style",
+			"price": 60,
+			"slot": "head",
+			"need": ""
+		},
+		{
+			"id": "pagdi",
+			"name": "Kesariya Pagdi",
+			"hint": "Half the village will salute",
+			"price": 150,
+			"slot": "head",
+			"need": ""
+		},
+		{
+			"id": "chashma",
+			"name": "Kaala Chashma",
+			"hint": "Just like Sheru, only better",
+			"price": 120,
+			"slot": "eyes",
+			"need": ""
+		},
+		{
+			"id": "gamchha",
+			"name": "Dada Ka Gamchha",
+			"hint": "For the honest one in Udhaar Ki Diary",
+			"price": 0,
+			"slot": "neck",
+			"need": "gamchha"
+		},
+		{
+			"id": "maala",
+			"name": "Gende Ki Maala",
+			"hint": "For the one who brought all together",
+			"price": 0,
+			"slot": "neck",
+			"need": "M12"
+		},
+		{
+			"id": "sona",
+			"name": "Kancha Haar",
+			"hint": "For the Kancha King",
+			"price": 0,
+			"slot": "neck",
+			"need": "kancha30"
+		}
+	]
+}

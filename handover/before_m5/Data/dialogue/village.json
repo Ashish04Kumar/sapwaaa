@@ -1,0 +1,24 @@
+{
+	"_note": "say = what the voice speaks (Hindi). text = the subtitle (Hinglish in English letters). look / gesture change at the word given after the @.",
+	"lines": {
+		"SAP_BULL_001": {"who": "Sapuwa", "text": "Kya re Bholu, aise kya ghoor raha hai?", "say": "क्या रे भोलू, ऐसे क्या घूर रहा है?", "look": ["smug@0"], "gesture": "talk"},
+		"BUL_REPLY_001": {"who": "Bholu", "text": "Hmmmphh!", "sound": "bull_short"},
+		"SAP_BULL_002": {"who": "Sapuwa", "text": "Shirt safed hai, laal nahi. Dimaag mat chala!", "say": "शर्ट सफ़ेद है, लाल नहीं। दिमाग मत चला!", "look": ["angry@0", "smug@5"], "gesture": "talk"},
+		"BUL_REPLY_002": {"who": "Bholu", "text": "HMMMMMPHHH!", "sound": "bull_long"},
+		"SAP_BULL_003": {"who": "Sapuwa", "text": "Achha achha, naaraz mat ho. Main toh bas haal poochhne aaya tha.", "say": "अच्छा अच्छा, नाराज़ मत हो। मैं तो बस हाल पूछने आया था।", "look": ["scared@0", "grin@6"], "gesture": "no"},
+		"SAP_BULL_011": {"who": "Sapuwa", "text": "Bholu, tu din bhar yahin khada rehta hai. Kiraya deta hai kya?", "say": "भोलू, तू दिन भर यहीं खड़ा रहता है। किराया देता है क्या?", "look": ["smug@0", "grin@8"], "gesture": "talk"},
+		"SAP_BULL_012": {"who": "Sapuwa", "text": "Bada aaya zameendaar!", "say": "बड़ा आया ज़मींदार!", "look": ["laugh@1"], "gesture": "no"},
+		"SAP_BULL_021": {"who": "Sapuwa", "text": "Dekh, tere paas seeng hain, mere paas style hai. Hisaab barabar.", "say": "देख, तेरे पास सींग हैं, मेरे पास स्टाइल है। हिसाब बराबर।", "look": ["smug@0", "grin@6"], "gesture": "talk"},
+		"SAP_PUMP_001": {"who": "Sapuwa", "text": "Arre waah! Sarkari nal, aur paani bhi aata hai? Chamatkaar!", "say": "अरे वाह! सरकारी नल, और पानी भी आता है? चमत्कार!", "look": ["shocked@0", "grin@8"], "gesture": "talk"},
+		"SAP_PUMP_002": {"who": "Sapuwa", "text": "Balti bhar gayi. Ab nahaayega kaun?", "say": "बाल्टी भर गई। अब नहाएगा कौन?", "look": ["grin@0", "sad@3"], "gesture": "talk"},
+		"SAP_PUMP_003": {"who": "Sapuwa", "text": "Gym jaane ki kya zaroorat, nal hai na!", "say": "जिम जाने की क्या ज़रूरत, नल है ना!", "look": ["smug@0", "grin@5"], "gesture": "talk"},
+		"SAP_COT_001": {"who": "Sapuwa", "text": "Aah! Duniya ki sabse mehengi kursi bhi iske saamne fail hai.", "say": "आह! दुनिया की सबसे महंगी कुर्सी भी इसके सामने फ़ेल है।", "look": ["grin@0"], "gesture": "sit_talk"},
+		"SAP_COT_002": {"who": "Sapuwa", "text": "Bas paanch minute. Phir duniya badal denge.", "say": "बस पाँच मिनट। फिर दुनिया बदल देंगे।", "look": ["smug@0", "grin@3"], "gesture": "sit_talk"},
+		"SAP_COT_003": {"who": "Sapuwa", "text": "Kaam toh bahut hai, par kaam ko bhi aaram chahiye.", "say": "काम तो बहुत है, पर काम को भी आराम चाहिए।", "look": ["sad@0", "smug@5"], "gesture": "sit_talk"}
+	},
+	"talks": {
+		"bull": [["SAP_BULL_001", "BUL_REPLY_001", "SAP_BULL_002", "BUL_REPLY_002", "SAP_BULL_003"], ["SAP_BULL_011", "BUL_REPLY_001", "SAP_BULL_012"], ["SAP_BULL_021", "BUL_REPLY_002"]],
+		"pump": [["SAP_PUMP_001"], ["SAP_PUMP_002"], ["SAP_PUMP_003"]],
+		"cot": [["SAP_COT_001"], ["SAP_COT_002"], ["SAP_COT_003"]]
+	}
+}

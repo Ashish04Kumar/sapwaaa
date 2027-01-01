@@ -1,0 +1,29 @@
+{
+ "materials": {
+  "hay": {
+   "baseMap": "textures/hay_BaseColor.png",
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "surface": "cutout",
+   "twoSided": true
+  }
+ },
+ "models": {
+  "Hay_Stack.fbx": {
+   "source": "p19",
+   "parts": [
+    "Hay_Stack"
+   ],
+   "tris": 5300,
+   "materials": [
+    "hay"
+   ],
+   "size_m": [
+    3.2,
+    3.06,
+    1.48
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

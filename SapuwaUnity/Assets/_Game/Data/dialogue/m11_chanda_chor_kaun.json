@@ -1,0 +1,313 @@
+{
+	"lines": {
+		"AMA_M11_001": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Mele ka chanda gayab! Poora dabba gayab!",
+			"say": "सुनो सुनो! मेले का चंदा ग़ायब! पूरा डब्बा ग़ायब!"
+		},
+		"SAP_M11_001": {
+			"who": "Sapuwa",
+			"text": "Mujhe mat dekho. Meri jeb mein sirf chhed hai.",
+			"say": "मुझे मत देखो। मेरी जेब में सिर्फ़ छेद है।",
+			"look": [
+				"scared@0",
+				"sad@3"
+			],
+			"gesture": "no"
+		},
+		"AMA_M11_002": {
+			"who": "Sarpanch Amma",
+			"text": "Toh chor dhoondh! Aaj se tu Inspector Sapuwa hai.",
+			"say": "तो चोर ढूँढ! आज से तू इंस्पेक्टर सपुवा है।"
+		},
+		"SAP_M11_002": {
+			"who": "Sapuwa",
+			"text": "Inspector Sapuwa! Naam mein hi khauf hai.",
+			"say": "इंस्पेक्टर सपुवा! नाम में ही ख़ौफ़ है।",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "fold_arms"
+		},
+		"SAP_M11_010": {
+			"who": "Sapuwa",
+			"text": "Zameen chipchipi hai. Chor ke haath meethe the?",
+			"say": "ज़मीन चिपचिपी है। चोर के हाथ मीठे थे?",
+			"look": [
+				"neutral@0",
+				"shocked@3"
+			]
+		},
+		"SAP_M11_011": {
+			"who": "Sapuwa",
+			"text": "Aur yeh gol nishaan... joota toh nahi lagta.",
+			"say": "और ये गोल निशान... जूता तो नहीं लगता।",
+			"look": [
+				"neutral@0",
+				"smug@4"
+			]
+		},
+		"SAP_M11_020": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai, kal raat kahan the? Sach bolna!",
+			"say": "शेरू भाई, कल रात कहाँ थे? सच बोलना!",
+			"look": [
+				"angry@0",
+				"smug@6"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M11_001": {
+			"who": "Sheru",
+			"text": "Baal set kar raha tha. Gawah chahiye? Aaina hai!",
+			"say": "बाल सेट कर रहा था। गवाह चाहिए? आईना है!",
+			"look": [
+				"smug@0",
+				"grin@7"
+			],
+			"gesture": "hair"
+		},
+		"SAP_M11_021": {
+			"who": "Sapuwa",
+			"text": "Aur chanda? Kitna diya tha?",
+			"say": "और चंदा? कितना दिया था?",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_M11_002": {
+			"who": "Sheru",
+			"text": "Poora ek rupaya! Raseed aaj tak nahi mili.",
+			"say": "पूरा एक रुपया! रसीद आज तक नहीं मिली।",
+			"look": [
+				"grin@0",
+				"angry@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M11_030": {
+			"who": "Sapuwa",
+			"text": "Dada, dabba aakhri baar kisne band kiya?",
+			"say": "दादा, डब्बा आख़िरी बार किसने बंद किया?",
+			"look": [
+				"neutral@0",
+				"smug@4"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M11_001": {
+			"who": "Chunni Dada",
+			"text": "Maine, beta. Gond khatam tha, toh gud laga diya.",
+			"say": "मैंने, बेटा। गोंद ख़त्म था, तो गुड़ लगा दिया।",
+			"look": [
+				"smug@0",
+				"grin@6"
+			],
+			"gesture": "talk"
+		},
+		"SAP_M11_031": {
+			"who": "Sapuwa",
+			"text": "Gud? Matlab dabba chaatne layak tha!",
+			"say": "गुड़? मतलब डब्बा चाटने लायक़ था!",
+			"look": [
+				"shocked@0",
+				"grin@1"
+			],
+			"gesture": "talk"
+		},
+		"DAD_M11_002": {
+			"who": "Chunni Dada",
+			"text": "Itna meetha ki main khud do baar chaat gaya.",
+			"say": "इतना मीठा कि मैं ख़ुद दो बार चाट गया।",
+			"look": [
+				"smug@0",
+				"laugh@4"
+			],
+			"gesture": "laugh"
+		},
+		"AMA_M11_010": {
+			"who": "Sarpanch Amma",
+			"text": "Bol, Inspector! Chor kaun hai?",
+			"say": "बोल, इंस्पेक्टर! चोर कौन है?"
+		},
+		"SAP_M11_040": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai! Dabba baalon mein chhupaya hai.",
+			"say": "शेरू भाई! डब्बा बालों में छुपाया है।",
+			"look": [
+				"angry@0",
+				"smug@3"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M11_011": {
+			"who": "Sarpanch Amma",
+			"text": "Uske baalon mein kanghi nahi jaati, dabba kaise jayega?",
+			"say": "उसके बालों में कंघी नहीं जाती, डब्बा कैसे जाएगा?"
+		},
+		"SAP_M11_041": {
+			"who": "Sapuwa",
+			"text": "Chunni Dada! Unke haath gud se meethe the.",
+			"say": "चुन्नी दादा! उनके हाथ गुड़ से मीठे थे।",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M11_012": {
+			"who": "Sarpanch Amma",
+			"text": "Jo udhaar nahi deta, woh chori kya karega?",
+			"say": "जो उधार नहीं देता, वो चोरी क्या करेगा?"
+		},
+		"AMA_M11_013": {
+			"who": "Sarpanch Amma",
+			"text": "Galat! Das rupaye kate. Phir se soch!",
+			"say": "ग़लत! दस रुपए कटे। फिर से सोच!"
+		},
+		"SAP_M11_042": {
+			"who": "Sapuwa",
+			"text": "Bholu! Meetha dabba, gol nishaan, bada pet!",
+			"say": "भोलू! मीठा डब्बा, गोल निशान, बड़ा पेट!",
+			"look": [
+				"smug@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M11_014": {
+			"who": "Sarpanch Amma",
+			"text": "Gaon ka bail? Jaa, ghaas ke dher mein dekh!",
+			"say": "गाँव का बैल? जा, घास के ढेर में देख!"
+		},
+		"SAP_M11_050": {
+			"who": "Sapuwa",
+			"text": "Mil gaya! Chaata hua hai, par paise poore hain.",
+			"say": "मिल गया! चाटा हुआ है, पर पैसे पूरे हैं।",
+			"look": [
+				"grin@0",
+				"shocked@2"
+			]
+		},
+		"SAP_M11_051": {
+			"who": "Sapuwa",
+			"text": "Bholu chor nahi hai. Bas meethe ka premi hai.",
+			"say": "भोलू चोर नहीं है। बस मीठे का प्रेमी है।",
+			"look": [
+				"smug@0",
+				"laugh@4"
+			]
+		},
+		"AMA_M11_020": {
+			"who": "Sarpanch Amma",
+			"text": "Suno suno! Inspector Sapuwa ne case suljha diya!",
+			"say": "सुनो सुनो! इंस्पेक्टर सपुवा ने केस सुलझा दिया!"
+		},
+		"SAP_M11_060": {
+			"who": "Sapuwa",
+			"text": "Dabba thoda geela hai, Amma. Sawaal mat poochna.",
+			"say": "डब्बा थोड़ा गीला है, अम्मा। सवाल मत पूछना।",
+			"look": [
+				"smug@0",
+				"scared@5"
+			],
+			"gesture": "talk"
+		},
+		"AMA_M11_021": {
+			"who": "Sarpanch Amma",
+			"text": "Kal mela hai! Naha ke aana, Inspector.",
+			"say": "कल मेला है! नहा के आना, इंस्पेक्टर।"
+		}
+	},
+	"talks": {
+		"m11_start": [
+			[
+				"AMA_M11_001",
+				"SAP_M11_001",
+				"AMA_M11_002",
+				"SAP_M11_002"
+			]
+		],
+		"m11_haat": [
+			[
+				"SAP_M11_010",
+				"SAP_M11_011"
+			]
+		],
+		"m11_sheru": [
+			[
+				"SAP_M11_020",
+				"SHR_M11_001",
+				"SAP_M11_021",
+				"SHR_M11_002"
+			]
+		],
+		"m11_dada": [
+			[
+				"SAP_M11_030",
+				"DAD_M11_001",
+				"SAP_M11_031",
+				"DAD_M11_002"
+			]
+		],
+		"m11_kaun": [
+			[
+				"AMA_M11_010",
+				"?m11_chor"
+			]
+		],
+		"m11_galat_sheru": [
+			[
+				"SAP_M11_040",
+				"AMA_M11_011",
+				"AMA_M11_013",
+				"?m11_chor"
+			]
+		],
+		"m11_galat_dada": [
+			[
+				"SAP_M11_041",
+				"AMA_M11_012",
+				"AMA_M11_013",
+				"?m11_chor"
+			]
+		],
+		"m11_sahi": [
+			[
+				"SAP_M11_042",
+				"AMA_M11_014"
+			]
+		],
+		"m11_hay": [
+			[
+				"SAP_M11_050",
+				"SAP_M11_051"
+			]
+		],
+		"m11_end": [
+			[
+				"AMA_M11_020",
+				"SAP_M11_060",
+				"AMA_M11_021"
+			]
+		]
+	},
+	"rank": "mission",
+	"choices": {
+		"m11_chor": [
+			{
+				"label": "Sheru Bhai",
+				"then": "m11_galat_sheru"
+			},
+			{
+				"label": "Chunni Dada",
+				"then": "m11_galat_dada"
+			},
+			{
+				"label": "Bholu",
+				"then": "m11_sahi"
+			}
+		]
+	}
+}

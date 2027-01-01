@@ -1,0 +1,47 @@
+{
+ "materials": {
+  "paan_shop": {
+   "baseMap": "textures/paan_shop_BaseColor.jpg",
+   "normalMap": "textures/paan_shop_Normal.png",
+   "ormMap": "textures/paan_shop_ORM.png",
+   "metallicMean": 0.0,
+   "smoothnessMean": 0.67,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "wood_brown": {
+   "baseMap": "textures/wood_brown_BaseColor.jpg",
+   "normalMap": "textures/wood_brown_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "wood_blue": {
+   "baseMap": "textures/wood_blue_BaseColor.jpg",
+   "normalMap": "textures/wood_blue_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Paan_Shop.fbx": {
+   "source": "p09",
+   "parts": [
+    "Paan_Shop"
+   ],
+   "tris": 266,
+   "materials": [
+    "paan_shop"
+   ],
+   "size_m": [
+    1.91,
+    3.29,
+    2.6
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

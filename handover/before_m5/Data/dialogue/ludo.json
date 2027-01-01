@@ -1,0 +1,246 @@
+{
+	"lines": {
+		"SAP_M03_001": {
+			"who": "Sapuwa",
+			"text": "Bholu! Ludo khelega? Haarne wala sabko bolega, main gadha hoon.",
+			"say": "भोलू! लूडो खेलेगा? हारने वाला सबको बोलेगा, मैं गधा हूँ।",
+			"look": [
+				"grin@0",
+				"smug@3"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_M03_002": {
+			"who": "Sapuwa",
+			"text": "Haan haan, tu toh pehle se bail hai. Chal, paasa phenk!",
+			"say": "हाँ हाँ, तू तो पहले से बैल है। चल, पासा फेंक!",
+			"look": [
+				"smug@0",
+				"grin@8"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_001": {
+			"who": "Sapuwa",
+			"text": "Phir se? Is baar main seedha haath use karunga.",
+			"say": "फिर से? इस बार मैं सीधा हाथ यूज़ करूँगा।",
+			"look": [
+				"smug@0",
+				"grin@5"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_010": {
+			"who": "Sapuwa",
+			"text": "Chhakka! Isko kehte hain talent.",
+			"say": "छक्का! इसको कहते हैं टैलेंट।",
+			"look": [
+				"grin@0",
+				"smug@1"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_011": {
+			"who": "Sapuwa",
+			"text": "Phir chhakka? Paasa bhi mera fan hai!",
+			"say": "फिर छक्का? पासा भी मेरा फ़ैन है!",
+			"look": [
+				"shocked@0",
+				"grin@2"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_020": {
+			"who": "Sapuwa",
+			"text": "Kat gayi goti! Rona mat, ghaas khila dunga.",
+			"say": "कट गई गोटी! रोना मत, घास खिला दूँगा।",
+			"look": [
+				"grin@0",
+				"smug@3"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_021": {
+			"who": "Sapuwa",
+			"text": "Tata, bye bye! Ghar jaa ke aaraam kar.",
+			"say": "टाटा, बाय बाय! घर जा के आराम कर।",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_030": {
+			"who": "Sapuwa",
+			"text": "Arre! Meri goti kha gaya? Ghaas kam thi kya?",
+			"say": "अरे! मेरी गोटी खा गया? घास कम थी क्या?",
+			"look": [
+				"shocked@0",
+				"angry@5"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_031": {
+			"who": "Sapuwa",
+			"text": "Yeh cheating hai! Naak se paasa kaun phenkta hai?",
+			"say": "ये चीटिंग है! नाक से पासा कौन फेंकता है?",
+			"look": [
+				"angry@0"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_040": {
+			"who": "Sapuwa",
+			"text": "Ek goti ghar pahunch gayi. Chai banao!",
+			"say": "एक गोटी घर पहुँच गई। चाय बनाओ!",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_050": {
+			"who": "Sapuwa",
+			"text": "Teen chhakke? Turn gaya! Yeh kaisa kanoon hai?",
+			"say": "तीन छक्के? टर्न गया! ये कैसा क़ानून है?",
+			"look": [
+				"shocked@0",
+				"angry@4"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_060": {
+			"who": "Sapuwa",
+			"text": "Jeet gaya! Ludo ka raja kaun? Sapuwa, Sapuwa!",
+			"say": "जीत गया! लूडो का राजा कौन? सपुवा, सपुवा!",
+			"look": [
+				"grin@0",
+				"laugh@6"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_070": {
+			"who": "Sapuwa",
+			"text": "Ek bail se haar gaya! Kisi ko batana mat.",
+			"say": "एक बैल से हार गया! किसी को बताना मत।",
+			"look": [
+				"shocked@0",
+				"sad@5"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_071": {
+			"who": "Sapuwa",
+			"text": "Haan haan, main gadha hoon. Khush?",
+			"say": "हाँ हाँ, मैं गधा हूँ। ख़ुश?",
+			"look": [
+				"angry@0",
+				"sad@2"
+			],
+			"gesture": "sit_talk"
+		},
+		"SAP_LUD_080": {
+			"who": "Sapuwa",
+			"text": "Bholu, baaki khel baad mein. Tu board mat khana!",
+			"say": "भोलू, बाक़ी खेल बाद में। तू बोर्ड मत खाना!",
+			"look": [
+				"neutral@0",
+				"smug@5"
+			],
+			"gesture": "sit_talk"
+		},
+		"BHO_LUD_001": {
+			"who": "Bholu",
+			"text": "HMMPH!",
+			"sound": "bull_short"
+		},
+		"BHO_LUD_002": {
+			"who": "Bholu",
+			"text": "HMMMMMPHHH!",
+			"sound": "bull_long"
+		}
+	},
+	"talks": {
+		"m03_start": [
+			[
+				"SAP_M03_001",
+				"BHO_LUD_001",
+				"SAP_M03_002"
+			]
+		],
+		"ludo_again": [
+			[
+				"SAP_LUD_001"
+			]
+		],
+		"ludo_six": [
+			[
+				"SAP_LUD_010"
+			],
+			[
+				"SAP_LUD_011"
+			]
+		],
+		"ludo_cut": [
+			[
+				"SAP_LUD_020",
+				"BHO_LUD_001"
+			],
+			[
+				"SAP_LUD_021"
+			]
+		],
+		"ludo_was_cut": [
+			[
+				"SAP_LUD_030"
+			],
+			[
+				"SAP_LUD_031",
+				"BHO_LUD_001"
+			]
+		],
+		"ludo_home": [
+			[
+				"SAP_LUD_040"
+			]
+		],
+		"ludo_three": [
+			[
+				"SAP_LUD_050"
+			]
+		],
+		"ludo_won": [
+			[
+				"SAP_LUD_060",
+				"BHO_LUD_001"
+			]
+		],
+		"ludo_lost": [
+			[
+				"SAP_LUD_070",
+				"BHO_LUD_002",
+				"SAP_LUD_071"
+			]
+		],
+		"ludo_leave": [
+			[
+				"SAP_LUD_080"
+			]
+		]
+	},
+	"rules": {
+		"ludo_six": {
+			"rank": "ambient"
+		},
+		"ludo_cut": {
+			"rank": "ambient"
+		},
+		"ludo_was_cut": {
+			"rank": "ambient"
+		},
+		"ludo_home": {
+			"rank": "ambient"
+		},
+		"ludo_three": {
+			"rank": "ambient"
+		}
+	}
+}

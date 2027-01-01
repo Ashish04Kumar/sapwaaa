@@ -1,0 +1,53 @@
+{
+ "materials": {
+  "grass_short": {
+   "baseMap": "textures/grass_short_BaseColor.png",
+   "normalMap": "textures/grass_short_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "cutout",
+   "twoSided": true
+  },
+  "grass_tall": {
+   "baseMap": "textures/grass_tall_BaseColor.png",
+   "normalMap": "textures/grass_tall_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "surface": "cutout",
+   "twoSided": true
+  }
+ },
+ "models": {
+  "Grass_Pack.fbx": {
+   "source": "p25",
+   "parts": [
+    "Grass_Short_1",
+    "Grass_Short_2",
+    "Grass_Short_3",
+    "Grass_Short_4",
+    "Grass_Short_5",
+    "Grass_Short_6",
+    "Grass_Short_7",
+    "Grass_Short_8",
+    "Grass_Short_9",
+    "Grass_Tall_1",
+    "Grass_Tall_2",
+    "Grass_Tall_3",
+    "Grass_Tall_4",
+    "Grass_Tall_5",
+    "Grass_Tall_6"
+   ],
+   "tris": 513,
+   "materials": [
+    "grass_short",
+    "grass_tall"
+   ],
+   "size_m": [
+    0.83,
+    0.83,
+    0.99
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

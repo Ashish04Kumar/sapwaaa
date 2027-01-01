@@ -1,0 +1,38 @@
+{
+ "materials": {
+  "banana_stem": {
+   "baseMap": "textures/banana_stem_BaseColor.jpg",
+   "normalMap": "textures/banana_stem_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "banana_leaf": {
+   "baseMap": "textures/banana_leaf_BaseColor.png",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "surface": "cutout",
+   "twoSided": true
+  }
+ },
+ "models": {
+  "Banana_Plant.fbx": {
+   "source": "p22",
+   "parts": [
+    "Banana_Plant"
+   ],
+   "tris": 4504,
+   "materials": [
+    "banana_leaf",
+    "banana_stem"
+   ],
+   "size_m": [
+    2.79,
+    5.46,
+    3.0
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

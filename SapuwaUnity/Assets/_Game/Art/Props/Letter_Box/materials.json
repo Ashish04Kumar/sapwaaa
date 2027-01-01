@@ -1,0 +1,29 @@
+{
+ "materials": {
+  "letterbox": {
+   "baseMap": "textures/letterbox_BaseColor.jpg",
+   "metallic": 0.0,
+   "smoothness": 0.38,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Letter_Box.fbx": {
+   "source": "p14",
+   "parts": [
+    "Final Letterbox_letterbox_Baked_0"
+   ],
+   "tris": 1656,
+   "materials": [
+    "letterbox"
+   ],
+   "size_m": [
+    0.42,
+    0.21,
+    0.62
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "materials": {
+  "village_well": {
+   "baseMap": "textures/village_well_BaseColor.jpg",
+   "normalMap": "textures/village_well_Normal.png",
+   "ormMap": "textures/village_well_ORM.png",
+   "metallicMean": 0.26,
+   "smoothnessMean": 0.4,
+   "surface": "opaque",
+   "twoSided": false
+  }
+ },
+ "models": {
+  "Village_Well.fbx": {
+   "source": "p07",
+   "parts": [
+    "Village_Well"
+   ],
+   "tris": 398,
+   "materials": [
+    "village_well"
+   ],
+   "size_m": [
+    2.9,
+    3.29,
+    1.22
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

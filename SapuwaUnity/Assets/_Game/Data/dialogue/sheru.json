@@ -1,0 +1,408 @@
+{
+	"lines": {
+		"SHR_VIL_001": {
+			"who": "Sheru",
+			"text": "Namaste gaon walon! Sheru Bhai aa gaya hai.",
+			"say": "नमस्ते गाँव वालों! शेरू भाई आ गया है।",
+			"look": [
+				"grin@0",
+				"smug@3"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHR_001": {
+			"who": "Sapuwa",
+			"text": "Aaiye aaiye! Chashma dhoop ke liye hai, ya style ke liye?",
+			"say": "आइए आइए! चश्मा धूप के लिए है, या स्टाइल के लिए?",
+			"look": [
+				"grin@0",
+				"smug@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_VIL_002": {
+			"who": "Sheru",
+			"text": "Beta, mujhe dekh ke dhoop khud chashma lagati hai.",
+			"say": "बेटा, मुझे देख के धूप ख़ुद चश्मा लगाती है।",
+			"look": [
+				"peer@0",
+				"smug@5"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHR_002": {
+			"who": "Sapuwa",
+			"text": "Waah! Itni hawa toh Bholu bhi nahi chhodta.",
+			"say": "वाह! इतनी हवा तो भोलू भी नहीं छोड़ता।",
+			"look": [
+				"shocked@0",
+				"laugh@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_VIL_010": {
+			"who": "Sheru",
+			"text": "Shehar mein log mujhse autograph lete hain.",
+			"say": "शहर में लोग मुझसे ऑटोग्राफ़ लेते हैं।",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHR_010": {
+			"who": "Sapuwa",
+			"text": "Kahan? Bank ke loan form pe?",
+			"say": "कहाँ? बैंक के लोन फ़ॉर्म पे?",
+			"look": [
+				"smug@0",
+				"grin@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_VIL_011": {
+			"who": "Sheru",
+			"text": "Beta, tu bolta bahut hai.",
+			"say": "बेटा, तू बोलता बहुत है।",
+			"look": [
+				"peer@0"
+			],
+			"gesture": "no"
+		},
+		"SAP_SHR_020": {
+			"who": "Sapuwa",
+			"text": "Sheru Bhai, safed suit mein gaon? Himmat hai!",
+			"say": "शेरू भाई, सफ़ेद सूट में गाँव? हिम्मत है!",
+			"look": [
+				"shocked@0",
+				"grin@6"
+			],
+			"gesture": "talk"
+		},
+		"SHR_VIL_020": {
+			"who": "Sheru",
+			"text": "Keechad bhi mujhse poochh ke lagta hai.",
+			"say": "कीचड़ भी मुझसे पूछ के लगता है।",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHR_021": {
+			"who": "Sapuwa",
+			"text": "Bholu ne poonch ghumayi, toh woh bhi nahi poochhega.",
+			"say": "भोलू ने पूँछ घुमाई, तो वो भी नहीं पूछेगा।",
+			"look": [
+				"smug@0",
+				"laugh@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_VIL_030": {
+			"who": "Sheru",
+			"text": "Yeh baal dekhe? Teen ghante ki mehnat hai.",
+			"say": "ये बाल देखे? तीन घंटे की मेहनत है।",
+			"look": [
+				"smug@0",
+				"grin@3"
+			],
+			"gesture": "hair"
+		},
+		"SAP_SHR_030": {
+			"who": "Sapuwa",
+			"text": "Teen ghante? Itne mein toh main so leta hoon.",
+			"say": "तीन घंटे? इतने में तो मैं सो लेता हूँ।",
+			"look": [
+				"shocked@0",
+				"smug@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_VIL_040": {
+			"who": "Sheru",
+			"text": "Aa gaya mera dost! Gaon ka sabse tez aadmi.",
+			"say": "आ गया मेरा दोस्त! गाँव का सबसे तेज़ आदमी।",
+			"look": [
+				"grin@0",
+				"laugh@3"
+			],
+			"gesture": "yes"
+		},
+		"SAP_SHR_040": {
+			"who": "Sapuwa",
+			"text": "Aur tu gaon ka sabse tez bahana!",
+			"say": "और तू गाँव का सबसे तेज़ बहाना!",
+			"look": [
+				"grin@0",
+				"laugh@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_SHR_050": {
+			"who": "Sapuwa",
+			"text": "Kya Sheru, phir se race lagayein?",
+			"say": "क्या शेरू, फिर से रेस लगाएँ?",
+			"look": [
+				"smug@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_VIL_050": {
+			"who": "Sheru",
+			"text": "Nahi nahi! Aaj baal set kiye hain.",
+			"say": "नहीं नहीं! आज बाल सेट किए हैं।",
+			"look": [
+				"scared@0",
+				"smug@2"
+			],
+			"gesture": "no"
+		},
+		"SHR_ASK_001": {
+			"who": "Sheru",
+			"text": "Beta, sach bata. Aaj baal kaise lag rahe hain?",
+			"say": "बेटा, सच बता। आज बाल कैसे लग रहे हैं?",
+			"look": [
+				"peer@0",
+				"smug@3"
+			],
+			"gesture": "hair"
+		},
+		"SAP_ASK_001": {
+			"who": "Sapuwa",
+			"text": "Ekdum hero! Shampoo wale bhi sharma jaayein.",
+			"say": "एकदम हीरो! शैम्पू वाले भी शर्मा जाएँ।",
+			"look": [
+				"grin@0",
+				"smug@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_ASK_002": {
+			"who": "Sheru",
+			"text": "Dekha? Sach bolne wale ab bhi zinda hain.",
+			"say": "देखा? सच बोलने वाले अब भी ज़िंदा हैं।",
+			"look": [
+				"grin@0",
+				"smug@1"
+			],
+			"gesture": "yes"
+		},
+		"SAP_ASK_002": {
+			"who": "Sapuwa",
+			"text": "Jhaadu jaise. Aangan saaf kar dein kya?",
+			"say": "झाड़ू जैसे। आँगन साफ़ कर दें क्या?",
+			"look": [
+				"neutral@0",
+				"laugh@2"
+			],
+			"gesture": "talk"
+		},
+		"SHR_ASK_003": {
+			"who": "Sheru",
+			"text": "Jhaadu? Yeh imported jhaadu hai, beta!",
+			"say": "झाड़ू? ये इम्पोर्टेड झाड़ू है, बेटा!",
+			"look": [
+				"shocked@0",
+				"smug@2"
+			],
+			"gesture": "no"
+		},
+		"SAP_ASK_003": {
+			"who": "Sapuwa",
+			"text": "Baal? Maine socha koi billi so rahi hai.",
+			"say": "बाल? मैंने सोचा कोई बिल्ली सो रही है।",
+			"look": [
+				"shocked@0",
+				"laugh@4"
+			],
+			"gesture": "talk"
+		},
+		"SHR_ASK_004": {
+			"who": "Sheru",
+			"text": "Billi? Sher ke sar pe billi?",
+			"say": "बिल्ली? शेर के सर पे बिल्ली?",
+			"look": [
+				"angry@0",
+				"scared@4"
+			],
+			"gesture": "no"
+		},
+		"SHR_ASK_010": {
+			"who": "Sheru",
+			"text": "Dost, shaam ka kya plan hai?",
+			"say": "दोस्त, शाम का क्या प्लान है?",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"SAP_ASK_010": {
+			"who": "Sapuwa",
+			"text": "Phir se race! Is baar baal baandh ke aana.",
+			"say": "फिर से रेस! इस बार बाल बाँध के आना।",
+			"look": [
+				"grin@0",
+				"smug@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_ASK_011": {
+			"who": "Sheru",
+			"text": "Race? Achanak mere pair mein dard hai.",
+			"say": "रेस? अचानक मेरे पैर में दर्द है।",
+			"look": [
+				"scared@0",
+				"sad@2"
+			],
+			"gesture": "no"
+		},
+		"SAP_ASK_011": {
+			"who": "Sapuwa",
+			"text": "Chai pe charcha. Paise tu dega.",
+			"say": "चाय पे चर्चा। पैसे तू देगा।",
+			"look": [
+				"smug@0",
+				"grin@3"
+			],
+			"gesture": "talk"
+		},
+		"SHR_ASK_012": {
+			"who": "Sheru",
+			"text": "Charcha meri, chai teri. Barabar ka hisaab!",
+			"say": "चर्चा मेरी, चाय तेरी। बराबर का हिसाब!",
+			"look": [
+				"smug@0",
+				"grin@4"
+			],
+			"gesture": "talk"
+		},
+		"SAP_ASK_012": {
+			"who": "Sapuwa",
+			"text": "Bholu ke saath Ludo khelte hain!",
+			"say": "भोलू के साथ लूडो खेलते हैं!",
+			"look": [
+				"grin@0"
+			],
+			"gesture": "talk"
+		},
+		"SHR_ASK_013": {
+			"who": "Sheru",
+			"text": "Nahi beta! Woh haar ke seeng dikhata hai.",
+			"say": "नहीं बेटा! वो हार के सींग दिखाता है।",
+			"look": [
+				"scared@0",
+				"peer@4"
+			],
+			"gesture": "no"
+		}
+	},
+	"talks": {
+		"sheru_first": [
+			[
+				"SHR_VIL_001",
+				"SAP_SHR_001",
+				"SHR_VIL_002",
+				"SAP_SHR_002"
+			]
+		],
+		"sheru": [
+			[
+				"SHR_VIL_010",
+				"SAP_SHR_010",
+				"SHR_VIL_011"
+			],
+			[
+				"SAP_SHR_020",
+				"SHR_VIL_020",
+				"SAP_SHR_021"
+			],
+			[
+				"SHR_VIL_030",
+				"SAP_SHR_030"
+			],
+			[
+				"SHR_ASK_001",
+				"?sheru_baal"
+			]
+		],
+		"sheru_friend": [
+			[
+				"SHR_VIL_040",
+				"SAP_SHR_040"
+			],
+			[
+				"SAP_SHR_050",
+				"SHR_VIL_050"
+			],
+			[
+				"SHR_ASK_010",
+				"?sheru_shaam"
+			]
+		],
+		"sheru_baal_hero": [
+			[
+				"SAP_ASK_001",
+				"SHR_ASK_002"
+			]
+		],
+		"sheru_baal_jhaadu": [
+			[
+				"SAP_ASK_002",
+				"SHR_ASK_003"
+			]
+		],
+		"sheru_baal_billi": [
+			[
+				"SAP_ASK_003",
+				"SHR_ASK_004"
+			]
+		],
+		"sheru_shaam_race": [
+			[
+				"SAP_ASK_010",
+				"SHR_ASK_011"
+			]
+		],
+		"sheru_shaam_chai": [
+			[
+				"SAP_ASK_011",
+				"SHR_ASK_012"
+			]
+		],
+		"sheru_shaam_ludo": [
+			[
+				"SAP_ASK_012",
+				"SHR_ASK_013"
+			]
+		]
+	},
+	"choices": {
+		"sheru_baal": [
+			{
+				"label": "Ekdum hero!",
+				"then": "sheru_baal_hero"
+			},
+			{
+				"label": "Jhaadu jaise...",
+				"then": "sheru_baal_jhaadu"
+			},
+			{
+				"label": "Kaunse baal?",
+				"then": "sheru_baal_billi"
+			}
+		],
+		"sheru_shaam": [
+			{
+				"label": "Phir se race!",
+				"then": "sheru_shaam_race"
+			},
+			{
+				"label": "Chai pe charcha",
+				"then": "sheru_shaam_chai"
+			},
+			{
+				"label": "Bholu ke saath Ludo",
+				"then": "sheru_shaam_ludo"
+			}
+		]
+	}
+}

@@ -1,0 +1,39 @@
+{
+ "materials": {
+  "babul_bark": {
+   "baseMap": "textures/babul_bark_BaseColor.jpg",
+   "normalMap": "textures/babul_bark_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "surface": "opaque",
+   "twoSided": false
+  },
+  "babul_leaves": {
+   "baseMap": "textures/babul_leaves_BaseColor.png",
+   "normalMap": "textures/babul_leaves_Normal.png",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "surface": "cutout",
+   "twoSided": true
+  }
+ },
+ "models": {
+  "Tree_Babul.fbx": {
+   "source": "p20",
+   "parts": [
+    "Tree_Babul"
+   ],
+   "tris": 8123,
+   "materials": [
+    "babul_bark",
+    "babul_leaves"
+   ],
+   "size_m": [
+    12.24,
+    9.93,
+    6.6
+   ],
+   "lowest_m": 0.0
+  }
+ }
+}

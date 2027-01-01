@@ -1,0 +1,93 @@
+{
+ "materials": {
+  "palm": {
+   "baseMap": "textures/palm_BaseColor.png",
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "surface": "cutout",
+   "twoSided": true
+  }
+ },
+ "models": {
+  "Palm_A.fbx": {
+   "source": "p24",
+   "parts": [
+    "Palm_A"
+   ],
+   "tris": 1284,
+   "materials": [
+    "palm"
+   ],
+   "size_m": [
+    6.37,
+    5.08,
+    8.99
+   ],
+   "lowest_m": -0.03
+  },
+  "Palm_B.fbx": {
+   "source": "p24",
+   "parts": [
+    "Palm_B"
+   ],
+   "tris": 1244,
+   "materials": [
+    "palm"
+   ],
+   "size_m": [
+    4.21,
+    4.52,
+    7.4
+   ],
+   "lowest_m": -0.03
+  },
+  "Palm_C.fbx": {
+   "source": "p24",
+   "parts": [
+    "Palm_C"
+   ],
+   "tris": 1244,
+   "materials": [
+    "palm"
+   ],
+   "size_m": [
+    4.31,
+    4.32,
+    7.07
+   ],
+   "lowest_m": -0.03
+  },
+  "Palm_D.fbx": {
+   "source": "p24",
+   "parts": [
+    "Palm_D"
+   ],
+   "tris": 1284,
+   "materials": [
+    "palm"
+   ],
+   "size_m": [
+    3.67,
+    4.01,
+    6.78
+   ],
+   "lowest_m": -0.03
+  },
+  "Palm_E.fbx": {
+   "source": "p24",
+   "parts": [
+    "Palm_E"
+   ],
+   "tris": 1284,
+   "materials": [
+    "palm"
+   ],
+   "size_m": [
+    3.57,
+    4.15,
+    6.39
+   ],
+   "lowest_m": -0.03
+  }
+ }
+}

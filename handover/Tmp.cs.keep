@@ -1,0 +1,21 @@
+using System.Linq; using UnityEditor; using UnityEditor.SceneManagement; using UnityEngine;
+namespace Sapuwa.EditorTools { public static class Tmp { public static void Run() {
+ EditorSceneManager.OpenScene(WorldBuilder.Scene); const string D="/tmp/claude-1000/s/644373867157/scratchpad/look/"; System.IO.Directory.CreateDirectory(D);
+ foreach (var b in Object.FindObjectsByType<Body>(FindObjectsInactive.Exclude)) foreach (var c in b.animator.runtimeAnimatorController.animationClips) if (c.name=="idle") c.SampleAnimation(b.animator.gameObject,0.1f);
+ var g=Object.FindAnyObjectByType<MissionGlasses>(); var r=Object.FindAnyObjectByType<MissionRide>(); var m=Object.FindAnyObjectByType<MissionPots>();
+ foreach (var (b,n) in new[]{(g.player.hero.body,"eye_l eye_r Head jaw"),(g.sheru.body,"eye_l eye_r Head glasses pelvis"),(g.bull.body,"DEF-spine.012_09 DEF-spine.011_08")}) foreach (string k in n.Split(' ')) { var t=b.bones.First(x=>x.name==k).bone; Debug.Log($"DATA {b.name} {k} {b.transform.InverseTransformPoint(t.position).ToString("0.000")} scale {t.lossyScale.x:0.00}"); }
+ Debug.Log("DATA bull bones "+string.Join(" ",g.bull.body.bones.Select(x=>x.name+Far(x.bone)))); string Far(Transform t){var p=g.bull.transform.InverseTransformPoint(t.position); return p.z>0.7f?p.ToString("0.00"):"";}
+ g.glasses.gameObject.SetActive(true);
+ void Hang(Transform w){ g.glasses.SetParent(w,false); g.glasses.localPosition=Vector3.zero; g.glasses.localRotation=Quaternion.identity; g.glasses.localScale=Vector3.one; }
+ void Shot(string n, Transform t, Vector3 eye, Vector3 at, float fov) => Snap.Shot(D+n+".png", t.TransformPoint(eye), t.TransformPoint(at), fov, 900, 700);
+ Hang(g.onHero); var p=g.player.hero.transform; Shot("hero_f",p,new(0,1.6f,1.2f),new(0,1.58f,0),32); Shot("hero_s",p,new(1.2f,1.62f,0.35f),new(0,1.58f,0.08f),32);
+ Shot("hero_q",p,new(0.75f,1.68f,1.0f),new(0,1.58f,0.08f),30); Hang(g.onBull); var u=g.bull.transform; Shot("bull_f",u,new(0.35f,1.35f,3.2f),new(0,1.15f,0.8f),34); Shot("bull_s",u,new(2.2f,1.35f,1.1f),new(0,1.15f,0.9f),34);
+ g.bundle.gameObject.SetActive(true); g.bundle.position=p.TransformPoint(0,0.86f,0.37f); Shot("hay",p,new(1.3f,1.3f,1.9f),new(0,0.95f,0),40);
+ var k0=g.sheru.transform; var a=r.auto; foreach (var c in g.sheru.body.animator.runtimeAnimatorController.animationClips) if (c.name=="sit") c.SampleAnimation(g.sheru.body.animator.gameObject,0f);
+ k0.SetParent(a.shell,false); k0.localPosition=MissionRide.Seat; k0.localRotation=Quaternion.identity; var pv=g.sheru.body.bones.First(x=>x.name=="pelvis").bone; Debug.Log("DATA pelvis in shell "+a.shell.InverseTransformPoint(pv.position).ToString("0.000"));
+ Shot("seat_l",a.transform,new(-2.3f,1.35f,0.1f),new(0,1.1f,-0.45f),50); Shot("seat_r",a.transform,new(2.3f,1.35f,0.3f),new(0,1.1f,-0.45f),50); Shot("seat_b",a.transform,new(0.4f,1.9f,-4.5f),new(0,1.1f,0),40);
+ Shot("seat_f",a.transform,new(-1.6f,1.5f,1.9f),new(0,1.1f,-0.3f),45); k0.gameObject.SetActive(false);
+ var pre=m.potPrefab; foreach (var v in m.places) { var c=(ClayPot)PrefabUtility.InstantiatePrefab(pre); c.transform.position=m.row.TransformPoint(v);} m.ring.gameObject.SetActive(true); m.ring.localPosition=new(0.3f,0.19f,-0.22f);
+ p.position=m.mine.position; p.rotation=m.mine.rotation; Snap.Shot(D+"pots.png",m.eye.position,m.eye.position+m.eye.forward,45); Snap.Shot(D+"wall.png",m.row.TransformPoint(1.5f,1.2f,-2.6f),m.row.position,45,900,700);
+ for(int i=0;i<3;i++) { var t=r.rings[i]; t.gameObject.SetActive(true); Snap.Shot(D+$"ring{i}.png",t.position+new Vector3(2.5f,4.5f,-6f),t.position,50,900,700);} 
+}}}

@@ -1,0 +1,45 @@
+{
+	"id": "M05",
+	"title": "Chashma Gayab",
+	"after": "M04",
+	"money": 60,
+	"bonus": 20,
+	"from": "sheru",
+	"steps": [
+		{
+			"id": "cot",
+			"text": "Search the string bed",
+			"target": "clue_cot"
+		},
+		{
+			"id": "pump",
+			"text": "Search the hand pump",
+			"target": "clue_pump"
+		},
+		{
+			"id": "dada",
+			"text": "Ask Chunni Dada at the shop",
+			"target": "clue_dada"
+		},
+		{
+			"id": "bholu",
+			"text": "Four legs, two horns... go to Bholu!",
+			"target": "bull"
+		},
+		{
+			"id": "hay",
+			"text": "Fetch some hay from the haystack",
+			"target": "hay"
+		},
+		{
+			"id": "feed",
+			"text": "Give Bholu the hay",
+			"target": "bull"
+		},
+		{
+			"id": "back",
+			"text": "Take the sunglasses back to Sheru",
+			"target": "sheru"
+		}
+	]
+}

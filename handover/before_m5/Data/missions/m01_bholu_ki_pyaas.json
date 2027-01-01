@@ -1,0 +1,11 @@
+{
+	"id": "M01",
+	"title": "Bholu Ki Pyaas",
+	"from": "bull",
+	"money": 50,
+	"steps": [
+		{"id": "fill", "text": "Fill the bucket at the hand pump", "target": "pump"},
+		{"id": "take", "text": "Pick up the bucket", "target": "bucket"},
+		{"id": "give", "text": "Take the water to Bholu. Do not run!", "target": "bull", "meter": true}
+	]
+}

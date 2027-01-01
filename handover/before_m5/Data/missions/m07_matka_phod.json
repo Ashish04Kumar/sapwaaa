@@ -1,0 +1,19 @@
+{
+	"id": "M07",
+	"title": "Matka Phod",
+	"after": "M06",
+	"money": 100,
+	"from": "sheru",
+	"steps": [
+		{
+			"id": "come",
+			"text": "Go to the wall with the pots",
+			"target": "pots_line"
+		},
+		{
+			"id": "throw",
+			"text": "Tap when the ring is on a pot!",
+			"target": "pots_line"
+		}
+	]
+}
